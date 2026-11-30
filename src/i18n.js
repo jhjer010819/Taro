@@ -47,10 +47,8 @@ export const copy = {
     privacy: "개인정보 처리방침",
     terms: "이용약관",
     fontCredit: "글꼴 Gmarket Sans · Gmarket",
-    kindCup: "하나만 남을 때까지",
-    kindQuiz(n) {
-      return `딱 ${n}개만 고르면 끝`
-    },
+    kindCup: "더 당기는 쪽",
+    kindQuiz: "감으로 찍기",
     shareText(quizTitle, resultTitle) {
       return `[타로] ${quizTitle}\n내 결과는 「${resultTitle}」.\n너도 해봐.`
     },
@@ -193,11 +191,8 @@ export const copy = {
     privacy: "Privacy",
     terms: "Terms",
     fontCredit: "Typeface: Gmarket Sans · Gmarket",
-    kindCup: "Until one's left",
-    kindQuiz(n) {
-      const word = ["", "", "", "Three", "Four", "Five", "Six", "Seven"][n]
-      return `${word || n} and done`
-    },
+    kindCup: "This or that",
+    kindQuiz: "Tap and find out",
     shareText(quizTitle, resultTitle) {
       return `[Taro] ${quizTitle}\nI got "${resultTitle}".\nYour turn.`
     },
@@ -340,10 +335,8 @@ export const copy = {
     privacy: "Privacidad",
     terms: "Condiciones",
     fontCredit: "Tipografía: Gmarket Sans · Gmarket",
-    kindCup: "Hasta que quede uno",
-    kindQuiz(n) {
-      return `${n} y listo`
-    },
+    kindCup: "Lo que te late",
+    kindQuiz: "Sin pensarlo",
     shareText(quizTitle, resultTitle) {
       return `[Taro] ${quizTitle}\nMe salió «${resultTitle}».\nTe toca.`
     },
@@ -485,10 +478,8 @@ export const copy = {
     privacy: "Privasi",
     terms: "Ketentuan",
     fontCredit: "Huruf: Gmarket Sans · Gmarket",
-    kindCup: "Sampai sisa satu",
-    kindQuiz(n) {
-      return `Pilih ${n}, beres`
-    },
+    kindCup: "Yang lebih nagih",
+    kindQuiz: "Pilih yang enak",
     shareText(quizTitle, resultTitle) {
       return `[Taro] ${quizTitle}\nAku dapat "${resultTitle}".\nGiliranmu.`
     },
@@ -630,10 +621,8 @@ export const copy = {
     privacy: "プライバシー",
     terms: "利用の話",
     fontCredit: "書体 Gmarket Sans · Gmarket",
-    kindCup: "ひとつ残るまで",
-    kindQuiz(n) {
-      return `${n}個選んだら終わり`
-    },
+    kindCup: "欲しいほう",
+    kindQuiz: "なんとなく選ぶ",
     shareText(quizTitle, resultTitle) {
       return `[タロ] ${quizTitle}\n結果は「${resultTitle}」。\nきみもやって。`
     },

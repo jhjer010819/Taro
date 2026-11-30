@@ -204,8 +204,7 @@ export function xDefaultPath(page) {
 
 export function kindLabel(quiz, localeId = quiz?.locale || defaultLocale) {
   const strings = copyFor(localeId)
-  if (quiz.kind === "worldcup") return strings.kindCup
-  return strings.kindQuiz(quiz.questions.length)
+  return quiz.kind === "worldcup" ? strings.kindCup : strings.kindQuiz
 }
 
 export function tagLabel(id, localeId = defaultLocale) {
