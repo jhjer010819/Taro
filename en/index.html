@@ -17,9 +17,9 @@
   <meta name="description" content="Chaos, texting speed, lunch paralysis, late-night snacks. Grab one and send the card." />
   
   <link rel="canonical" href="https://taro.mymallow.cloud/en/" />
-  <link rel="alternate" hreflang="ko" href="https://taro.mymallow.cloud/" />
+  <link rel="alternate" hreflang="ko" href="https://taro.mymallow.cloud/ko/" />
   <link rel="alternate" hreflang="en" href="https://taro.mymallow.cloud/en/" />
-  <link rel="alternate" hreflang="x-default" href="https://taro.mymallow.cloud/" />
+  <link rel="alternate" hreflang="x-default" href="https://taro.mymallow.cloud/en/" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="Taro" />
   <meta property="og:type" content="website" />
@@ -41,7 +41,13 @@
     <a class="chip chip--home" href="/en/">🏠 <span>Home</span></a>
     <div class="brand-wrap">
       <a class="brand" href="/en/">Taro</a>
-      <nav class="lang-switch" aria-label="Language"><a href="/" hreflang="ko" lang="ko">한국어</a><span class="lang-switch__slash" aria-hidden="true">/</span><span aria-current="true">English</span></nav>
+      <div class="lang-menu">
+    <button type="button" class="lang-menu__button" aria-expanded="false" aria-haspopup="true" aria-controls="lang-menu-list">
+      <span aria-hidden="true">🌐</span>
+      <span class="lang-menu__current">English</span>
+    </button>
+    <ul id="lang-menu-list" class="lang-menu__list" hidden><li><a href="/ko/" hreflang="ko" lang="ko" data-lang-switch="ko">한국어</a></li><li><a href="/en/" hreflang="en" lang="en" data-lang-switch="en" aria-current="true">English</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang-switch="es">Español<small class="lang-menu__soon">Pronto</small></a></li><li><a href="/id/" hreflang="id" lang="id" data-lang-switch="id">Bahasa Indonesia<small class="lang-menu__soon">Segera</small></a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang-switch="ja">日本語<small class="lang-menu__soon">準備中</small></a></li></ul>
+  </div>
     </div>
     <button type="button" class="chip chip--browse" data-open-browse>🔍 Browse tests</button>
   </header>
@@ -68,7 +74,7 @@
         <button type="button" class="sort-button" role="tab" data-sort="hot" aria-selected="true">Hot</button>
         <button type="button" class="sort-button" role="tab" data-sort="new" aria-selected="false">New</button>
       </div>
-      <div class="tags"><button type="button" class="tag-button" data-tag="all" aria-pressed="true">All</button><button type="button" class="tag-button" data-tag="power" aria-pressed="false">#Chaos</button><button type="button" class="tag-button" data-tag="trend" aria-pressed="false">#Trends</button><button type="button" class="tag-button" data-tag="bored" aria-pressed="false">#Bored</button><button type="button" class="tag-button" data-tag="people" aria-pressed="false">#People</button><button type="button" class="tag-button" data-tag="food" aria-pressed="false">#Food</button><button type="button" class="tag-button" data-tag="work" aria-pressed="false">#Work</button></div>
+      <div class="tags"><button type="button" class="tag-button" data-tag="all" aria-pressed="true">All</button><button type="button" class="tag-button" data-tag="bored" aria-pressed="false">#Bored</button><button type="button" class="tag-button" data-tag="food" aria-pressed="false">#Food</button></div>
     </div>
     <div class="grid" id="gallery"><a class="card card--feature" href="/en/quiz/quiz-tteokbokki-hurry.html" data-hot="106800" data-date="2026-11-20" data-tags="food,bored" style="--tilt:-0.8deg">
     <div class="card__stamps"><span class="mini-stamp">Hot</span><span class="mini-stamp mini-stamp--new">New</span></div>

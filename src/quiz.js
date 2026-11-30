@@ -1,4 +1,5 @@
 import "./page.js"
+import { markFinished, track } from "./track.js"
 
 const data = JSON.parse(document.querySelector("#quiz-data").textContent)
 const stage = document.querySelector("#stage")
@@ -60,6 +61,8 @@ function choose(side) {
       stage.textContent = data.missingResult || "결과를 못 찾았다. 홈에서 다시 해 봐."
       return
     }
+    markFinished(data.id, result.id)
+    track("quiz_complete", { id: data.id, result: result.id })
     window.location.href = `${data.prefix || ""}/result/result-${data.id}-${result.id}.html`
   }, 220)
 }
@@ -72,6 +75,8 @@ function reset() {
 }
 
 document.querySelector("#restart")?.addEventListener("click", reset)
+
+track("quiz_start", { id: data.id })
 
 document.addEventListener("keydown", (event) => {
   const browse = document.querySelector("[data-browse]")

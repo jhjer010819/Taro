@@ -2,7 +2,7 @@
 
 심심하면 뇌 끄는 테스트장. 짧은 퀴즈, 편의점 야식 월드컵, 결과 카드, 그리고 끝나자마자 붙는 다른 테스트 세 장.
 
-주소는 [taro.mymallow.cloud](https://taro.mymallow.cloud). 영어 페이지는 [/en/](https://taro.mymallow.cloud/en/)이다. 한국어 주소는 그대로다.
+주소는 [taro.mymallow.cloud](https://taro.mymallow.cloud). 루트는 언어 고르기이고, 한국어는 [/ko/](https://taro.mymallow.cloud/ko/), 영어는 [/en/](https://taro.mymallow.cloud/en/)이다. 예전 한국어 주소(`/quiz/`, `/result/`, `/privacy.html`, `/terms.html`)는 `/ko/`로 보내는 정적 페이지다.
 
 ## 로컬에서 보기
 
@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-브라우저에서 `http://127.0.0.1:4731` 을 연다. 영어는 `http://127.0.0.1:4731/en/`.
+브라우저에서 `http://127.0.0.1:4731` 을 연다. 언어 고르기 다음 한국어는 `http://127.0.0.1:4731/ko/`, 영어는 `http://127.0.0.1:4731/en/`.
 
 ```bash
 npm run build
@@ -19,18 +19,20 @@ npm run preview
 npm run check
 ```
 
-`check`는 문항, 결과 페이지, 공유 버튼, 관련 테스트 3장, 결과 이미지가 다 있는지 확인한다. 퀴즈 파일이 깨지면 그 파일 이름을 찍고 실패한다.
+`check`는 문항, 언어별 홈, 예전 주소의 이동 페이지, 결과 페이지의 noindex, 스토리 이미지, 관련 테스트가 고르게 붙는지 확인한다. 퀴즈 파일이 깨지면 그 파일 이름을 찍고 실패한다.
 
 ## 페이지
 
-- `/` 인기·최신 정렬과 태그 필터가 있는 카드 진열장
-- `/quiz/quiz-*.html` 카톡으로 들어오는 플레이 페이지. 상단에 홈, 다른 테스트 구경하기
-- `/result/result-*.html` 결과 카드, 카카오톡·링크 공유, 다시 하기, 관련 테스트 3장
-- `/en/`, `/en/quiz/quiz-*.html`, `/en/result/result-*.html` 같은 구성의 영어 페이지. 번역이 있는 테스트만 영어 진열장에 나온다
+- `/` 브라우저 언어를 제안만 하는 언어 고르기. 자동으로 보내지 않는다
+- `/ko/`, `/en/` 인기·최신 정렬과 태그 필터가 있는 카드 진열장. 그 언어에 없는 태그는 필터에서 빠진다
+- `/es/`, `/id/`, `/ja/` 테스트가 없으면 준비 중 홈. 언어 메뉴와 고르기에는 그대로 나온다
+- `/ko/quiz/quiz-*.html` 플레이 페이지. 상단에 홈, 다른 테스트 구경하기
+- `/ko/result/result-*.html` 결과 카드. 공유 링크로 들어오면 직접 해보기가 위에 있고, 방금 끝낸 경우에는 이미지 저장, 공유, 다시 하기 순이다. 검색에는 올리지 않는다
+- 예전 `/quiz/`, `/result/` 는 `/ko/` 로 보낸다
 
-헤더의 한국어 / English는 같은 테스트가 있으면 그 페이지로, 없으면 그 언어의 홈으로 간다. 양쪽 다 있는 페이지는 `hreflang`로 서로를 가리킨다.
+헤더의 🌐 메뉴는 같은 테스트가 있으면 그 페이지로, 없으면 그 언어의 홈으로 간다. 그 테스트를 가진 언어만 `hreflang`로 묶이고, `x-default`는 영어다.
 
-테스트는 언어마다 JSON 하나다. 한국어는 `src/quizzes/<id>.json`, 영어는 `src/quizzes/en/<id>.json`. `src/content.js`가 언어별로 그 폴더의 JSON을 읽는다. 파일을 넣고 `npm run dev` 또는 `npm run build`를 하면 HTML과 공유 이미지가 다시 만들어진다. 생성된 `index.html`, `quiz/`, `result/`, `en/`은 직접 고치지 않는다.
+테스트는 언어마다 JSON 하나다. 한국어는 `src/quizzes/<id>.json`, 다른 언어는 `src/quizzes/<언어>/<id>.json`. `src/content.js`가 언어별로 그 폴더의 JSON을 읽는다. 파일을 넣고 `npm run dev` 또는 `npm run build`를 하면 HTML과 공유 이미지가 다시 만들어진다. 생성된 `index.html`, `ko/`, `en/`, `quiz/`, `result/`는 직접 고치지 않는다.
 
 퀴즈 점수는 B를 고른 개수다. 3문제면 0~3, 5문제면 0~5. 결과마다 `score` 하나, 또는 `min`/`max` 범위를 적고, 0부터 문항 수까지를 빠짐없이 한 번씩 덮는다. 월드컵은 8강 고정 대진이다.
 
@@ -40,11 +42,11 @@ npm run check
 
 `kind`는 `quiz` 또는 `worldcup`이다.
 
-- `id` — 영문 소문자, 숫자, 하이픈. 플레이 주소는 `/quiz/quiz-<id>.html`, 결과 주소는 `/result/result-<id>-<결과 id>.html`
+- `id` — 영문 소문자, 숫자, 하이픈. 한국어 플레이 주소는 `/ko/quiz/quiz-<id>.html`, 결과 주소는 `/ko/result/result-<id>-<결과 id>.html`
 - `title`, `emoji`, `blurb` — 카드와 공유 문구
 - `hot` — 0 이상의 정수. 홈 인기 정렬에 쓰고, 카드에는 참여 수로 보인다. 클수록 앞이다
 - `published` — `YYYY-MM-DD`. 홈 최신 정렬에 쓴다. 가장 최근 날짜에 최신 도장, hot 상위 둘에 인기 도장이 붙는다
-- `tags` — 하나 이상. 홈 필터이고, 결과 페이지의 다른 테스트 3장은 태그가 많이 겹치는 순, 같으면 hot 순이다
+- `tags` — 하나 이상. 홈 필터이고, 그 언어에 테스트가 없는 태그는 버튼이 없다. 결과 페이지의 다른 테스트 3장은 같은 태그(또는 같은 `series`)를 먼저 두고, 그다음엔 언어 안의 테스트가 고르게 돌아가게 고른다
 
 태그는 이 여섯 개만 있다.
 
@@ -155,17 +157,17 @@ npm run check
 3. 같은 `id`면 `kind`, 결과 `id`, 점수 범위(`score` 또는 `min`/`max`)가 한국어와 같아야 한다. 문항 수와 결과 수도 그렇게 맞춰진다. 문구만 그 언어로 적는다.
 4. `npm run build` 다음 `npm run check`.
 
-주소는 `/en/quiz/quiz-<id>.html`, 결과는 `/en/result/result-<id>-<결과 id>.html`이다. 사이트맵에도 들어간다. 공유 이미지는 영어 문구로 다시 그려진다.
+주소는 `/en/quiz/quiz-<id>.html`, 결과는 `/en/result/result-<id>-<결과 id>.html`이다. 홈과 플레이 페이지는 사이트맵에 들어간다. 결과 페이지는 빠진다. 공유 이미지와 9:16 스토리 이미지는 그 언어 문구로 다시 그려진다.
 
-새 언어는 같은 방식으로 하나 더 붙인다.
+새 언어는 같은 방식으로 하나 더 붙인다. `es`, `id`, `ja`는 이미 등록되어 있고, 퀴즈 파일이 없으면 준비 중 홈만 나온다.
 
-1. `src/content.js`의 `locales`에 항목을 추가한다. `id`는 폴더 이름, `prefix`는 `/ja` 같은 주소 앞부분, `htmlLang`과 `ogLocale`은 그 언어 코드, `label`은 헤더에 보일 이름이다. 첫 항목은 한국어이고 `prefix`가 비어 있다. 이 항목의 주소를 바꾸면 기존 링크가 깨진다.
+1. `src/content.js`의 `locales`에 항목을 추가한다. `id`는 폴더 이름, `prefix`는 `/ja` 같은 주소 앞부분, `htmlLang`과 `ogLocale`은 그 언어 코드, `label`은 헤더에 보일 이름이다. 한국어 `prefix`는 `/ko`다.
 2. `src/i18n.js`의 `copy`에 같은 `id`로 화면 문구를 넣는다.
-3. `src/quizzes/<id>/<퀴즈 id>.json`을 넣는다.
+3. `src/quizzes/<id>/<퀴즈 id>.json`을 넣는다. 한국어만 폴더 없이 `src/quizzes/<퀴즈 id>.json`이다.
 
 ## 공유
 
-결과 페이지의 주소와 `og:image`가 고정이라, 카톡에 링크를 붙여 넣으면 결과 카드가 미리보기로 붙는다. 카카오 JavaScript 키 없이도 모바일은 공유 시트를, 데스크톱은 링크 복사를 쓴다.
+결과 페이지의 주소와 `og:image`가 고정이라, 메신저에 링크를 붙여 넣으면 결과 카드가 미리보기로 붙는다. 카카오 JavaScript 키가 없으면 카카오 버튼은 나오지 않고, 링크 복사와 기기의 공유 시트를 쓴다. 키는 빌드할 때 `KAKAO_JS_KEY`로 넣고, 그때만 한국어 결과에 카카오 버튼이 붙는다. 저장용 이미지는 1080×1920이고 결과 페이지에서 바로 받는다.
 
 카카오 피드 공유(앱 키)를 켜려면 카카오 개발자 콘솔에 도메인을 등록한 뒤, 결과 페이지 `<html>`에 `data-kakao-key`를 넣고 SDK 스크립트를 추가한다. 키는 브라우저에 노출되는 JavaScript 키만 쓴다.
 

@@ -1,4 +1,5 @@
 import "./page.js"
+import { markFinished, track } from "./track.js"
 
 const data = JSON.parse(document.querySelector("#cup-data").textContent)
 const stage = document.querySelector("#stage")
@@ -60,6 +61,8 @@ function pick(id) {
       return
     }
     if (winners.length === 1) {
+      markFinished(data.id, winners[0].id)
+      track("quiz_complete", { id: data.id, result: winners[0].id })
       window.location.href = `${data.prefix || ""}/result/result-${data.id}-${winners[0].id}.html`
       return
     }
@@ -80,6 +83,8 @@ function reset() {
 }
 
 document.querySelector("#restart")?.addEventListener("click", reset)
+
+track("quiz_start", { id: data.id })
 
 document.addEventListener("keydown", (event) => {
   const browse = document.querySelector("[data-browse]")

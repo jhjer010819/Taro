@@ -23,9 +23,22 @@ export const copy = {
     preparing: "문제 꺼내는 중이다.",
     restart: "처음부터 다시",
     shareKakao: "카카오톡으로 공유",
-    shareLink: "링크 공유하기",
+    shareLink: "링크 복사",
+    shareNative: "공유하기",
+    saveImage: "이미지 저장",
     retry: "다시 하기",
     more: "다른 테스트도 해보기",
+    nextTests: "다음에 할 테스트",
+    nextEmpty: "이 언어로는 이게 마지막이다. 다른 건 아직 준비 중이다.",
+    friendStamp: "친구가 받은 결과",
+    friendLead: "이건 친구가 받은 거다. 너는 다르게 나올 수도 있다.",
+    takeTest: "직접 해보기",
+    comingTitle: "이 언어는 아직 비어 있다",
+    comingBody: "테스트 만드는 중이다. 다른 언어로 먼저 해 봐.",
+    comingLink: "언어 고르기",
+    suggest: "브라우저가 한국어로 잡혀 있다.",
+    suggestGo: "한국어로 갈게",
+    soonBadge: "준비 중",
     finalResult: "최종 결과",
     commentLabel: "한줄평",
     footerNote: "재미로 보는 거다. 결과는 내일 아침이면 무효.",
@@ -59,7 +72,7 @@ export const copy = {
     unverified: "",
     cupPrompt: "더 당기는 쪽을 찍어.",
     cupFinal: "결승",
-    cupRoundTemplate: "{n}강",
+    cupRoundTemplate: "지금 {n}명",
     missingResult: "결과를 못 찾았다. 홈에서 다시 해 봐.",
     tags: {
       power: "병맛전투력",
@@ -157,8 +170,21 @@ export const copy = {
     restart: "Start over",
     shareKakao: "Share to KakaoTalk",
     shareLink: "Copy link",
+    shareNative: "Share",
+    saveImage: "Save image",
     retry: "Take it again",
     more: "More unhinged tests",
+    nextTests: "Next tests",
+    nextEmpty: "That's the only one in English so far. More are on the way.",
+    friendStamp: "Your friend got this",
+    friendLead: "This is their result. Yours might be completely different.",
+    takeTest: "Take the test yourself",
+    comingTitle: "Nothing in this language yet",
+    comingBody: "Tests are still being cooked. Try another language for now.",
+    comingLink: "Pick a language",
+    suggest: "Your browser is set to English.",
+    suggestGo: "Continue in English",
+    soonBadge: "Soon",
     finalResult: "Your result",
     commentLabel: "The take",
     footerNote: "Just for fun. Results expire by morning.",
@@ -265,6 +291,440 @@ export const copy = {
       <p>Results can change or come down at any time. This page is a description of the site, not a contract that claims legal force.</p>
       <h2>Who runs this</h2>
       <p>MyMallow. There is no public contact address on this site.</p>
+    </section>`,
+      },
+    ],
+  },
+  es: {
+    siteName: "Taro",
+    tagline: "Tests raros para cuando no sabes qué hacer",
+    skip: "Saltar al contenido",
+    home: "Inicio",
+    browse: "Ver otros tests",
+    close: "Cerrar",
+    here: " · estás aquí",
+    langLabel: "Idioma",
+    played: "jugadas",
+    start: "Empezar",
+    stampHot: "Top",
+    stampNew: "Nuevo",
+    sortLabel: "Orden",
+    sortHot: "Top",
+    sortNew: "Nuevo",
+    tagAll: "Todo",
+    empty: "Con esta etiqueta no hay nada. Dale a Todo.",
+    preparing: "Sacando las preguntas.",
+    restart: "Desde el principio",
+    shareKakao: "Compartir en KakaoTalk",
+    shareLink: "Copiar enlace",
+    shareNative: "Compartir",
+    saveImage: "Guardar imagen",
+    retry: "Otra vez",
+    more: "Más tests raros",
+    nextTests: "Siguientes tests",
+    nextEmpty: "En español, de momento, no hay más. Van en camino.",
+    friendStamp: "A tu amigo le salió esto",
+    friendLead: "Este es su resultado. El tuyo puede salir por otro lado.",
+    takeTest: "Haz el test tú",
+    comingTitle: "En español todavía no hay tests",
+    comingBody: "Los estamos armando, bien raros. Mientras, elige otro idioma y lía un rato.",
+    comingLink: "Elegir idioma",
+    suggest: "Tu navegador está en español.",
+    suggestGo: "Seguir en español",
+    soonBadge: "Pronto",
+    finalResult: "Tu resultado",
+    commentLabel: "El comentario",
+    footerNote: "Es por reírse. Mañana el resultado ya no vale.",
+    footerNav: "Info",
+    about: "Qué es esto",
+    privacy: "Privacidad",
+    terms: "Condiciones",
+    fontCredit: "Tipografía: Gmarket Sans · Gmarket",
+    kindCup: "Hasta que quede uno",
+    kindQuiz(n) {
+      return `${n} y listo`
+    },
+    shareText(quizTitle, resultTitle) {
+      return `[Taro] ${quizTitle}\nMe salió «${resultTitle}».\nTe toca.`
+    },
+    kickerQuiz: "TEST",
+    kickerCup: "COPA",
+    kickerResult: "RESULTADO",
+    kickerHome: "ENTRA",
+    cornerHome: "NO ES CIENCIA",
+    homeTitle: "Taro | tests raros para cuando no sabes qué hacer",
+    homeDescription: "Caos, chats, comida, aburrimiento. Elige uno y manda la tarjeta.",
+    ticker:
+      "※ NO ES CIENCIA ※ ES POR REÍRSE ※ CADUCA POR LA MAÑANA ※ MÁNDALO AL GRUPO ※ LA COMIDA VA EN SERIO ※ ",
+    stampScience: "No es ciencia",
+    stampGrade: "Sin verificar",
+    heroDesc: "¿Sin nada que hacer? Elige uno. Se acaba antes de que el chat se mueva.",
+    galleryTitle: "Los tests",
+    galleryDesc: "Arriba, los más jugados. Filtra por etiqueta o empieza por lo último.",
+    unverified: "No es ciencia. Cero verificación.",
+    cupPrompt: "Toca el que más te tire.",
+    cupFinal: "Final",
+    cupRoundTemplate: "Quedan {n}",
+    missingResult: "No aparece el resultado. Vuelve al inicio y prueba otra vez.",
+    tags: {
+      power: "Caos",
+      trend: "Tendencias",
+      bored: "Aburrimiento",
+      people: "Gente",
+      food: "Comida",
+      work: "Curro",
+    },
+    client: {
+      kakaoTry: "Hazlo tú también",
+      toastKakaoOk: "Enlace copiado para pegarlo en KakaoTalk.",
+      toastKakaoFail: "No se pudo copiar. Mantén pulsada la barra de dirección.",
+      toastLinkOk: "Enlace copiado. Pégalo en el chat.",
+      toastLinkFail: "No se pudo copiar. Cógelo de la barra de dirección.",
+    },
+    miss: {
+      title: "Esta página no está | Taro",
+      description: "Esa dirección no existe. Los tests están en el inicio.",
+      stamp: "Desapareció",
+      heading: "Esta página se esfumó.",
+      body: "Los tests están en el inicio. Elige uno y listo.",
+      home: "Al inicio",
+    },
+    infoPages: [
+      {
+        slug: "about",
+        title: "Qué es esto | Taro",
+        description: "Taro es un sitio para matar el rato, de MyMallow. Tests cortos, resultados absurdos.",
+        main: `<section class="miss doc">
+      <p class="stamp stamp--result">Nota</p>
+      <h1>Qué es esto</h1>
+      <p>Taro lo lleva MyMallow. Son tests cortos y eliminatorias tontas: te sale un resultado absurdo y lo puedes mandar al grupo.</p>
+      <p>El resultado es para reírse. No dice nada de tu personalidad, tu trabajo, tu salud ni tus relaciones.</p>
+      <h2>Quién lo lleva</h2>
+      <p>MyMallow</p>
+      <p>En el sitio no hay un contacto público.</p>
+    </section>`,
+      },
+      {
+        slug: "privacy",
+        title: "Privacidad | Taro",
+        description: "Taro no pide cuenta. Las respuestas se quedan en el navegador.",
+        main: `<section class="miss doc">
+      <p class="stamp stamp--result">Nota</p>
+      <h1>Privacidad</h1>
+      <p>Taro es un sitio de entretenimiento de MyMallow. No hace falta cuenta. Aquí solo está lo que el sitio hace de verdad. Escrito el 12 de noviembre de 2026.</p>
+      <h2>Qué se guarda</h2>
+      <p>Las respuestas se calculan en tu navegador para abrir la página de resultado. No se guardan en un servidor y no se crea ninguna cuenta.</p>
+      <h2>Compartir</h2>
+      <p>Si compartes un resultado, el título, una frase, la imagen y la dirección pasan a la hoja de compartir de tu dispositivo, o se copia el enlace. Taro no se queda una copia.</p>
+      <h2>Visitas y anuncios</h2>
+      <p>Hay un contador de visitas (Google Analytics) para ver qué páginas se abren. No hay anuncios. Las respuestas del test no se mandan ahí.</p>
+      <h2>Quién lo lleva</h2>
+      <p>MyMallow. En el sitio no hay un contacto público.</p>
+    </section>`,
+      },
+      {
+        slug: "terms",
+        title: "Condiciones | Taro",
+        description: "Taro es el sitio gratis de MyMallow. Los resultados son para reírse.",
+        main: `<section class="miss doc">
+      <p class="stamp stamp--result">Nota</p>
+      <h1>Condiciones</h1>
+      <p>Taro es un sitio gratis de MyMallow. Los resultados son para reírse. No son hechos ni un consejo profesional. Escrito el 12 de noviembre de 2026.</p>
+      <h2>Uso</h2>
+      <p>Se puede ver sin registrarse. Mandar el enlace de un resultado a un amigo también cuenta como uso.</p>
+      <h2>Resultados</h2>
+      <p>Los resultados pueden cambiar o desaparecer cuando sea. Esta página describe el sitio. No es un contrato.</p>
+      <h2>Quién lo lleva</h2>
+      <p>MyMallow. En el sitio no hay un contacto público.</p>
+    </section>`,
+      },
+    ],
+  },
+  id: {
+    siteName: "Taro",
+    tagline: "Tes iseng kalau lagi bosen",
+    skip: "Langsung ke isi",
+    home: "Beranda",
+    browse: "Lihat tes lain",
+    close: "Tutup",
+    here: " · lagi di sini",
+    langLabel: "Bahasa",
+    played: "main",
+    start: "Mulai",
+    stampHot: "Ramai",
+    stampNew: "Baru",
+    sortLabel: "Urutan",
+    sortHot: "Ramai",
+    sortNew: "Baru",
+    tagAll: "Semua",
+    empty: "Tag ini masih kosong. Pencet Semua aja.",
+    preparing: "Soalnya lagi dikeluarkan.",
+    restart: "Dari awal",
+    shareKakao: "Bagikan ke KakaoTalk",
+    shareLink: "Salin tautan",
+    shareNative: "Bagikan",
+    saveImage: "Simpan gambar",
+    retry: "Coba lagi",
+    more: "Tes aneh lainnya",
+    nextTests: "Tes berikutnya",
+    nextEmpty: "Yang bahasa Indonesia baru ini. Yang lain menyusul.",
+    friendStamp: "Temenmu dapat ini",
+    friendLead: "Ini hasil dia. Punyamu bisa beda jauh.",
+    takeTest: "Coba sendiri",
+    comingTitle: "Belum ada tes bahasa Indonesia",
+    comingBody: "Lagi dimasak. Sambil nunggu, main yang bahasa lain dulu.",
+    comingLink: "Pilih bahasa",
+    suggest: "Browser-nya pakai bahasa Indonesia.",
+    suggestGo: "Lanjut bahasa Indonesia",
+    soonBadge: "Segera",
+    finalResult: "Hasilmu",
+    commentLabel: "Komentarnya",
+    footerNote: "Buat iseng. Besok paginya hasilnya hangus.",
+    footerNav: "Info",
+    about: "Tentang",
+    privacy: "Privasi",
+    terms: "Ketentuan",
+    fontCredit: "Huruf: Gmarket Sans · Gmarket",
+    kindCup: "Sampai sisa satu",
+    kindQuiz(n) {
+      return `Pilih ${n}, beres`
+    },
+    shareText(quizTitle, resultTitle) {
+      return `[Taro] ${quizTitle}\nAku dapat "${resultTitle}".\nGiliranmu.`
+    },
+    kickerQuiz: "TES",
+    kickerCup: "CUP",
+    kickerResult: "HASIL",
+    kickerHome: "MASUK",
+    cornerHome: "BUKAN SAINS",
+    homeTitle: "Taro | tes iseng kalau lagi bosen",
+    homeDescription: "Kacau, chat, makan, bosen. Pilih satu, kirim kartunya.",
+    ticker:
+      "※ BUKAN SAINS ※ BUAT ISENG ※ BESOK PAGI HANGUS ※ LEMPAR KE GRUP ※ JAJAN ITU SERIUS ※ ",
+    stampScience: "Bukan sains",
+    stampGrade: "Belum dicek",
+    heroDesc: "Lagi bosen? Pilih satu. Selesai sebelum grup-nya pindah topik.",
+    galleryTitle: "Tesnya",
+    galleryDesc: "Yang paling rame di atas. Saring pakai tag, atau mulai dari yang baru.",
+    unverified: "Bukan sains. Nol verifikasi.",
+    cupPrompt: "Pencet yang lebih menggiurkan.",
+    cupFinal: "Final",
+    cupRoundTemplate: "Sisa {n}",
+    missingResult: "Hasilnya tidak ketemu. Balik ke beranda, coba lagi.",
+    tags: {
+      power: "Kacau",
+      trend: "Tren",
+      bored: "Iseng",
+      people: "Orang",
+      food: "Makanan",
+      work: "Kerja",
+    },
+    client: {
+      kakaoTry: "Coba juga",
+      toastKakaoOk: "Tautan tersalin, tinggal tempel di KakaoTalk.",
+      toastKakaoFail: "Gagal menyalin. Tekan lama bilah alamat.",
+      toastLinkOk: "Tautan tersalin. Tempel di chat.",
+      toastLinkFail: "Gagal menyalin. Ambil dari bilah alamat.",
+    },
+    miss: {
+      title: "Halaman ini tidak ada | Taro",
+      description: "Alamat itu bukan apa-apa. Tesnya di beranda.",
+      stamp: "Hilang",
+      heading: "Halaman ini menguap.",
+      body: "Tesnya di beranda. Pilih satu, selesai.",
+      home: "Ke beranda",
+    },
+    infoPages: [
+      {
+        slug: "about",
+        title: "Tentang | Taro",
+        description: "Taro situs iseng dari MyMallow. Tes pendek, hasil ngaco, bukan sains.",
+        main: `<section class="miss doc">
+      <p class="stamp stamp--result">Catatan</p>
+      <h1>Tentang</h1>
+      <p>Taro dijalankan MyMallow. Tes pendek dan bagan iseng yang kasih hasil ngaco, siap dilempar ke grup.</p>
+      <p>Hasilnya hiburan. Tidak menilai kepribadian, kerjaan, kesehatan, atau hubunganmu.</p>
+      <h2>Yang menjalankan</h2>
+      <p>MyMallow</p>
+      <p>Tidak ada kontak publik di situs ini.</p>
+    </section>`,
+      },
+      {
+        slug: "privacy",
+        title: "Privasi | Taro",
+        description: "Taro tanpa akun. Jawaban tetap di browser.",
+        main: `<section class="miss doc">
+      <p class="stamp stamp--result">Catatan</p>
+      <h1>Privasi</h1>
+      <p>Taro situs hiburan dari MyMallow. Tanpa akun. Halaman ini cuma menceritakan yang benar-benar dilakukan situs. Ditulis 12 November 2026.</p>
+      <h2>Yang disimpan</h2>
+      <p>Jawaban dihitung di browsermu supaya halaman hasil bisa terbuka. Tidak disimpan di server, dan tidak ada akun yang dibuat.</p>
+      <h2>Berbagi</h2>
+      <p>Kalau kamu berbagi hasil, judul, kalimat pendek, alamat gambar, dan alamat halaman masuk ke lembar berbagi perangkatmu, atau tautannya disalin. Taro tidak menyimpan salinannya.</p>
+      <h2>Kunjungan dan iklan</h2>
+      <p>Ada penghitung kunjungan (Google Analytics) untuk melihat halaman yang dibuka. Tidak ada iklan. Jawaban tes tidak dikirim ke sana.</p>
+      <h2>Yang menjalankan</h2>
+      <p>MyMallow. Tidak ada kontak publik di situs ini.</p>
+    </section>`,
+      },
+      {
+        slug: "terms",
+        title: "Ketentuan | Taro",
+        description: "Taro situs gratis MyMallow. Hasilnya buat iseng.",
+        main: `<section class="miss doc">
+      <p class="stamp stamp--result">Catatan</p>
+      <h1>Ketentuan</h1>
+      <p>Taro situs gratis dari MyMallow. Hasil tes buat iseng. Bukan fakta dan bukan nasihat profesional. Ditulis 12 November 2026.</p>
+      <h2>Pakai situs</h2>
+      <p>Bisa dilihat tanpa daftar. Mengirim tautan hasil ke teman juga termasuk pemakaian.</p>
+      <h2>Hasil</h2>
+      <p>Hasil bisa berubah atau diturunkan kapan saja. Halaman ini menjelaskan situs, bukan kontrak.</p>
+      <h2>Yang menjalankan</h2>
+      <p>MyMallow. Tidak ada kontak publik di situs ini.</p>
+    </section>`,
+      },
+    ],
+  },
+  ja: {
+    siteName: "タロ",
+    tagline: "暇なときのふざけテスト",
+    skip: "本文へ",
+    home: "ホーム",
+    browse: "ほかのテストを見る",
+    close: "閉じる",
+    here: " · いまここ",
+    langLabel: "言語",
+    played: "回",
+    start: "はじめる",
+    stampHot: "人気",
+    stampNew: "新しい",
+    sortLabel: "ならべ方",
+    sortHot: "人気",
+    sortNew: "新しい",
+    tagAll: "全部",
+    empty: "このタグはまだ空だ。全部を押して。",
+    preparing: "問題を出してる。",
+    restart: "最初から",
+    shareKakao: "カカオトークで共有",
+    shareLink: "リンクをコピー",
+    shareNative: "シェアする",
+    saveImage: "画像を保存",
+    retry: "もう一回",
+    more: "ほかのふざけテスト",
+    nextTests: "次のテスト",
+    nextEmpty: "日本語はまだこれだけ。ほかは準備中。",
+    friendStamp: "友だちはこの結果",
+    friendLead: "これは友だちの結果だよ。きみは全然ちがうかも。",
+    takeTest: "自分でやってみる",
+    comingTitle: "日本語のテストはまだない",
+    comingBody: "いま作ってるところ。先にほかの言語で遊んでて。",
+    comingLink: "言語を選ぶ",
+    suggest: "ブラウザの言語は日本語だよ。",
+    suggestGo: "日本語で見る",
+    soonBadge: "準備中",
+    finalResult: "きみの結果",
+    commentLabel: "ひとこと",
+    footerNote: "ネタだよ。結果は朝には無効。",
+    footerNav: "案内",
+    about: "このサイト",
+    privacy: "プライバシー",
+    terms: "利用の話",
+    fontCredit: "書体 Gmarket Sans · Gmarket",
+    kindCup: "ひとつ残るまで",
+    kindQuiz(n) {
+      return `${n}個選んだら終わり`
+    },
+    shareText(quizTitle, resultTitle) {
+      return `[タロ] ${quizTitle}\n結果は「${resultTitle}」。\nきみもやって。`
+    },
+    kickerQuiz: "クイズ",
+    kickerCup: "対決",
+    kickerResult: "結果",
+    kickerHome: "入場",
+    cornerHome: "科学じゃない",
+    homeTitle: "タロ | 暇なときのふざけテスト",
+    homeDescription: "カオス、チャット、ごはん、暇つぶし。ひとつ選んでカードを投げて。",
+    ticker: "※ 科学じゃない ※ ネタ ※ 朝には無効 ※ グループに投げろ ※ 夜食は本気 ※ ",
+    stampScience: "科学じゃない",
+    stampGrade: "未検証",
+    heroDesc: "暇ならどれか。チャットが次に進む前に終わる。",
+    galleryTitle: "テスト置き場",
+    galleryDesc: "よく遊ばれてる順。タグで絞っても、新しい順でもいい。",
+    unverified: "科学じゃない。検証ゼロ。",
+    cupPrompt: "ほしいほうを押せ。",
+    cupFinal: "決勝",
+    cupRoundTemplate: "あと{n}人",
+    missingResult: "結果が見つからない。ホームからもう一回。",
+    tags: {
+      power: "カオス",
+      trend: "トレンド",
+      bored: "暇つぶし",
+      people: "人間関係",
+      food: "ごはん",
+      work: "仕事",
+    },
+    client: {
+      kakaoTry: "きみもやって",
+      toastKakaoOk: "カカオトークに貼れるリンクをコピーした。",
+      toastKakaoFail: "コピーできない。アドレスバーを長押しして。",
+      toastLinkOk: "リンクをコピーした。チャットに貼って。",
+      toastLinkFail: "コピーできない。アドレスバーからコピーして。",
+    },
+    miss: {
+      title: "このページはない | タロ",
+      description: "そのアドレスはない。テストはホームにある。",
+      stamp: "消失",
+      heading: "このページは蒸発した。",
+      body: "テストはホームにある。ひとつ選べばすぐ終わる。",
+      home: "ホームへ",
+    },
+    infoPages: [
+      {
+        slug: "about",
+        title: "このサイト | タロ",
+        description: "タロは MyMallow の暇つぶしサイト。短いテストとふざけた結果。",
+        main: `<section class="miss doc">
+      <p class="stamp stamp--result">案内</p>
+      <h1>このサイト</h1>
+      <p>タロは MyMallow がやってる暇つぶしサイトだよ。短いテストと対決で変な結果が出て、それをグループに投げられる。</p>
+      <p>結果はネタ。性格も仕事も健康も人間関係も、判定しない。</p>
+      <h2>運営</h2>
+      <p>MyMallow</p>
+      <p>このサイトに公開の連絡先はない。</p>
+    </section>`,
+      },
+      {
+        slug: "privacy",
+        title: "プライバシー | タロ",
+        description: "タロはアカウントなし。答えはブラウザの中だけ。",
+        main: `<section class="miss doc">
+      <p class="stamp stamp--result">案内</p>
+      <h1>プライバシー</h1>
+      <p>タロは MyMallow の娯楽サイト。アカウントはいらない。ここには、サイトが実際にやってることだけ書いた。2026年11月12日。</p>
+      <h2>保存</h2>
+      <p>答えは結果ページを出すために、使ってるブラウザの中だけで計算する。サーバーには残さない。アカウントも作らない。</p>
+      <h2>共有</h2>
+      <p>結果を共有すると、タイトル、短い文、画像のアドレス、ページのアドレスが端末の共有シートに渡るか、リンクがコピーされる。タロはそのコピーを持たない。</p>
+      <h2>アクセスと広告</h2>
+      <p>どのページが開かれたかを見るために Google Analytics を入れてある。広告はない。テストの答えはそこへ送らない。</p>
+      <h2>運営</h2>
+      <p>MyMallow。このサイトに公開の連絡先はない。</p>
+    </section>`,
+      },
+      {
+        slug: "terms",
+        title: "利用の話 | タロ",
+        description: "タロは MyMallow の無料の娯楽サイト。結果はネタ。",
+        main: `<section class="miss doc">
+      <p class="stamp stamp--result">案内</p>
+      <h1>利用の話</h1>
+      <p>タロは MyMallow の無料の娯楽サイト。結果はネタで、事実の判断でも専門の助言でもない。2026年11月12日。</p>
+      <h2>利用</h2>
+      <p>登録なしで見られる。結果のリンクを友だちに送るのも利用のうち。</p>
+      <h2>結果</h2>
+      <p>結果はいつでも変わるか、降りる。このページはサイトの説明で、契約書ではない。</p>
+      <h2>運営</h2>
+      <p>MyMallow。このサイトに公開の連絡先はない。</p>
     </section>`,
       },
     ],

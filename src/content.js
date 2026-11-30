@@ -10,14 +10,15 @@ export const site = {
   tagline: "심심하면 뇌 끄는 테스트장",
 }
 
-// First locale is the default and keeps the original URLs (empty prefix).
-// Another language is a folder under src/quizzes plus a matching copy block.
+// Korean quiz JSON stays in src/quizzes/*.json (dir: null). Other languages are
+// src/quizzes/<dir>/*.json. Every locale has a URL prefix. Korean used to live
+// at the root; those paths are static redirects to /ko/. x-default is English.
 export const locales = [
   {
     id: "ko",
     htmlLang: "ko",
     ogLocale: "ko_KR",
-    prefix: "",
+    prefix: "/ko",
     label: "한국어",
     dir: null,
   },
@@ -29,9 +30,35 @@ export const locales = [
     label: "English",
     dir: "en",
   },
+  {
+    id: "es",
+    htmlLang: "es",
+    ogLocale: "es_ES",
+    prefix: "/es",
+    label: "Español",
+    dir: "es",
+  },
+  {
+    id: "id",
+    htmlLang: "id",
+    ogLocale: "id_ID",
+    prefix: "/id",
+    label: "Bahasa Indonesia",
+    dir: "id",
+  },
+  {
+    id: "ja",
+    htmlLang: "ja",
+    ogLocale: "ja_JP",
+    prefix: "/ja",
+    label: "日本語",
+    dir: "ja",
+  },
 ]
 
-export const defaultLocale = locales[0].id
+// Content source of truth (kind, result ids, score ranges). Not the public x-default.
+export const defaultLocale = "ko"
+export const xDefaultLocale = "en"
 
 export function localeById(id) {
   return locales.find((locale) => locale.id === id) ?? locales[0]
@@ -121,6 +148,14 @@ export function loadQuizDirectory(dir, label) {
 function loadLocaleQuizzes(locale) {
   const dir = locale.dir ? join(quizDir, locale.dir) : quizDir
   const label = locale.dir ? `src/quizzes/${locale.dir}` : "src/quizzes"
+  if (locale.dir) {
+    try {
+      readdirSync(dir)
+    } catch (error) {
+      if (error?.code === "ENOENT") return []
+      fail(label, error.message)
+    }
+  }
   const loaded = loadQuizDirectory(dir, label)
   for (const quiz of loaded) quiz.locale = locale.id
   return loaded
@@ -151,6 +186,22 @@ export function resultHref(quiz, result, localeId = quiz?.locale || defaultLocal
   return `${localeById(localeId).prefix}/result/result-${quiz.id}-${result.id}.html`
 }
 
+export function pageHref(localeId, page) {
+  if (!page) return null
+  if (page.type === "home" || page.type === "miss") return homeHref(localeId)
+  if (page.type === "info") return `${localeById(localeId).prefix}/${page.slug}.html`
+  const quiz = findQuiz(localeId, page.id)
+  if (!quiz) return null
+  if (page.type === "quiz") return quizHref(quiz, localeId)
+  const result = resultsOf(quiz).find((item) => item.id === page.resultId)
+  if (!result) return null
+  return resultHref(quiz, result, localeId)
+}
+
+export function xDefaultPath(page) {
+  return pageHref(xDefaultLocale, page) ?? homeHref(xDefaultLocale)
+}
+
 export function kindLabel(quiz, localeId = quiz?.locale || defaultLocale) {
   const strings = copyFor(localeId)
   if (quiz.kind === "worldcup") return strings.kindCup
@@ -162,18 +213,92 @@ export function tagLabel(id, localeId = defaultLocale) {
 }
 
 export function formatHot(n, localeId = defaultLocale) {
-  if (localeId !== "ko") {
-    if (n >= 1000) {
-      const thousands = Math.round((n / 1000) * 10) / 10
-      return `${thousands.toFixed(1).replace(/\.0$/, "")}k`
+  if (localeId === "ko") {
+    if (n >= 10000) {
+      const man = Math.round((n / 10000) * 10) / 10
+      return `${man.toFixed(1).replace(/\.0$/, "")}만`
     }
-    return new Intl.NumberFormat("en-US").format(n)
+    return new Intl.NumberFormat("ko-KR").format(n)
   }
-  if (n >= 10000) {
-    const man = Math.round((n / 10000) * 10) / 10
-    return `${man.toFixed(1).replace(/\.0$/, "")}만`
+  if (localeId === "ja") {
+    if (n >= 10000) {
+      const man = Math.round((n / 10000) * 10) / 10
+      return `${man.toFixed(1).replace(/\.0$/, "")}万`
+    }
+    return new Intl.NumberFormat("ja-JP").format(n)
   }
-  return new Intl.NumberFormat("ko-KR").format(n)
+  if (n >= 1000) {
+    const thousands = Math.round((n / 1000) * 10) / 10
+    return `${thousands.toFixed(1).replace(/\.0$/, "")}k`
+  }
+  const locale = localeById(localeId)
+  return new Intl.NumberFormat(locale.htmlLang).format(n)
+}
+
+function sharesGroup(a, b) {
+  if (a.series && b.series && a.series === b.series) return true
+  return a.tags.some((tag) => b.tags.includes(tag))
+}
+
+// Same tag (or the same `series` string, when a quiz has one) comes first.
+// Within that tier, the least-shown quizzes rotate in so one hot cluster
+// cannot take every slot. A quiz that falls two appearances behind is pulled
+// in even across tags, then a repair pass covers anything still at zero.
+export function relatedQuizzes(list, count = 3) {
+  const picks = new Map()
+  const shown = new Map(list.map((quiz) => [quiz.id, 0]))
+  const indexOf = new Map(list.map((quiz, index) => [quiz.id, index]))
+
+  list.forEach((host, hostIndex) => {
+    const ranked = list
+      .filter((other) => other.id !== host.id)
+      .sort((a, b) => {
+        const gap = shown.get(a.id) - shown.get(b.id)
+        if (gap <= -2) return -1
+        if (gap >= 2) return 1
+        const aSame = sharesGroup(host, a) ? 0 : 1
+        const bSame = sharesGroup(host, b) ? 0 : 1
+        if (aSame !== bSame) return aSame - bSame
+        if (gap !== 0) return gap
+        const span = list.length
+        const aTurn = (indexOf.get(a.id) - hostIndex + span) % span
+        const bTurn = (indexOf.get(b.id) - hostIndex + span) % span
+        return aTurn - bTurn
+      })
+    const chosen = ranked.slice(0, Math.min(count, ranked.length))
+    picks.set(host.id, chosen)
+    for (const item of chosen) shown.set(item.id, shown.get(item.id) + 1)
+  })
+
+  for (const quiz of list) {
+    if ((shown.get(quiz.id) ?? 0) > 0) continue
+    let best = null
+    for (const host of list) {
+      if (host.id === quiz.id) continue
+      const chosen = picks.get(host.id) ?? []
+      if (chosen.some((item) => item.id === quiz.id)) continue
+      let worst = -1
+      let worstCount = -1
+      chosen.forEach((item, index) => {
+        const times = shown.get(item.id) ?? 0
+        if (times > worstCount) {
+          worstCount = times
+          worst = index
+        }
+      })
+      if (worst < 0 || worstCount < 2) continue
+      const score = (sharesGroup(host, quiz) ? 10 : 0) + worstCount
+      if (!best || score > best.score) best = { hostId: host.id, worst, score }
+    }
+    if (!best) continue
+    const chosen = picks.get(best.hostId)
+    const removed = chosen[best.worst]
+    chosen[best.worst] = quiz
+    shown.set(removed.id, shown.get(removed.id) - 1)
+    shown.set(quiz.id, (shown.get(quiz.id) ?? 0) + 1)
+  }
+
+  return picks
 }
 
 export function resultBounds(result) {

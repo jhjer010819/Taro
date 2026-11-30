@@ -1,4 +1,4 @@
-import { mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs"
+import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
@@ -15,11 +15,17 @@ import {
   quizSource,
   quizzes,
   quizzesByLocale,
+  relatedQuizzes,
   resultForScore,
   resultHref,
   resultsOf,
   site,
+  tagLabel,
+  tags,
+  xDefaultLocale,
+  xDefaultPath,
 } from "../src/content.js"
+import { copyFor } from "../src/i18n.js"
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..")
 assertContent()
@@ -36,31 +42,60 @@ function pngSize(path) {
   return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20), bytes: buf.length }
 }
 
-const ui = {
-  ko: {
-    browse: "다른 테스트 구경하기",
-    shareKakao: "카카오톡으로 공유",
-    shareLink: "링크 공유하기",
-    retry: "다시 하기",
-    more: "다른 테스트도 해보기",
-    homeTags: ["#병맛전투력", "#트렌드", "#심심풀이"],
-    lang: "ko",
-    ogLocale: "ko_KR",
-    unverified: "",
-    copied: "링크 복사함. 대화방에 붙여넣어.",
-  },
-  en: {
-    browse: "Browse tests",
-    shareKakao: "Share to KakaoTalk",
-    shareLink: "Copy link",
-    retry: "Take it again",
-    more: "More unhinged tests",
-    homeTags: ["#Food", "#Bored", "#Chaos"],
-    lang: "en",
-    ogLocale: "en_US",
-    unverified: "Not science, 100% unverified",
-    copied: "Link copied. Paste it in the chat.",
-  },
+function homePath(locale) {
+  return `${locale.prefix.replace(/^\//, "")}/index.html`
+}
+
+function assertRedirect(html, file, target) {
+  if (!html.includes(`http-equiv="refresh" content="0; url=${target}"`)) {
+    throw new Error(`${file} missing refresh to ${target}`)
+  }
+  if (!html.includes(`location.replace(${JSON.stringify(target)})`)) {
+    throw new Error(`${file} missing location.replace ${target}`)
+  }
+  if (!html.includes(`rel="canonical" href="${site.url}${target}"`)) {
+    throw new Error(`${file} missing canonical ${target}`)
+  }
+  if (!html.includes('name="robots" content="noindex"')) throw new Error(`${file} redirect should be noindex`)
+}
+
+function assertSwitch(html, file, locale, page) {
+  if (!html.includes("🌐")) throw new Error(`${file} missing language menu`)
+  if (html.includes('class="lang-switch"')) throw new Error(`${file} still has the old language toggle`)
+  for (const other of locales) {
+    const href = pageHref(other.id, page) ?? homeHref(other.id)
+    if (!html.includes(`href="${href}"`)) throw new Error(`${file} missing switch ${other.id} -> ${href}`)
+    const alternate = `rel="alternate" hreflang="${other.htmlLang}"`
+    const hasPage = Boolean(pageHref(other.id, page)) && (page.type !== "home" || quizzesByLocale[other.id].length > 0)
+    if (page.type === "home" && quizzesByLocale[locale.id].length === 0) {
+      if (html.includes(alternate)) throw new Error(`${file} empty home should not hreflang ${other.id}`)
+      continue
+    }
+    if (hasPage && other.id !== locale.id) {
+      const absolute = `${site.url}${href}`
+      if (!html.includes(`hreflang="${other.htmlLang}" href="${absolute}"`)) {
+        throw new Error(`${file} missing hreflang ${other.id}`)
+      }
+    } else if (other.id !== locale.id && page.type !== "info" && html.includes(alternate)) {
+      throw new Error(`${file} unexpected hreflang ${other.id}`)
+    }
+  }
+  const xHref = page.type === "home" && quizzesByLocale[locale.id].length === 0
+    ? `${site.url}${homeHref(xDefaultLocale)}`
+    : `${site.url}${xDefaultPath(page)}`
+  if (!html.includes(`hreflang="x-default" href="${xHref}"`)) {
+    throw new Error(`${file} x-default should be ${xHref}`)
+  }
+}
+
+function pageHref(localeId, page) {
+  if (page.type === "home") return quizzesByLocale[localeId].length > 0 ? homeHref(localeId) : null
+  if (page.type === "info") return `${locales.find((item) => item.id === localeId).prefix}/${page.slug}.html`
+  const quiz = findQuiz(localeId, page.id)
+  if (!quiz) return null
+  if (page.type === "quiz") return quizHref(quiz, localeId)
+  const result = resultsOf(quiz).find((item) => item.id === page.resultId)
+  return result ? resultHref(quiz, result, localeId) : null
 }
 
 function assertOg(html, file) {
@@ -71,59 +106,65 @@ function assertOg(html, file) {
   if (size.width !== 1200 || size.height !== 630) throw new Error(`${local} ${size.width}x${size.height}`)
 }
 
-function homePath(locale) {
-  return locale.id === "ko" ? "index.html" : `${locale.prefix.slice(1)}/index.html`
+const picker = read("index.html")
+if (!picker.includes("data-picker")) throw new Error("root should be the language picker")
+if (picker.includes('http-equiv="refresh"')) throw new Error("root must not auto-redirect")
+if (!picker.includes('data-suggest')) throw new Error("root missing suggestion bar")
+if (!picker.includes(`hreflang="x-default" href="${site.url}${homeHref(xDefaultLocale)}"`)) {
+  throw new Error("root x-default should be English")
 }
+for (const locale of locales) {
+  if (!picker.includes(`data-locale="${locale.id}"`)) throw new Error(`picker missing ${locale.id}`)
+  if (!picker.includes(`href="${homeHref(locale.id)}"`)) throw new Error(`picker missing link ${locale.id}`)
+}
+const notFound = read("404.html")
+if (notFound.includes('http-equiv="refresh"')) throw new Error("root 404 must not redirect")
+if (!notFound.includes('name="robots" content="noindex"')) throw new Error("root 404 noindex")
 
 for (const locale of locales) {
-  const strings = ui[locale.id]
-  if (!strings) throw new Error(`check.mjs missing UI needles for ${locale.id}`)
+  const strings = copyFor(locale.id)
   const list = quizzesByLocale[locale.id]
-  const home = read(homePath(locale))
-  if (!home.includes(`<html lang="${strings.lang}">`)) throw new Error(`${locale.id} home lang`)
-  if (!home.includes(`property="og:locale" content="${strings.ogLocale}"`)) throw new Error(`${locale.id} home og locale`)
-  if (!home.includes(strings.copied)) throw new Error(`${locale.id} home missing share copy`)
-  for (const tag of strings.homeTags) {
-    if (!home.includes(tag)) throw new Error(`${locale.id} home missing ${tag}`)
+  const homeFile = homePath(locale)
+  const home = read(homeFile)
+  if (!home.includes(`<html lang="${locale.htmlLang}">`)) throw new Error(`${locale.id} home lang`)
+  if (!home.includes(`property="og:locale" content="${locale.ogLocale}"`)) throw new Error(`${locale.id} home og locale`)
+  if (!home.includes(strings.client.toastLinkOk)) throw new Error(`${locale.id} home missing share copy`)
+  if (strings.unverified && list.length > 0 && !home.includes(strings.unverified)) {
+    throw new Error(`${locale.id} home missing unverified line`)
   }
-  if (strings.unverified && !home.includes(strings.unverified)) throw new Error(`${locale.id} home missing unverified line`)
-  for (const other of locales) {
-    if (other.id === locale.id) continue
-    const href = `${site.url}${homeHref(other.id)}`
-    if (!home.includes(`hreflang="${other.htmlLang}" href="${href}"`)) {
-      throw new Error(`${locale.id} home missing hreflang ${other.id}`)
+  assertSwitch(home, homeFile, locale, { type: "home" })
+  assertOg(home, homeFile)
+  const used = new Set(list.flatMap((quiz) => quiz.tags))
+  if (list.length === 0) {
+    if (!home.includes(strings.comingTitle)) throw new Error(`${locale.id} home missing coming soon`)
+    if (home.includes("data-tag=")) throw new Error(`${locale.id} empty home shows tag filters`)
+  } else {
+    for (const tag of tags) {
+      const marker = `data-tag="${tag.id}"`
+      if (used.has(tag.id) && !home.includes(marker)) throw new Error(`${locale.id} home missing tag ${tag.id}`)
+      if (!used.has(tag.id) && home.includes(marker)) throw new Error(`${locale.id} home shows empty tag ${tag.id}`)
+      if (used.has(tag.id) && !home.includes(`#${tagLabel(tag.id, locale.id)}`)) {
+        throw new Error(`${locale.id} home missing label ${tag.id}`)
+      }
     }
-    if (!home.includes(`href="${homeHref(other.id)}"`)) throw new Error(`${locale.id} home missing switch ${other.id}`)
   }
-  assertOg(home, homePath(locale))
 
+  const picks = relatedQuizzes(list)
+  const shown = new Map(list.map((quiz) => [quiz.id, 0]))
   for (const quiz of list) {
     if (!home.includes(quiz.title)) throw new Error(`${locale.id} home missing ${quiz.title}`)
     if (!home.includes(quizHref(quiz, locale.id))) throw new Error(`${locale.id} home missing link ${quiz.id}`)
     const playFile = quizHref(quiz, locale.id).slice(1)
     const play = read(playFile)
-    if (!play.includes(`<html lang="${strings.lang}">`)) throw new Error(`${playFile} lang`)
+    if (!play.includes(`<html lang="${locale.htmlLang}">`)) throw new Error(`${playFile} lang`)
     if (!play.includes(strings.browse)) throw new Error(`${playFile} missing browse`)
     if (!play.includes("🏠")) throw new Error(`${playFile} missing home`)
     if (strings.unverified && !play.includes(strings.unverified)) throw new Error(`${playFile} missing unverified line`)
     assertOg(play, playFile)
-    for (const other of locales) {
-      if (other.id === locale.id) continue
-      const twin = findQuiz(other.id, quiz.id)
-      if (twin) {
-        const href = `${site.url}${quizHref(twin, other.id)}`
-        if (!play.includes(`hreflang="${other.htmlLang}" href="${href}"`)) {
-          throw new Error(`${playFile} missing hreflang ${other.id}`)
-        }
-        if (!play.includes(`href="${quizHref(twin, other.id)}"`)) throw new Error(`${playFile} missing switch ${other.id}`)
-      } else if (play.includes(`rel="alternate" hreflang="${other.htmlLang}"`)) {
-        throw new Error(`${playFile} unexpected hreflang ${other.id}`)
-      } else if (!play.includes(`href="${homeHref(other.id)}"`)) {
-        throw new Error(`${playFile} missing home switch ${other.id}`)
-      }
-    }
+    assertSwitch(play, playFile, locale, { type: "quiz", id: quiz.id })
     if (quiz.kind === "quiz") {
       if (!play.includes("quiz-data")) throw new Error(`${playFile} missing data`)
+      if (!play.includes("quiz_start") && !play.includes("/src/quiz.js")) throw new Error(`${playFile} missing quiz script`)
       for (const question of quiz.questions) {
         if (!play.includes(question.q)) throw new Error(`${playFile} missing question`)
       }
@@ -137,50 +178,102 @@ for (const locale of locales) {
     } else if (!play.includes("cup-data") || !play.includes(quiz.fighters[0].name)) {
       throw new Error(`${playFile} missing bracket`)
     }
+    const related = picks.get(quiz.id) ?? []
     for (const result of resultsOf(quiz)) {
       const file = resultHref(quiz, result, locale.id).slice(1)
       const html = read(file)
-      const needles = [result.title, result.summary, result.comment, strings.shareKakao, strings.shareLink, strings.retry]
-      const pool = list.filter((item) => item.id !== quiz.id)
-      if (pool.length > 0) needles.push(strings.more)
+      const needles = [
+        result.title,
+        result.summary,
+        result.comment,
+        strings.shareLink,
+        strings.saveImage,
+        strings.retry,
+        strings.takeTest,
+        strings.friendStamp,
+        strings.nextTests,
+      ]
       for (const needle of needles) {
         if (!html.includes(needle)) throw new Error(`${file} missing ${needle}`)
       }
-      if (!html.includes(`<html lang="${strings.lang}">`)) throw new Error(`${file} lang`)
-      if (!html.includes(`property="og:locale" content="${strings.ogLocale}"`)) throw new Error(`${file} og locale`)
+      if (!html.includes(`<html lang="${locale.htmlLang}">`)) throw new Error(`${file} lang`)
+      if (!html.includes(`property="og:locale" content="${locale.ogLocale}"`)) throw new Error(`${file} og locale`)
+      if (!html.includes('name="robots" content="noindex, follow"')) throw new Error(`${file} missing noindex`)
+      if (!html.includes('property="og:image"')) throw new Error(`${file} missing og image`)
+      if (!html.includes('data-mode="friend"')) throw new Error(`${file} missing friend mode`)
+      if (!html.includes("data-own-actions")) throw new Error(`${file} missing own actions`)
       if (strings.unverified && !html.includes(strings.unverified)) throw new Error(`${file} missing unverified line`)
-      const curated = pool.filter((item) => html.includes(item.title))
-      const need = Math.min(3, pool.length)
-      if (curated.length < need) throw new Error(`${file} curated ${curated.length}`)
-      assertOg(html, file)
-      for (const other of locales) {
-        if (other.id === locale.id) continue
-        const twin = findQuiz(other.id, quiz.id)
-        const twinResult = twin && resultsOf(twin).some((item) => item.id === result.id)
-        if (twinResult) {
-          const href = `${site.url}${resultHref(twin, result, other.id)}`
-          if (!html.includes(`hreflang="${other.htmlLang}" href="${href}"`)) {
-            throw new Error(`${file} missing hreflang ${other.id}`)
+      const hasKakaoKey = html.includes("data-kakao-key=")
+      if (html.includes('data-share="kakao"') && (!hasKakaoKey || locale.id !== "ko")) {
+        throw new Error(`${file} shows a Kakao button without a Korean key`)
+      }
+      const own = html.slice(html.indexOf("data-own-actions"), html.indexOf("data-next-tests"))
+      const saveAt = own.indexOf("data-story-save")
+      const linkAt = own.indexOf('data-share="link"')
+      const retryAt = own.indexOf(strings.retry)
+      if (!(saveAt >= 0 && linkAt > saveAt && retryAt > linkAt)) throw new Error(`${file} action order`)
+      if (own.includes('data-share="kakao"') && own.indexOf('data-share="kakao"') < linkAt) {
+        throw new Error(`${file} Kakao is ahead of copy`)
+      }
+      const story = html.match(/data-story-save href="([^"]+)"/)?.[1]
+      if (!story?.startsWith("/story/")) throw new Error(`${file} missing story image`)
+      if (!html.includes(`download="${quiz.id}-${result.id}.png"`)) throw new Error(`${file} missing download`)
+      const storySize = pngSize(`public${story}`)
+      if (storySize.width !== 1080 || storySize.height !== 1920) {
+        throw new Error(`${story} ${storySize.width}x${storySize.height}`)
+      }
+      if (related.length === 0) {
+        if (!html.includes(strings.nextEmpty)) throw new Error(`${file} missing empty next tests`)
+      } else {
+        for (const item of related) {
+          if (!html.includes(item.title) || !html.includes(`data-related="${item.id}"`)) {
+            throw new Error(`${file} missing related ${item.id}`)
           }
-        } else if (html.includes(`rel="alternate" hreflang="${other.htmlLang}"`)) {
-          throw new Error(`${file} unexpected hreflang ${other.id}`)
         }
       }
+      assertOg(html, file)
+      assertSwitch(html, file, locale, { type: "result", id: quiz.id, resultId: result.id })
     }
+    for (const item of related) shown.set(item.id, (shown.get(item.id) ?? 0) + 1)
+  }
+  if (list.length > 1) {
+    for (const [id, count] of shown) {
+      if (count < 1) throw new Error(`${locale.id} ${id} is never recommended`)
+    }
+    const max = Math.max(...shown.values())
+    if (max > 6) throw new Error(`${locale.id} related slots skew to ${max}`)
   }
 }
 
+for (const quiz of quizzesByLocale.ko) {
+  const quizFile = `quiz/quiz-${quiz.id}.html`
+  assertRedirect(read(quizFile), quizFile, quizHref(quiz, "ko"))
+  for (const result of resultsOf(quiz)) {
+    const file = `result/result-${quiz.id}-${result.id}.html`
+    assertRedirect(read(file), file, resultHref(quiz, result, "ko"))
+  }
+}
+for (const slug of ["about", "privacy", "terms"]) {
+  assertRedirect(read(`${slug}.html`), `${slug}.html`, `/ko/${slug}.html`)
+  const moved = read(`ko/${slug}.html`)
+  if (moved.includes('http-equiv="refresh"')) throw new Error(`ko/${slug}.html should be the real page`)
+}
+
 const sitemap = read("public/sitemap.xml")
+if (!sitemap.includes(`<loc>${site.url}/</loc>`)) throw new Error("sitemap missing picker")
+if (sitemap.includes("/result/")) throw new Error("sitemap includes a result url")
 for (const locale of locales) {
   const paths = [homeHref(locale.id)]
-  for (const quiz of quizzesByLocale[locale.id]) {
-    paths.push(quizHref(quiz, locale.id))
-    for (const result of resultsOf(quiz)) paths.push(resultHref(quiz, result, locale.id))
-  }
+  for (const quiz of quizzesByLocale[locale.id]) paths.push(quizHref(quiz, locale.id))
+  for (const info of copyFor(locale.id).infoPages) paths.push(`${locale.prefix}/${info.slug}.html`)
   for (const path of paths) {
     const loc = `${site.url}${path}`
     if (!sitemap.includes(`<loc>${loc}</loc>`)) throw new Error(`sitemap missing ${loc}`)
   }
+}
+for (const quiz of quizzesByLocale.ko) {
+  const oldQuiz = `<loc>${site.url}/quiz/quiz-${quiz.id}.html</loc>`
+  if (sitemap.includes(oldQuiz)) throw new Error(`sitemap still lists ${oldQuiz}`)
 }
 
 const ogCount = readdirSync(join(root, "public/og")).filter((name) => name.endsWith(".png")).length
@@ -214,7 +307,12 @@ function assertQuizFolder(dir, label, loaded) {
 assertQuizFolder(join(root, "src/quizzes"), "src/quizzes", quizzes)
 for (const locale of locales) {
   if (!locale.dir) continue
-  assertQuizFolder(join(root, "src/quizzes", locale.dir), `src/quizzes/${locale.dir}`, quizzesByLocale[locale.id])
+  const dir = join(root, "src/quizzes", locale.dir)
+  if (!existsSync(dir)) {
+    if (quizzesByLocale[locale.id].length) throw new Error(`${locale.id} quiz folder missing`)
+    continue
+  }
+  assertQuizFolder(dir, `src/quizzes/${locale.dir}`, quizzesByLocale[locale.id])
 }
 
 const sampleWhere = "scripts/fixtures/five-question.json"

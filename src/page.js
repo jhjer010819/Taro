@@ -1,4 +1,5 @@
 import "./styles.css"
+import { finishedResult, track } from "./track.js"
 
 const sheet = document.querySelector("[data-browse]")
 const toast = document.querySelector("[data-toast]")
@@ -59,17 +60,51 @@ sheet?.querySelectorAll("[data-close-browse]").forEach((node) => {
   node.addEventListener("click", closeSheet)
 })
 
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") closeSheet()
+const langMenu = document.querySelector(".lang-menu")
+const langButton = langMenu?.querySelector(".lang-menu__button")
+const langList = langMenu?.querySelector(".lang-menu__list")
+
+function closeLangMenu() {
+  if (!langList || langList.hidden) return
+  langList.hidden = true
+  langButton?.setAttribute("aria-expanded", "false")
+}
+
+function openLangMenu() {
+  if (!langList) return
+  langList.hidden = false
+  langButton?.setAttribute("aria-expanded", "true")
+}
+
+langButton?.addEventListener("click", () => {
+  if (langList?.hidden) openLangMenu()
+  else closeLangMenu()
 })
 
-async function copyText(text) {
+document.addEventListener("click", (event) => {
+  if (!langMenu?.contains(event.target)) closeLangMenu()
+})
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    closeSheet()
+    closeLangMenu()
+  }
+})
+
+for (const link of document.querySelectorAll("[data-lang-switch]")) {
+  link.addEventListener("click", () => {
+    track("lang_switch", { to: link.dataset.langSwitch })
+  })
+}
+
+async function copyText(value) {
   try {
-    await navigator.clipboard.writeText(text)
+    await navigator.clipboard.writeText(value)
     return true
   } catch {
     const area = document.createElement("textarea")
-    area.value = text
+    area.value = value
     area.setAttribute("readonly", "")
     area.style.position = "fixed"
     area.style.left = "-9999px"
@@ -96,50 +131,96 @@ function sharePayload(button) {
   }
 }
 
+function kakaoKey() {
+  return document.documentElement.dataset.kakaoKey?.trim() || ""
+}
+
 async function shareKakao(button) {
   const payload = sharePayload(button)
-  const key = document.documentElement.dataset.kakaoKey?.trim()
-  if (key && window.Kakao) {
-    if (!window.Kakao.isInitialized()) window.Kakao.init(key)
-    window.Kakao.Share.sendDefault({
-      objectType: "feed",
-      content: {
-        title: payload.title,
-        description: payload.text,
-        imageUrl: payload.image,
+  const key = kakaoKey()
+  if (!key || !window.Kakao) return false
+  if (!window.Kakao.isInitialized()) window.Kakao.init(key)
+  window.Kakao.Share.sendDefault({
+    objectType: "feed",
+    content: {
+      title: payload.title,
+      description: payload.text,
+      imageUrl: payload.image,
+      link: { mobileWebUrl: payload.url, webUrl: payload.url },
+    },
+    buttons: [
+      {
+        title: text("kakaoTry"),
         link: { mobileWebUrl: payload.url, webUrl: payload.url },
       },
-      buttons: [
-        {
-          title: text("kakaoTry"),
-          link: { mobileWebUrl: payload.url, webUrl: payload.url },
-        },
-      ],
-    })
-    return
-  }
+    ],
+  })
+  return true
+}
 
-  if (navigator.share) {
-    try {
-      await navigator.share({ title: payload.title, text: payload.text, url: payload.url })
-      return
-    } catch (error) {
-      if (error?.name === "AbortError") return
-    }
+async function shareNative(button) {
+  if (!navigator.share) return false
+  const payload = sharePayload(button)
+  try {
+    await navigator.share({ title: payload.title, text: payload.text, url: payload.url })
+    return true
+  } catch (error) {
+    if (error?.name === "AbortError") return true
+    return false
   }
+}
 
-  const ok = await copyText(`${payload.text}\n${payload.url}`)
-  showToast(ok ? text("toastKakaoOk") : text("toastKakaoFail"))
+for (const button of document.querySelectorAll('[data-share="native"]')) {
+  if (navigator.share) button.hidden = false
 }
 
 for (const button of document.querySelectorAll("[data-share]")) {
   button.addEventListener("click", async () => {
-    if (button.dataset.share === "link") {
+    const method = button.dataset.share
+    if (method === "kakao") {
+      const sent = await shareKakao(button)
+      if (sent) {
+        track("share_click", { method: "kakao" })
+        return
+      }
       const payload = sharePayload(button)
       const ok = await copyText(payload.url)
       showToast(ok ? text("toastLinkOk") : text("toastLinkFail"))
+      track("share_click", { method: "copy" })
       return
     }
-    await shareKakao(button)
+    if (method === "native") {
+      const sent = await shareNative(button)
+      if (sent) track("share_click", { method: "native" })
+      return
+    }
+    const payload = sharePayload(button)
+    const ok = await copyText(payload.url)
+    showToast(ok ? text("toastLinkOk") : text("toastLinkFail"))
+    track("share_click", { method: "copy" })
+  })
+}
+
+const resultPage = document.querySelector("[data-result-page]")
+if (resultPage) {
+  const own = finishedResult(resultPage.dataset.quiz) === resultPage.dataset.result
+  resultPage.dataset.mode = own ? "own" : "friend"
+}
+
+for (const link of document.querySelectorAll("[data-story-save]")) {
+  link.addEventListener("click", () => {
+    track("story_save", {
+      id: resultPage?.dataset.quiz || "",
+      result: resultPage?.dataset.result || "",
+    })
+  })
+}
+
+for (const link of document.querySelectorAll("[data-related]")) {
+  link.addEventListener("click", () => {
+    track("related_click", {
+      id: resultPage?.dataset.quiz || "",
+      target: link.dataset.related,
+    })
   })
 }

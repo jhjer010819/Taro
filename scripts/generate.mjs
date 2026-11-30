@@ -14,12 +14,15 @@ import {
   locales,
   quizHref,
   quizzesByLocale,
+  relatedQuizzes,
   resultBounds,
   resultHref,
   resultsOf,
   site,
   tagLabel,
   tags,
+  xDefaultLocale,
+  xDefaultPath,
 } from "../src/content.js"
 import { copyFor } from "../src/i18n.js"
 
@@ -158,9 +161,9 @@ function out(href) {
   return join(root, href.replace(/^\//, ""))
 }
 
-function renderPng(svg, file) {
+function renderPng(svg, file, width = 1200) {
   const resvg = new Resvg(svg, {
-    fitTo: { mode: "width", value: 1200 },
+    fitTo: { mode: "width", value: width },
     font: {
       fontFiles: [fontFile],
       loadSystemFonts: false,
@@ -172,8 +175,8 @@ function renderPng(svg, file) {
   if (png.length < 5000) throw new Error(`poster too small: ${file}`)
 }
 
-function textLine(line, y, size) {
-  return `<text x="600" y="${y}" text-anchor="middle" font-family="Gmarket Sans" font-size="${size}" font-weight="700" fill="#141414">${xml(line)}</text>`
+function textLine(line, y, size, x = 600) {
+  return `<text x="${x}" y="${y}" text-anchor="middle" font-family="Gmarket Sans" font-size="${size}" font-weight="700" fill="#141414">${xml(line)}</text>`
 }
 
 function poster({ kicker, corner, lines, size, firstY, meter, blurbLines, blurbY }) {
@@ -209,25 +212,48 @@ function poster({ kicker, corner, lines, size, firstY, meter, blurbLines, blurbY
 </svg>`
 }
 
-function relatedTo(quiz, list) {
-  return list
-    .filter((other) => other.id !== quiz.id)
-    .map((other) => ({
-      other,
-      score: other.tags.filter((tag) => quiz.tags.includes(tag)).length,
-    }))
-    .sort((a, b) => b.score - a.score || b.other.hot - a.other.hot)
-    .slice(0, 3)
-    .map((row) => row.other)
+function clipLines(lines, max) {
+  if (lines.length <= max) return lines
+  const sliced = lines.slice(0, max)
+  const last = [...sliced[max - 1]]
+  if (last.length > 1) last.pop()
+  sliced[max - 1] = `${last.join("")}…`
+  return sliced
 }
 
-function card(quiz, list, locale, t, { feature = false, stamps = [] } = {}) {
+function storyPoster({ kicker, quizLines, resultLines, summaryLines }) {
+  const titleSize = resultLines.length >= 3 ? 68 : resultLines.length > 1 ? 84 : 100
+  const titleStart = 780
+  const titles = resultLines.map((line, index) => textLine(line, titleStart + index * (titleSize + 12), titleSize, 540)).join("")
+  const quizMarkup = quizLines
+    .map((line, index) => textLine(line, 520 + index * 52, 40, 540))
+    .join("")
+  const summaryStart = titleStart + resultLines.length * (titleSize + 12) + 70
+  const summaries = summaryLines
+    .map((line, index) => textLine(line, summaryStart + index * 48, 34, 540))
+    .join("")
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1080" height="1920" fill="#ffe600"/>
+  <rect x="36" y="36" width="1008" height="1848" fill="#fffdf8" stroke="#141414" stroke-width="16"/>
+  <rect x="78" y="96" width="250" height="68" fill="#ff007f" stroke="#141414" stroke-width="6" transform="rotate(-3 203 130)"/>
+  <text x="203" y="140" text-anchor="middle" font-family="Gmarket Sans" font-size="28" font-weight="700" fill="#141414">${xml(kicker)}</text>
+  ${quizMarkup}
+  ${titles}
+  ${summaries}
+  <rect x="36" y="1680" width="1008" height="204" fill="#141414"/>
+  <text x="540" y="1800" text-anchor="middle" font-family="Gmarket Sans" font-size="52" font-weight="700" fill="#ffe600">${xml(site.domain)}</text>
+</svg>`
+}
+
+function card(quiz, list, locale, t, { feature = false, stamps = [], related = false } = {}) {
   const tilt = tilts[list.findIndex((item) => item.id === quiz.id) % tilts.length]
   const stampHtml = stamps
     .map((stamp) => `<span class="mini-stamp${stamp === t.stampNew ? " mini-stamp--new" : ""}">${esc(stamp)}</span>`)
     .join("")
   const tagHtml = quiz.tags.map((id) => `<span>#${esc(tagLabel(id, locale.id))}</span>`).join("")
-  return `<a class="card${feature ? " card--feature" : ""}" href="${quizHref(quiz, locale.id)}" data-hot="${quiz.hot}" data-date="${quiz.published}" data-tags="${quiz.tags.join(",")}" style="--tilt:${tilt}deg">
+  const relatedAttr = related ? ` data-related="${quiz.id}"` : ""
+  return `<a class="card${feature ? " card--feature" : ""}"${relatedAttr} href="${quizHref(quiz, locale.id)}" data-hot="${quiz.hot}" data-date="${quiz.published}" data-tags="${quiz.tags.join(",")}" style="--tilt:${tilt}deg">
     <div class="card__stamps">${stampHtml}</div>
     <p class="card__emoji">${quiz.emoji}</p>
     <p class="card__kind">${esc(kindLabel(quiz, locale.id))}</p>
@@ -259,36 +285,52 @@ function resolvePage(localeId, page) {
   return resultHref(quiz, result, localeId)
 }
 
-function alternateLinks(page) {
-  const ready = locales.filter((locale) => pageExists(locale.id, page))
-  if (ready.length < 2) return ""
-  const tagsForPage = ready.map((locale) => {
-    const href = `${site.url}${resolvePage(locale.id, page)}`
-    return `<link rel="alternate" hreflang="${locale.htmlLang}" href="${esc(href)}" />`
+function alternateLinks(page, locale) {
+  let ready = locales.filter((item) => pageExists(item.id, page))
+  if (page?.type === "home") ready = ready.filter((item) => quizzesByLocale[item.id].length > 0)
+  const xHome = `${site.url}${homeHref(xDefaultLocale)}`
+  if (!page || ready.length === 0 || (locale && page.type === "home" && quizzesByLocale[locale.id].length === 0)) {
+    return `<link rel="alternate" hreflang="x-default" href="${esc(xHome)}" />`
+  }
+  const links = ready.map((item) => {
+    const href = `${site.url}${resolvePage(item.id, page)}`
+    return `<link rel="alternate" hreflang="${item.htmlLang}" href="${esc(href)}" />`
   })
-  const fallback = `${site.url}${resolvePage(defaultLocale, page)}`
-  tagsForPage.push(`<link rel="alternate" hreflang="x-default" href="${esc(fallback)}" />`)
-  return tagsForPage.join("\n  ")
+  links.push(`<link rel="alternate" hreflang="x-default" href="${esc(`${site.url}${xDefaultPath(page)}`)}" />`)
+  return links.join("\n  ")
 }
 
-function langSwitch(locale, t, page) {
-  const parts = locales.map((item) => {
-    if (item.id === locale.id) return `<span aria-current="true">${esc(item.label)}</span>`
-    const href = resolvePage(item.id, page)
-    return `<a href="${esc(href)}" hreflang="${item.htmlLang}" lang="${item.htmlLang}">${esc(item.label)}</a>`
-  })
-  return `<nav class="lang-switch" aria-label="${esc(t.langLabel)}">${parts.join('<span class="lang-switch__slash" aria-hidden="true">/</span>')}</nav>`
+function langMenu(locale, t, page) {
+  const items = locales
+    .map((item) => {
+      const href = resolvePage(item.id, page)
+      const current = item.id === locale.id ? ` aria-current="true"` : ""
+      const empty = quizzesByLocale[item.id].length === 0
+      const soon = empty ? `<small class="lang-menu__soon">${esc(copyFor(item.id).soonBadge)}</small>` : ""
+      return `<li><a href="${esc(href)}" hreflang="${item.htmlLang}" lang="${item.htmlLang}" data-lang-switch="${item.id}"${current}>${esc(item.label)}${soon}</a></li>`
+    })
+    .join("")
+  return `<div class="lang-menu">
+    <button type="button" class="lang-menu__button" aria-expanded="false" aria-haspopup="true" aria-controls="lang-menu-list">
+      <span aria-hidden="true">🌐</span>
+      <span class="lang-menu__current">${esc(locale.label)}</span>
+    </button>
+    <ul id="lang-menu-list" class="lang-menu__list" hidden>${items}</ul>
+  </div>`
 }
 
-function header(locale, t, page) {
+function header(locale, t, page, { browse = true } = {}) {
   const home = homeHref(locale.id)
+  const browseButton = browse
+    ? `<button type="button" class="chip chip--browse" data-open-browse>🔍 ${esc(t.browse)}</button>`
+    : `<span class="topbar__spacer"></span>`
   return `<header class="topbar">
     <a class="chip chip--home" href="${home}">🏠 <span>${esc(t.home)}</span></a>
     <div class="brand-wrap">
       <a class="brand" href="${home}">${esc(t.siteName)}</a>
-      ${langSwitch(locale, t, page)}
+      ${langMenu(locale, t, page)}
     </div>
-    <button type="button" class="chip chip--browse" data-open-browse>🔍 ${esc(t.browse)}</button>
+    ${browseButton}
   </header>`
 }
 
@@ -328,16 +370,22 @@ function sheet(list, locale, t, currentId) {
   </div>`
 }
 
-function shell({ locale, t, title, description, path, image, script, json, main, banner = "", currentId = "", robots = "", page }) {
+const kakaoKey = (process.env.KAKAO_JS_KEY || "").trim()
+
+function shell({ locale, t, title, description, path, image, script, json, main, banner = "", currentId = "", robots = "", page, browse = true }) {
   const canonical = `${site.url}${path}`
   const imageUrl = `${site.url}${image}`
   const robotMeta = robots ? `<meta name="robots" content="${esc(robots)}" />` : ""
   const data = json ? `<script type="application/json" id="${json.id}">${json.body}</script>` : ""
   const siteCopy = `<script type="application/json" id="site-copy">${JSON.stringify(t.client).replaceAll("<", "\\u003c")}</script>`
-  const alternates = alternateLinks(page)
+  const alternates = alternateLinks(page, locale)
   const list = quizzesByLocale[locale.id]
+  const htmlAttrs = kakaoKey ? ` lang="${locale.htmlLang}" data-kakao-key="${esc(kakaoKey)}"` : ` lang="${locale.htmlLang}"`
+  const kakaoSdk = kakaoKey
+    ? `\n<script src="https://t1.kakaocdn.net/kakao_js_sdk/2.7.4/kakao.min.js" crossorigin="anonymous"></script>`
+    : ""
   return `<!doctype html>
-<html lang="${locale.htmlLang}">
+<html${htmlAttrs}>
 <head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-318MMGWL1K"></script>
@@ -346,7 +394,7 @@ function shell({ locale, t, title, description, path, image, script, json, main,
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-318MMGWL1K');
-</script>
+</script>${kakaoSdk}
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="format-detection" content="telephone=no" />
@@ -372,7 +420,7 @@ function shell({ locale, t, title, description, path, image, script, json, main,
 </head>
 <body>
   <a class="skip" href="#content">${esc(t.skip)}</a>
-  ${header(locale, t, page)}
+  ${header(locale, t, page, { browse })}
   ${banner}
   <main id="content" class="wrap">
     ${main}
@@ -394,47 +442,79 @@ function saveImage(svg, name) {
   return file
 }
 
+function saveStory(svg, name) {
+  const file = `/story/${name}.png`
+  renderPng(svg, join(root, "public", file), 1080)
+  return file
+}
+
 function posterName(locale, name) {
   return locale.id === defaultLocale ? name : `${locale.id}-${name}`
 }
 
 function homeFile(locale) {
-  return locale.prefix ? join(root, locale.prefix.slice(1), "index.html") : join(root, "index.html")
+  return join(root, locale.prefix.replace(/^\//, ""), "index.html")
+}
+
+function redirectStub(to) {
+  const canonical = `${site.url}${to}`
+  const label = copyFor("ko").suggestGo
+  return `<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>${esc(label)}</title>
+  <link rel="canonical" href="${esc(canonical)}" />
+  <meta http-equiv="refresh" content="0; url=${esc(to)}" />
+  <meta name="robots" content="noindex" />
+  <script>location.replace(${JSON.stringify(to)})</script>
+</head>
+<body>
+  <p><a href="${esc(to)}">${esc(label)}</a></p>
+</body>
+</html>
+`
 }
 
 emptyDir(join(root, "public/og"))
+emptyDir(join(root, "public/story"))
 emptyDir(join(root, "quiz"))
 emptyDir(join(root, "result"))
 for (const locale of locales) {
-  if (!locale.prefix) continue
   const folder = locale.prefix.replace(/^\//, "")
   emptyDir(join(root, folder, "quiz"))
   emptyDir(join(root, folder, "result"))
 }
 
 const routes = []
-function addRoute(path, page) {
-  routes.push({ path, page })
+function addRoute(path, page, sitemap = true) {
+  routes.push({ path, page, sitemap })
 }
 
 for (const locale of locales) {
   const list = quizzesByLocale[locale.id]
   const t = copyFor(locale.id)
+  // Gmarket Sans draws Hangul and basic Latin. Accented Latin and Japanese
+  // kanji come out as empty boxes, so those home posters use a font-safe line.
+  const posterTagline = locale.id === "ja" ? "Weird little tests" : locale.id === "es" ? "Tests raros para el rato" : t.tagline
+  const posterNameLine = locale.id === "ja" ? "Taro" : t.siteName
   const homeImage = saveImage(
     poster({
-      kicker: t.kickerHome,
-      corner: t.cornerHome,
-      lines: [t.siteName],
+      kicker: locale.id === "ja" ? "ENTER" : t.kickerHome,
+      corner: locale.id === "ja" ? "NOT SCIENCE" : t.cornerHome,
+      lines: [posterNameLine],
       size: 140,
       firstY: 280,
-      blurbLines: wrapByWidth(t.tagline, lineMax(t.tagline, 18)),
+      blurbLines: wrapByWidth(posterTagline, lineMax(posterTagline, 18)),
       blurbY: 360,
     }),
     posterName(locale, "home"),
   )
 
   addRoute(homeHref(locale.id), { type: "home" })
-  addRoute(`${locale.prefix}/404.html`, { type: "miss" })
+  addRoute(`${locale.prefix}/404.html`, { type: "miss" }, false)
+  const relatedMap = relatedQuizzes(list)
 
   for (const quiz of list) {
     const quizLines = wrapTitle(quiz.title, 11)
@@ -532,23 +612,44 @@ for (const locale of locales) {
         posterName(locale, `${quiz.id}-${result.id}-${hash(result.title + result.meter + result.comment)}`),
       )
       const href = resultHref(quiz, result, locale.id)
-      addRoute(href, { type: "result", id: quiz.id, resultId: result.id })
+      addRoute(href, { type: "result", id: quiz.id, resultId: result.id }, false)
       const shareTitle = `${result.title} — ${quiz.title}`
       const shareText = t.shareText(quiz.title, result.title)
-      const actions = `<div class="actions">
-      <button type="button" class="b-class-button" data-share="kakao" data-path="${href}" data-title="${esc(shareTitle)}" data-text="${esc(shareText)}" data-image="${image}">🔗 ${esc(t.shareKakao)}</button>
-      <button type="button" class="b-class-button" data-share="link" data-path="${href}" data-title="${esc(shareTitle)}" data-text="${esc(shareText)}" data-image="${image}">🔗 ${esc(t.shareLink)}</button>
+      const story = saveStory(
+        storyPoster({
+          kicker: t.kickerResult,
+          quizLines: wrapTitle(quiz.title, 14).slice(0, 2),
+          resultLines: wrapTitle(result.title, 8).slice(0, 3),
+          summaryLines: clipLines(wrapByWidth(result.summary, lineMax(result.summary, 16)), 3),
+        }),
+        posterName(locale, `${quiz.id}-${result.id}-${hash(result.title + result.summary + site.domain)}`),
+      )
+      const shareData = `data-path="${href}" data-title="${esc(shareTitle)}" data-text="${esc(shareText)}" data-image="${image}"`
+      const kakaoButton =
+        locale.id === "ko" && kakaoKey
+          ? `\n      <button type="button" class="b-class-button" data-share="kakao" ${shareData}>💬 ${esc(t.shareKakao)}</button>`
+          : ""
+      const actions = `<div class="actions" data-own-actions>
+      <a class="b-class-button" data-story-save href="${story}" download="${quiz.id}-${result.id}.png">⬇ ${esc(t.saveImage)}</a>
+      <button type="button" class="b-class-button" data-share="native" hidden ${shareData}>📤 ${esc(t.shareNative)}</button>
+      <button type="button" class="b-class-button" data-share="link" ${shareData}>🔗 ${esc(t.shareLink)}</button>${kakaoButton}
       <a class="b-class-button" href="${quizHref(quiz, locale.id)}">🔄 ${esc(t.retry)}</a>
     </div>`
-      const related = relatedTo(quiz, list)
-      const more = related.length
-        ? `<section class="more">
-      <h2>⚡ ${esc(t.more)}</h2>
-      <div class="more__grid">${related.map((item) => card(item, list, locale, t)).join("")}</div>
+      const related = relatedMap.get(quiz.id) ?? []
+      const moreBody = related.length
+        ? `<div class="more__grid">${related.map((item) => card(item, list, locale, t, { related: true })).join("")}</div>`
+        : `<p class="empty">${esc(t.nextEmpty)}</p>`
+      const more = `<section class="more" data-next-tests>
+      <h2>⚡ ${esc(t.nextTests)}</h2>
+      ${moreBody}
     </section>`
-        : ""
       const resultBadge = t.unverified ? `\n          <p class="unverified">${esc(t.unverified)}</p>` : ""
-      const main = `<article class="result-layout">
+      const main = `<article class="result-layout" data-result-page data-mode="friend" data-quiz="${quiz.id}" data-result="${result.id}">
+      <div class="friend-banner" data-friend>
+        <p class="stamp stamp--result">${esc(t.friendStamp)}</p>
+        <p>${esc(t.friendLead)}</p>
+        <a class="b-class-button b-class-button--primary" href="${quizHref(quiz, locale.id)}">${esc(t.takeTest)}</a>
+      </div>
       <article class="result-card">
         <img src="${image}" alt="" width="1200" height="630" />
         <div class="result-card__body">
@@ -577,6 +678,7 @@ for (const locale of locales) {
           image,
           script: "/src/page.js",
           currentId: quiz.id,
+          robots: "noindex, follow",
           page: { type: "result", id: quiz.id, resultId: result.id },
           main,
         }),
@@ -584,36 +686,8 @@ for (const locale of locales) {
     }
   }
 
-  const byHot = [...list].sort((a, b) => b.hot - a.hot)
-  const newestId = byHot.length ? [...list].sort((a, b) => b.published.localeCompare(a.published))[0].id : ""
-  const popularIds = new Set(byHot.slice(0, 2).map((quiz) => quiz.id))
-  const gallery = byHot
-    .map((quiz) => {
-      const stamps = []
-      if (popularIds.has(quiz.id)) stamps.push(t.stampHot)
-      if (quiz.id === newestId) stamps.push(t.stampNew)
-      return card(quiz, list, locale, t, { feature: quiz.id === byHot[0].id, stamps })
-    })
-    .join("")
-  const tagButtons = [
-    `<button type="button" class="tag-button" data-tag="all" aria-pressed="true">${esc(t.tagAll)}</button>`,
-    ...tags.map(
-      (tag) =>
-        `<button type="button" class="tag-button" data-tag="${tag.id}" aria-pressed="false">#${esc(tagLabel(tag.id, locale.id))}</button>`,
-    ),
-  ].join("")
   const heroBadge = t.unverified ? `\n      <p class="unverified">${esc(t.unverified)}</p>` : ""
-  const home = shell({
-    locale,
-    t,
-    title: t.homeTitle,
-    description: t.homeDescription,
-    path: homeHref(locale.id),
-    image: homeImage,
-    script: "/src/home.js",
-    page: { type: "home" },
-    banner: `<div class="marquee" aria-hidden="true"><div class="marquee__track"><span>${t.ticker}</span><span>${t.ticker}</span></div></div>`,
-    main: `<section class="hero">
+  const hero = `<section class="hero">
     <div class="hero__card">
       <p class="stamp stamp--blue">${esc(t.stampScience)}</p>
       <p class="stamp stamp--pink">${esc(t.stampGrade)}</p>
@@ -622,7 +696,38 @@ for (const locale of locales) {
       <p class="hero__tagline">${esc(t.tagline)}</p>
       <p class="hero__desc">${esc(t.heroDesc)}</p>${heroBadge}
     </div>
-  </section>
+  </section>`
+  let homeMain = hero
+  if (list.length === 0) {
+    homeMain += `
+  <section class="miss coming">
+    <h2>${esc(t.comingTitle)}</h2>
+    <p>${esc(t.comingBody)}</p>
+    <div class="actions"><a class="b-class-button" href="/">${esc(t.comingLink)}</a></div>
+  </section>`
+  } else {
+    const byHot = [...list].sort((a, b) => b.hot - a.hot)
+    const newestId = [...list].sort((a, b) => b.published.localeCompare(a.published))[0].id
+    const popularIds = new Set(byHot.slice(0, 2).map((quiz) => quiz.id))
+    const gallery = byHot
+      .map((quiz) => {
+        const stamps = []
+        if (popularIds.has(quiz.id)) stamps.push(t.stampHot)
+        if (quiz.id === newestId) stamps.push(t.stampNew)
+        return card(quiz, list, locale, t, { feature: quiz.id === byHot[0].id, stamps })
+      })
+      .join("")
+    const usedTags = new Set(list.flatMap((quiz) => quiz.tags))
+    const tagButtons = [
+      `<button type="button" class="tag-button" data-tag="all" aria-pressed="true">${esc(t.tagAll)}</button>`,
+      ...tags
+        .filter((tag) => usedTags.has(tag.id))
+        .map(
+          (tag) =>
+            `<button type="button" class="tag-button" data-tag="${tag.id}" aria-pressed="false">#${esc(tagLabel(tag.id, locale.id))}</button>`,
+        ),
+    ].join("")
+    homeMain += `
   <section>
     <div class="section-head">
       <h2>${esc(t.galleryTitle)}</h2>
@@ -637,7 +742,20 @@ for (const locale of locales) {
     </div>
     <div class="grid" id="gallery">${gallery}</div>
     <p id="empty" class="empty" hidden>${esc(t.empty)}</p>
-  </section>`,
+  </section>`
+  }
+  const home = shell({
+    locale,
+    t,
+    title: t.homeTitle,
+    description: t.homeDescription,
+    path: homeHref(locale.id),
+    image: homeImage,
+    script: "/src/home.js",
+    page: { type: "home" },
+    browse: list.length > 0,
+    banner: `<div class="marquee" aria-hidden="true"><div class="marquee__track"><span>${t.ticker}</span><span>${t.ticker}</span></div></div>`,
+    main: homeMain,
   })
   write(homeFile(locale), home)
 
@@ -652,6 +770,7 @@ for (const locale of locales) {
       image: homeImage,
       script: "/src/page.js",
       robots: "noindex",
+      browse: list.length > 0,
       page: { type: "miss" },
       main: `<section class="miss">
       <p class="stamp stamp--result">${esc(t.miss.stamp)}</p>
@@ -675,6 +794,7 @@ for (const locale of locales) {
         path,
         image: homeImage,
         script: "/src/page.js",
+        browse: list.length > 0,
         page: { type: "info", slug: info.slug },
         main: info.main,
       }),
@@ -682,7 +802,116 @@ for (const locale of locales) {
   }
 }
 
-const urls = routes.map(({ path }) => `  <url><loc>${site.url}${path}</loc></url>`).join("\n")
+const ko = localeById("ko")
+for (const quiz of quizzesByLocale.ko) {
+  write(out(`/quiz/quiz-${quiz.id}.html`), redirectStub(quizHref(quiz, ko.id)))
+  for (const result of resultsOf(quiz)) {
+    write(out(`/result/result-${quiz.id}-${result.id}.html`), redirectStub(resultHref(quiz, result, ko.id)))
+  }
+}
+for (const slug of ["about", "privacy", "terms"]) {
+  write(out(`/${slug}.html`), redirectStub(`${ko.prefix}/${slug}.html`))
+}
+
+const enImage = `/og/${posterName(localeById(xDefaultLocale), "home")}.png`
+const pickerLinks = locales
+  .map((locale) => {
+    const strings = copyFor(locale.id)
+    const count = quizzesByLocale[locale.id].length
+    const extra = count === 0 ? `<span class="picker__soon">${esc(strings.soonBadge)}</span>` : `<span class="picker__count">${count}</span>`
+    return `<li><a class="picker__item" href="${homeHref(locale.id)}" lang="${locale.htmlLang}" hreflang="${locale.htmlLang}" data-locale="${locale.id}" data-suggest="${esc(strings.suggest)}" data-suggest-go="${esc(strings.suggestGo)}"><span class="picker__label">${esc(locale.label)}</span>${extra}</a></li>`
+  })
+  .join("")
+const pickerAlternates = locales
+  .filter((locale) => quizzesByLocale[locale.id].length > 0)
+  .map((locale) => `<link rel="alternate" hreflang="${locale.htmlLang}" href="${esc(`${site.url}${homeHref(locale.id)}`)}" />`)
+  .join("\n  ")
+const pickerDescription = copyFor(xDefaultLocale).homeDescription
+write(
+  join(root, "index.html"),
+  `<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-318MMGWL1K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-318MMGWL1K');
+</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ffe600" />
+  <title>Taro</title>
+  <meta name="description" content="${esc(pickerDescription)}" />
+  <link rel="canonical" href="${site.url}/" />
+  ${pickerAlternates}
+  <link rel="alternate" hreflang="x-default" href="${esc(`${site.url}${homeHref(xDefaultLocale)}`)}" />
+  <meta property="og:locale" content="${localeById(xDefaultLocale).ogLocale}" />
+  <meta property="og:site_name" content="Taro" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Taro" />
+  <meta property="og:description" content="${esc(pickerDescription)}" />
+  <meta property="og:url" content="${site.url}/" />
+  <meta property="og:image" content="${esc(`${site.url}${enImage}`)}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="preload" href="/fonts/GmarketSansBold.woff" as="font" type="font/woff" crossorigin />
+  <style>body{margin:0;background:#ffe566;color:#141414}</style>
+</head>
+<body>
+  <main class="picker" id="content" data-picker>
+    <p class="suggest" data-suggest hidden>
+      <span data-suggest-text></span>
+      <a class="suggest__go" data-suggest-link href="${homeHref(xDefaultLocale)}"></a>
+    </p>
+    <p class="hero__domain">${esc(site.domain)}</p>
+    <h1>Taro</h1>
+    <p class="picker__lead">${esc(copyFor(xDefaultLocale).tagline)}</p>
+    <ul class="picker__list">${pickerLinks}</ul>
+  </main>
+  <script type="module" src="/src/picker.js"></script>
+</body>
+</html>
+`,
+)
+addRoute("/", { type: "picker" })
+
+const miss = copyFor(xDefaultLocale).miss
+const missLinks = locales
+  .map((locale) => `<a href="${homeHref(locale.id)}" lang="${locale.htmlLang}">${esc(locale.label)}</a>`)
+  .join("")
+write(
+  join(root, "404.html"),
+  shell({
+    locale: localeById(xDefaultLocale),
+    t: copyFor(xDefaultLocale),
+    title: miss.title,
+    description: miss.description,
+    path: "/404.html",
+    image: enImage,
+    script: "/src/page.js",
+    robots: "noindex",
+    browse: false,
+    page: { type: "miss" },
+    main: `<section class="miss">
+      <p class="stamp stamp--result">${esc(miss.stamp)}</p>
+      <h1>${esc(miss.heading)}</h1>
+      <p>${esc(miss.body)}</p>
+      <div class="actions"><a class="b-class-button" href="/">${esc(copyFor(xDefaultLocale).comingLink)}</a></div>
+      <p class="site-footer__links">${missLinks}</p>
+    </section>`,
+  }),
+)
+
+const urls = routes
+  .filter((route) => route.sitemap && route.page.type !== "result" && route.page.type !== "miss")
+  .map(({ path }) => `  <url><loc>${site.url}${path}</loc></url>`)
+  .join("\n")
 write(
   join(root, "public/sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`,
@@ -690,4 +919,4 @@ write(
 write(join(root, "public/robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`)
 
 const counts = locales.map((locale) => `${locale.id} ${quizzesByLocale[locale.id].length}`).join(", ")
-console.log(`generated ${routes.length} routes (${counts}), og images in public/og`)
+console.log(`generated ${routes.length} routes (${counts}), og images in public/og, story images in public/story`)
