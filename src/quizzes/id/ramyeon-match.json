@@ -1,0 +1,96 @@
+{
+  "id": "ramyeon-match",
+  "kind": "quiz",
+  "title": "Ramyeon yang cocok",
+  "emoji": "🍜",
+  "blurb": "Pedas, kuah, jam berapa. Bungkusnya yang milih.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 108600,
+  "published": "2026-11-30",
+  "questions": [
+    {
+      "q": "Pedasnya sampai mana.",
+      "a": "Yang lembut. Besok lidah masih dipakai.",
+      "b": "Hidung nggak meler, berarti belum makan."
+    },
+    {
+      "q": "Kuah atau tanpa kuah.",
+      "a": "Kuah. Sendoknya yang utama.",
+      "b": "Airnya dibuang. Saus nempel di mie."
+    },
+    {
+      "q": "Topping, batasnya di mana.",
+      "a": "Telur satu. Proyeknya selesai.",
+      "b": "Keju, daun bawang, plus isi kulkas yang nggak dijaga."
+    },
+    {
+      "q": "Ini makan malam atau kecelakaan.",
+      "a": "Makan malam. Meja, lampu nyala.",
+      "b": "Jam dua pagi. Grupnya masih hidup."
+    },
+    {
+      "q": "Sudah matang. Makannya gimana.",
+      "a": "Pindah ke mangkuk. Kimchi di pinggir.",
+      "b": "Tutup panci jadi piring. Kimchi ikut masuk."
+    },
+    {
+      "q": "Garis air di panci.",
+      "a": "Sampai garis. Timer yang pegang komando.",
+      "b": "Air setengah, bubuk nambah. Matinya aku yang bilang."
+    }
+  ],
+  "results": [
+    {
+      "id": "jin-mild",
+      "min": 0,
+      "max": 1,
+      "title": "Jin Ramen Mild",
+      "meter": "Kuah jinak",
+      "summary": "Jawaban pedas hampir nggak kamu sentuh. Kuahnya habis, telur satu masuk, besok masih ada di kalender.",
+      "comment": "Telur setengah matang, daun bawang di atas. Resepnya cuma itu."
+    },
+    {
+      "id": "ansung",
+      "score": 2,
+      "title": "Ansungtangmyun",
+      "meter": "Kuah rumah",
+      "summary": "Hampir semua jawaban tenang, satu dua yang rakus. Kuah ikan teri, sendok beneran, rasanya kayak dapur orang.",
+      "comment": "Daun bawang sampai bagian putihnya. Kimchi di piring kecil."
+    },
+    {
+      "id": "shin",
+      "score": 3,
+      "title": "Shin Ramyun",
+      "meter": "Standar merah",
+      "summary": "Setengah jinak, setengah lepas kendali. Bungkus merahnya langsung diambil, penjelasannya dilewati.",
+      "comment": "Satu telur, daun bawang segenggam. Lebih dari itu sudah rapat."
+    },
+    {
+      "id": "neoguri",
+      "score": 4,
+      "title": "Neoguri",
+      "meter": "Mie dulu",
+      "summary": "Kuah boleh tinggal, tapi mienya harus melawan. Daun bawang nggak ditakar, kenyalnya dicek sebelum rasa.",
+      "comment": "Matikan api sebelum mienya menyerah. Daun bawang itu titik awal."
+    },
+    {
+      "id": "chapagetti",
+      "score": 5,
+      "title": "Chapagetti",
+      "meter": "Saus, bukan kuah",
+      "summary": "Sendok kalah sama tangan yang mengaduk. Kompor nyala lagi lewat tengah malam, dan keju dihitung bahan mie.",
+      "comment": "Satu lembar keju di akhir. Mienya harus keluar pakai saus."
+    },
+    {
+      "id": "buldak",
+      "score": 6,
+      "title": "Buldak Bokkeummyeon",
+      "meter": "Sengaja pedas",
+      "summary": "Enam-enamnya ke yang liar. Air dikurangi, pedas ditambah, lidahmu besok sudah cuti.",
+      "comment": "Keju bikin sedikit kuat. Ditambah air, ini bukan hasilmu."
+    }
+  ]
+}

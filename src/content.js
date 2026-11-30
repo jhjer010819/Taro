@@ -360,8 +360,9 @@ export function assertQuiz(quiz, where = quizSource(quiz)) {
   }
   if (quiz.kind === "quiz") {
     if (!Array.isArray(quiz.questions)) fail(where, "questions must be an array")
-    if (quiz.questions.length < 3 || quiz.questions.length > 5) {
-      fail(where, `needs 3 to 5 questions, got ${quiz.questions.length}`)
+    // New quizzes are 4 to 7. Quizzes already on the site with 3 questions still load.
+    if (quiz.questions.length < 3 || quiz.questions.length > 7) {
+      fail(where, `needs 3 to 7 questions, got ${quiz.questions.length}`)
     }
     for (const question of quiz.questions) {
       if (!question || typeof question !== "object") fail(where, "incomplete question")

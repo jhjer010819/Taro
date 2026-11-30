@@ -347,6 +347,21 @@ three.results = [
 ]
 assertQuiz(three, "scripts/fixtures/three-results.json")
 
+const seven = structuredClone(sample)
+seven.id = "seven-question"
+seven.questions = [
+  ...sample.questions,
+  { q: "여섯째 질문.", a: "천천히 간다.", b: "바로 간다." },
+  { q: "일곱째 질문.", a: "천천히 간다.", b: "바로 간다." },
+]
+seven.results = [
+  { id: "low", min: 0, max: 2, title: "아래", meter: "아래", summary: "낮은 쪽", comment: "아래" },
+  { id: "mid", min: 3, max: 4, title: "중간", meter: "중간", summary: "가운데", comment: "중간" },
+  { id: "high", min: 5, max: 6, title: "위", meter: "위", summary: "높은 쪽", comment: "위" },
+  { id: "top", score: 7, title: "끝", meter: "끝", summary: "전부", comment: "끝" },
+]
+assertQuiz(seven, "scripts/fixtures/seven-questions.json")
+
 function expectThrow(run, needle) {
   try {
     run()
@@ -379,6 +394,10 @@ try {
   writeFileSync(join(scratch, "gap.json"), JSON.stringify(gap))
   const [loaded] = loadQuizDirectory(scratch, "src/quizzes")
   expectThrow(() => assertQuiz(loaded, quizSource(loaded)), "src/quizzes/gap.json")
+
+  const eight = structuredClone(seven)
+  eight.questions = [...seven.questions, { q: "여덟째 질문.", a: "천천히 간다.", b: "바로 간다." }]
+  expectThrow(() => assertQuiz(eight, "scripts/fixtures/eight-questions.json"), "3 to 7")
 } finally {
   rmSync(scratch, { recursive: true, force: true })
 }

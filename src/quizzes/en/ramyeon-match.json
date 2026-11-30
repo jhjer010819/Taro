@@ -1,0 +1,96 @@
+{
+  "id": "ramyeon-match",
+  "kind": "quiz",
+  "title": "Find Your Ramyeon",
+  "emoji": "🍜",
+  "blurb": "Spice, broth, the hour. The pack picks itself.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 108600,
+  "published": "2026-11-30",
+  "questions": [
+    {
+      "q": "How hot are we going.",
+      "a": "Mild. I need this tongue tomorrow.",
+      "b": "If my nose stays dry, it didn't happen."
+    },
+    {
+      "q": "Soup, or a dry toss.",
+      "a": "Soup. The spoon is the point.",
+      "b": "Dump the water. Sauce on the noodles."
+    },
+    {
+      "q": "Toppings. What's the limit.",
+      "a": "One egg. Construction is over.",
+      "b": "Cheese, scallions, and a fridge audit."
+    },
+    {
+      "q": "What time is this bowl.",
+      "a": "Dinner. Table, light on.",
+      "b": "2am. The chat still hasn't died."
+    },
+    {
+      "q": "It's ready. How do you eat.",
+      "a": "A bowl. Kimchi stays beside it.",
+      "b": "Pot lid for a plate. Kimchi goes in."
+    },
+    {
+      "q": "The fill line on the pot.",
+      "a": "To the line. The timer is in charge.",
+      "b": "Half the water, extra powder. I say when."
+    }
+  ],
+  "results": [
+    {
+      "id": "jin-mild",
+      "min": 0,
+      "max": 1,
+      "title": "Jin Ramen Mild",
+      "meter": "Soft broth",
+      "summary": "You barely touched the hot answers. The soup gets finished, one egg goes in, and tomorrow is still on your calendar.",
+      "comment": "Jammy egg, scallions on top. That's the whole recipe."
+    },
+    {
+      "id": "ansung",
+      "score": 2,
+      "title": "Ansungtangmyun",
+      "meter": "House broth",
+      "summary": "Most of your answers stayed calm, then one or two got greedy. Anchovy broth, a real spoon, the kind of bowl that tastes like a kitchen.",
+      "comment": "Scallions, white part included. Kimchi stays in a little dish."
+    },
+    {
+      "id": "shin",
+      "score": 3,
+      "title": "Shin Ramyun",
+      "meter": "Red standard",
+      "summary": "Gentle and feral, split down the middle. You pick up the red pack and skip the explanation.",
+      "comment": "One egg, a fist of scallion. More than that needs a meeting."
+    },
+    {
+      "id": "neoguri",
+      "score": 4,
+      "title": "Neoguri",
+      "meter": "Chew first",
+      "summary": "The soup can stay, but the noodle has to push back. You don't ration scallions, and you check the bite before the broth.",
+      "comment": "Kill the heat right before the noodles give up. Scallions are the starting amount."
+    },
+    {
+      "id": "chapagetti",
+      "score": 5,
+      "title": "Chapagetti",
+      "meter": "Sauce, not soup",
+      "summary": "The spoon lost to the tossing hand. You'll light the stove again after midnight, and cheese counts as an ingredient.",
+      "comment": "One slice of cheddar at the end. The noodles should come out dressed."
+    },
+    {
+      "id": "buldak",
+      "score": 6,
+      "title": "Buldak Bokkeummyeon",
+      "meter": "On purpose",
+      "summary": "All six went feral. Less water, more burn, and your tongue already has the day off tomorrow.",
+      "comment": "Cheese makes it survivable. Add water and this isn't your result."
+    }
+  ]
+}

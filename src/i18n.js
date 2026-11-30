@@ -195,7 +195,7 @@ export const copy = {
     fontCredit: "Typeface: Gmarket Sans · Gmarket",
     kindCup: "Until one's left",
     kindQuiz(n) {
-      const word = ["", "", "", "Three", "Four", "Five"][n]
+      const word = ["", "", "", "Three", "Four", "Five", "Six", "Seven"][n]
       return `${word || n} and done`
     },
     shareText(quizTitle, resultTitle) {

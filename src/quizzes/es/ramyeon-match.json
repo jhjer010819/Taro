@@ -1,0 +1,96 @@
+{
+  "id": "ramyeon-match",
+  "kind": "quiz",
+  "title": "El ramyeon de tu antojo",
+  "emoji": "🍜",
+  "blurb": "Picante, caldo, la hora. El sobre sale solo.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 108600,
+  "published": "2026-11-30",
+  "questions": [
+    {
+      "q": "¿Qué tan picante va esto?",
+      "a": "Suave. Mañana todavía necesito la lengua.",
+      "b": "Si la nariz no escurre, no pasó."
+    },
+    {
+      "q": "¿Caldo o sin caldo?",
+      "a": "Caldo. La cuchara es el punto.",
+      "b": "El agua se va. Quiero la salsa en el fideo."
+    },
+    {
+      "q": "Los extras, ¿hasta dónde?",
+      "a": "Un huevo. Ahí se acaba la obra.",
+      "b": "Queso, cebollín y lo que el refri no esté cuidando."
+    },
+    {
+      "q": "¿Esto es cena o es un accidente?",
+      "a": "Cena. Mesa, luz prendida.",
+      "b": "Dos de la mañana. El grupo sigue vivo."
+    },
+    {
+      "q": "Ya hirvió. ¿Cómo lo comes?",
+      "a": "En un tazón. El kimchi se queda al lado.",
+      "b": "La tapa de la olla es el plato. El kimchi entra."
+    },
+    {
+      "q": "La rayita del agua.",
+      "a": "Hasta la raya. Manda el temporizador.",
+      "b": "Mitad de agua, más polvo. Yo digo cuándo."
+    }
+  ],
+  "results": [
+    {
+      "id": "jin-mild",
+      "min": 0,
+      "max": 1,
+      "title": "Jin Ramen suave",
+      "meter": "Caldo manso",
+      "summary": "Casi no elegiste lo picante. El caldo se acaba, entra un huevo, y mañana sigue en el calendario.",
+      "comment": "Huevo cremoso, cebollín por encima. Esa es toda la receta."
+    },
+    {
+      "id": "ansung",
+      "score": 2,
+      "title": "Ansungtangmyun",
+      "meter": "Caldo de casa",
+      "summary": "Casi todo salió tranquilo y uno que otro se puso ansioso. Caldo de anchoa, cuchara de verdad, sabor a cocina de alguien.",
+      "comment": "Cebollín con la parte blanca. El kimchi va en un platito."
+    },
+    {
+      "id": "shin",
+      "score": 3,
+      "title": "Shin Ramyun",
+      "meter": "El rojo de siempre",
+      "summary": "La mitad salió suave y la otra se soltó. Agarras el sobre rojo y te ahorras el discurso.",
+      "comment": "Un huevo y un puño de cebollín. Más que eso ya es una junta."
+    },
+    {
+      "id": "neoguri",
+      "score": 4,
+      "title": "Neoguri",
+      "meter": "Primero el fideo",
+      "summary": "El caldo puede quedarse, pero el fideo tiene que responder. El cebollín no se escatima, y primero pruebas si está firme.",
+      "comment": "Apaga justo antes de que el fideo se rinda. El cebollín es el punto de partida."
+    },
+    {
+      "id": "chapagetti",
+      "score": 5,
+      "title": "Chapagetti",
+      "meter": "Salsa, no caldo",
+      "summary": "La cuchara perdió contra la mano que mezcla. Vuelves a prender la estufa después de medianoche, y el queso cuenta como ingrediente.",
+      "comment": "Una lámina de cheddar al final. El fideo tiene que salir vestido."
+    },
+    {
+      "id": "buldak",
+      "score": 6,
+      "title": "Buldak Bokkeummyeon",
+      "meter": "A propósito",
+      "summary": "Las seis se fueron al lado bravo. Menos agua, más ardor, y tu lengua ya pidió el día libre.",
+      "comment": "El queso lo hace aguantable. Si le echas agua, este no era tu resultado."
+    }
+  ]
+}

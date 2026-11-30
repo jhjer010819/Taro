@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto"
-import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs"
+import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
 import { Resvg } from "@resvg/resvg-js"
@@ -28,6 +28,11 @@ import { copyFor } from "../src/i18n.js"
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..")
 const fontFile = join(root, "scripts/fonts/GmarketSansBold.otf")
+// Gmarket Sans has Hangul, kana, and basic Latin. It has no Han and no á/ñ.
+// These two files fill only the missing glyphs. They stay off posters that
+// Gmarket can draw alone, so those PNGs do not get a new hash.
+const latinFallbackFile = join(root, "scripts/fonts/NotoSans-Bold-latin.ttf")
+const cjkFallbackFile = join(root, "scripts/fonts/DroidSansFallback-subset.ttf")
 const tilts = [-0.8, 0.7, -0.4, 1, -1.1, 0.5, -0.6, 0.9]
 
 assertContent()
@@ -161,11 +166,65 @@ function out(href) {
   return join(root, href.replace(/^\//, ""))
 }
 
+function loadFormat4(fontPath) {
+  const data = readFileSync(fontPath)
+  const u16 = (offset) => data.readUInt16BE(offset)
+  const i16 = (offset) => data.readInt16BE(offset)
+  const u32 = (offset) => data.readUInt32BE(offset)
+  const numTables = u16(4)
+  let cmapOffset = 0
+  for (let index = 0; index < numTables; index += 1) {
+    const entry = 12 + index * 16
+    if (data.toString("ascii", entry, entry + 4) === "cmap") cmapOffset = u32(entry + 8)
+  }
+  const subtables = u16(cmapOffset + 2)
+  let format4 = 0
+  for (let index = 0; index < subtables; index += 1) {
+    const entry = cmapOffset + 4 + index * 8
+    if (u16(entry) === 3 && u16(entry + 2) === 1) format4 = cmapOffset + u32(entry + 4)
+  }
+  const segCount = u16(format4 + 6) / 2
+  const endBase = format4 + 14
+  const startBase = endBase + segCount * 2 + 2
+  const deltaBase = startBase + segCount * 2
+  const offsetBase = deltaBase + segCount * 2
+  const covered = new Set()
+  for (let index = 0; index < segCount; index += 1) {
+    const end = u16(endBase + index * 2)
+    const start = u16(startBase + index * 2)
+    const delta = i16(deltaBase + index * 2)
+    const rangeOffset = u16(offsetBase + index * 2)
+    for (let code = start; code <= end && code !== 0xffff; code += 1) {
+      let glyph = 0
+      if (rangeOffset === 0) glyph = (code + delta) & 0xffff
+      else {
+        const glyphOffset = offsetBase + index * 2 + rangeOffset + (code - start) * 2
+        glyph = u16(glyphOffset)
+        if (glyph !== 0) glyph = (glyph + delta) & 0xffff
+      }
+      if (glyph !== 0) covered.add(code)
+    }
+  }
+  return covered
+}
+
+const gmarketCoverage = loadFormat4(fontFile)
+
+function needsFallback(svg) {
+  for (const ch of svg) {
+    const code = ch.codePointAt(0)
+    if (!gmarketCoverage.has(code)) return true
+  }
+  return false
+}
+
 function renderPng(svg, file, width = 1200) {
+  const fontFiles = [fontFile]
+  if (needsFallback(svg)) fontFiles.push(latinFallbackFile, cjkFallbackFile)
   const resvg = new Resvg(svg, {
     fitTo: { mode: "width", value: width },
     font: {
-      fontFiles: [fontFile],
+      fontFiles,
       loadSystemFonts: false,
       defaultFontFamily: "Gmarket Sans",
     },
@@ -221,8 +280,18 @@ function clipLines(lines, max) {
   return sliced
 }
 
+function storyTitleSize(lines) {
+  const base = lines.length >= 3 ? 68 : lines.length > 1 ? 84 : 100
+  if (!isMostlyLatin(lines.join(""))) return base
+  const longest = Math.max(0, ...lines.map((line) => chars(line).length))
+  // One Latin line at 100px runs into the story frame once it gets long.
+  if (lines.length === 1 && longest >= 18) return 68
+  if (lines.length === 1 && longest >= 13) return 76
+  return base
+}
+
 function storyPoster({ kicker, quizLines, resultLines, summaryLines }) {
-  const titleSize = resultLines.length >= 3 ? 68 : resultLines.length > 1 ? 84 : 100
+  const titleSize = storyTitleSize(resultLines)
   const titleStart = 780
   const titles = resultLines.map((line, index) => textLine(line, titleStart + index * (titleSize + 12), titleSize, 540)).join("")
   const quizMarkup = quizLines

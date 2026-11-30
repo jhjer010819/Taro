@@ -1,0 +1,14 @@
+Poster fallback fonts. Gmarket Sans draws Hangul, kana, and basic Latin.
+These files supply only the glyphs it does not have, and only on posters that need them.
+
+NotoSans-Bold-latin.ttf
+  Subset of Noto Sans Bold.
+  Copyright 2022 The Noto Project Authors
+  Licensed under the SIL Open Font License, Version 1.1.
+  https://scripts.sil.org/OFL
+
+DroidSansFallback-subset.ttf
+  Subset of Droid Sans Fallback.
+  Copyright 2006-2010 Google Corp.
+  Licensed under the Apache License, Version 2.0.
+  http://www.apache.org/licenses/LICENSE-2.0

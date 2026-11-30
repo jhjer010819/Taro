@@ -17,6 +17,11 @@
   <meta name="description" content="Kacau, chat, makan, bosen. Pilih satu, kirim kartunya." />
   
   <link rel="canonical" href="https://taro.mymallow.cloud/id/" />
+  <link rel="alternate" hreflang="ko" href="https://taro.mymallow.cloud/ko/" />
+  <link rel="alternate" hreflang="en" href="https://taro.mymallow.cloud/en/" />
+  <link rel="alternate" hreflang="es" href="https://taro.mymallow.cloud/es/" />
+  <link rel="alternate" hreflang="id" href="https://taro.mymallow.cloud/id/" />
+  <link rel="alternate" hreflang="ja" href="https://taro.mymallow.cloud/ja/" />
   <link rel="alternate" hreflang="x-default" href="https://taro.mymallow.cloud/en/" />
   <meta property="og:locale" content="id_ID" />
   <meta property="og:site_name" content="Taro" />
@@ -44,10 +49,10 @@
       <span aria-hidden="true">🌐</span>
       <span class="lang-menu__current">Bahasa Indonesia</span>
     </button>
-    <ul id="lang-menu-list" class="lang-menu__list" hidden><li><a href="/ko/" hreflang="ko" lang="ko" data-lang-switch="ko">한국어</a></li><li><a href="/en/" hreflang="en" lang="en" data-lang-switch="en">English</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang-switch="es">Español<small class="lang-menu__soon">Pronto</small></a></li><li><a href="/id/" hreflang="id" lang="id" data-lang-switch="id" aria-current="true">Bahasa Indonesia<small class="lang-menu__soon">Segera</small></a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang-switch="ja">日本語<small class="lang-menu__soon">準備中</small></a></li></ul>
+    <ul id="lang-menu-list" class="lang-menu__list" hidden><li><a href="/ko/" hreflang="ko" lang="ko" data-lang-switch="ko">한국어</a></li><li><a href="/en/" hreflang="en" lang="en" data-lang-switch="en">English</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang-switch="es">Español</a></li><li><a href="/id/" hreflang="id" lang="id" data-lang-switch="id" aria-current="true">Bahasa Indonesia</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang-switch="ja">日本語</a></li></ul>
   </div>
     </div>
-    <span class="topbar__spacer"></span>
+    <button type="button" class="chip chip--browse" data-open-browse>🔍 Lihat tes lain</button>
   </header>
   <div class="marquee" aria-hidden="true"><div class="marquee__track"><span>※ BUKAN SAINS ※ BUAT ISENG ※ BESOK PAGI HANGUS ※ LEMPAR KE GRUP ※ JAJAN ITU SERIUS ※ </span><span>※ BUKAN SAINS ※ BUAT ISENG ※ BESOK PAGI HANGUS ※ LEMPAR KE GRUP ※ JAJAN ITU SERIUS ※ </span></div></div>
   <main id="content" class="wrap">
@@ -62,10 +67,28 @@
       <p class="unverified">Bukan sains. Nol verifikasi.</p>
     </div>
   </section>
-  <section class="miss coming">
-    <h2>Belum ada tes bahasa Indonesia</h2>
-    <p>Lagi dimasak. Sambil nunggu, main yang bahasa lain dulu.</p>
-    <div class="actions"><a class="b-class-button" href="/">Pilih bahasa</a></div>
+  <section>
+    <div class="section-head">
+      <h2>Tesnya</h2>
+      <p>Yang paling rame di atas. Saring pakai tag, atau mulai dari yang baru.</p>
+    </div>
+    <div class="controls">
+      <div class="sorts" role="tablist" aria-label="Urutan">
+        <button type="button" class="sort-button" role="tab" data-sort="hot" aria-selected="true">Ramai</button>
+        <button type="button" class="sort-button" role="tab" data-sort="new" aria-selected="false">Baru</button>
+      </div>
+      <div class="tags"><button type="button" class="tag-button" data-tag="all" aria-pressed="true">Semua</button><button type="button" class="tag-button" data-tag="bored" aria-pressed="false">#Iseng</button><button type="button" class="tag-button" data-tag="food" aria-pressed="false">#Makanan</button></div>
+    </div>
+    <div class="grid" id="gallery"><a class="card card--feature" href="/id/quiz/quiz-ramyeon-match.html" data-hot="108600" data-date="2026-11-30" data-tags="food,bored" style="--tilt:-0.8deg">
+    <div class="card__stamps"><span class="mini-stamp">Ramai</span><span class="mini-stamp mini-stamp--new">Baru</span></div>
+    <p class="card__emoji">🍜</p>
+    <p class="card__kind">Pilih 6, beres</p>
+    <h3>Ramyeon yang cocok</h3>
+    <p class="card__blurb">Pedas, kuah, jam berapa. Bungkusnya yang milih.</p>
+    <p class="card__tags"><span>#Makanan</span><span>#Iseng</span></p>
+    <p class="card__meta"><span>108.6k main</span><span>Mulai</span></p>
+  </a></div>
+    <p id="empty" class="empty" hidden>Tag ini masih kosong. Pencet Semua aja.</p>
   </section>
   </main>
   <footer class="site-footer">
@@ -85,7 +108,7 @@
         <h2 id="browse-title">Lihat tes lain</h2>
         <button type="button" class="chip" data-close-browse>Tutup</button>
       </div>
-      <ul class="sheet__list"></ul>
+      <ul class="sheet__list"><li><a href="/id/quiz/quiz-ramyeon-match.html"><span class="sheet__emoji">🍜</span><span class="sheet__title">Ramyeon yang cocok</span><span>Pilih 6, beres · #Makanan #Iseng</span></a></li></ul>
     </div>
   </div>
   <div class="toast" data-toast role="status"></div>
