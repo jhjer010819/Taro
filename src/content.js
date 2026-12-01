@@ -211,29 +211,6 @@ export function tagLabel(id, localeId = defaultLocale) {
   return copyFor(localeId).tags?.[id] ?? tags.find((tag) => tag.id === id)?.label ?? id
 }
 
-export function formatHot(n, localeId = defaultLocale) {
-  if (localeId === "ko") {
-    if (n >= 10000) {
-      const man = Math.round((n / 10000) * 10) / 10
-      return `${man.toFixed(1).replace(/\.0$/, "")}만`
-    }
-    return new Intl.NumberFormat("ko-KR").format(n)
-  }
-  if (localeId === "ja") {
-    if (n >= 10000) {
-      const man = Math.round((n / 10000) * 10) / 10
-      return `${man.toFixed(1).replace(/\.0$/, "")}万`
-    }
-    return new Intl.NumberFormat("ja-JP").format(n)
-  }
-  if (n >= 1000) {
-    const thousands = Math.round((n / 1000) * 10) / 10
-    return `${thousands.toFixed(1).replace(/\.0$/, "")}k`
-  }
-  const locale = localeById(localeId)
-  return new Intl.NumberFormat(locale.htmlLang).format(n)
-}
-
 function sharesGroup(a, b) {
   if (a.series && b.series && a.series === b.series) return true
   return a.tags.some((tag) => b.tags.includes(tag))
@@ -353,6 +330,7 @@ export function assertQuiz(quiz, where = quizSource(quiz)) {
   }
   assertDate(where, quiz.published)
   if (!Number.isInteger(quiz.hot) || quiz.hot < 0) fail(where, "hot must be a non-negative integer")
+  if (Object.hasOwn(quiz, "culture") && typeof quiz.culture !== "string") fail(where, "culture must be a string")
   if (!Array.isArray(quiz.tags) || quiz.tags.length === 0) fail(where, "needs tags")
   for (const tag of quiz.tags) {
     if (!tags.some((item) => item.id === tag)) fail(where, `unknown tag ${tag}`)

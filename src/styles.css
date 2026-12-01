@@ -39,6 +39,9 @@ html {
   background-color: var(--bg);
 }
 
+/* No position:fixed frame on html or body. An 8px border on a full-viewport
+   fixed layer composites, on Chrome Android, as a thick black bar that stays
+   put and cuts across the page while the content scrolls. */
 body {
   margin: 0;
   min-height: 100vh;
@@ -50,15 +53,6 @@ body {
   font-weight: 500;
   line-height: 1.45;
   word-break: keep-all;
-}
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  border: 8px solid var(--ink);
-  pointer-events: none;
-  z-index: 80;
 }
 
 body.is-locked { overflow: hidden; }
@@ -297,6 +291,18 @@ html[lang="ja"] body {
   font-size: 1.05rem;
 }
 
+.home-intro,
+.culture {
+  max-width: 40rem;
+  padding: 14px 16px;
+  background: var(--paper);
+  border: 4px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+  font-size: 1.02rem;
+}
+
+.home-intro { margin: 0 0 26px; }
+
 .stamp {
   position: absolute;
   top: 16px;
@@ -417,7 +423,7 @@ html[lang="ja"] body {
 
 .card__meta {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 8px;
   font-family: "GmarketSansBold", sans-serif;
   font-weight: 900;
@@ -551,12 +557,13 @@ html[lang="ja"] body {
 
 .result-layout { display: grid; gap: 22px; }
 
+/* overflow:hidden plus this rotation makes Chrome Android paint a black
+   seam along the clip while the result page scrolls. The image already fits. */
 .result-card {
   background: var(--paper);
   border: 4px solid var(--ink);
   box-shadow: 8px 8px 0 var(--ink);
   transform: rotate(-0.5deg);
-  overflow: hidden;
 }
 
 .result-card img {

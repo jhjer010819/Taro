@@ -98,6 +98,12 @@ function pageHref(localeId, page) {
   return result ? resultHref(quiz, result, localeId) : null
 }
 
+function assertNoPlayCount(html, file) {
+  if (/\d+(?:\.\d+)?\s*만\s*참여/.test(html) || /\d+(?:\.\d+)?\s*万\s*回/.test(html) || /\d+(?:\.\d+)?k\s+(?:plays|jugadas|main)\b/.test(html)) {
+    throw new Error(`${file} shows an invented play count`)
+  }
+}
+
 function assertOg(html, file) {
   const image = html.match(/property="og:image" content="([^"]+)"/)?.[1]
   if (!image?.startsWith(`${site.url}/og/`)) throw new Error(`${file} og image`)
@@ -129,6 +135,8 @@ for (const locale of locales) {
   if (!home.includes(`<html lang="${locale.htmlLang}">`)) throw new Error(`${locale.id} home lang`)
   if (!home.includes(`property="og:locale" content="${locale.ogLocale}"`)) throw new Error(`${locale.id} home og locale`)
   if (!home.includes(strings.client.toastLinkOk)) throw new Error(`${locale.id} home missing share copy`)
+  if (!strings.homeIntro || !home.includes(strings.homeIntro)) throw new Error(`${locale.id} home missing intro`)
+  assertNoPlayCount(home, homeFile)
   if (strings.unverified && list.length > 0 && !home.includes(strings.unverified)) {
     throw new Error(`${locale.id} home missing unverified line`)
   }
@@ -160,6 +168,13 @@ for (const locale of locales) {
     if (!play.includes(strings.browse)) throw new Error(`${playFile} missing browse`)
     if (!play.includes("🏠")) throw new Error(`${playFile} missing home`)
     if (strings.unverified && !play.includes(strings.unverified)) throw new Error(`${playFile} missing unverified line`)
+    const culture = typeof quiz.culture === "string" ? quiz.culture.trim() : ""
+    if (culture) {
+      if (!play.includes(culture) || !play.includes('class="culture"')) throw new Error(`${playFile} missing culture`)
+    } else if (play.includes('class="culture"')) {
+      throw new Error(`${playFile} culture block without text`)
+    }
+    assertNoPlayCount(play, playFile)
     assertOg(play, playFile)
     assertSwitch(play, playFile, locale, { type: "quiz", id: quiz.id })
     if (quiz.kind === "quiz") {
@@ -201,6 +216,7 @@ for (const locale of locales) {
       if (!html.includes('name="robots" content="noindex, follow"')) throw new Error(`${file} missing noindex`)
       if (!html.includes('property="og:image"')) throw new Error(`${file} missing og image`)
       if (!html.includes('data-mode="friend"')) throw new Error(`${file} missing friend mode`)
+      assertNoPlayCount(html, file)
       if (!html.includes("data-own-actions")) throw new Error(`${file} missing own actions`)
       if (strings.unverified && !html.includes(strings.unverified)) throw new Error(`${file} missing unverified line`)
       const hasKakaoKey = html.includes("data-kakao-key=")

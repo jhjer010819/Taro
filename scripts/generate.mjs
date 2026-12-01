@@ -7,7 +7,6 @@ import {
   assertContent,
   defaultLocale,
   findQuiz,
-  formatHot,
   homeHref,
   kindLabel,
   localeById,
@@ -315,6 +314,12 @@ function storyPoster({ kicker, quizLines, resultLines, summaryLines }) {
 </svg>`
 }
 
+function cultureHtml(quiz) {
+  const text = typeof quiz.culture === "string" ? quiz.culture.trim() : ""
+  if (!text) return ""
+  return `\n    <p class="culture">${esc(text)}</p>`
+}
+
 function card(quiz, list, locale, t, { feature = false, stamps = [], related = false } = {}) {
   const tilt = tilts[list.findIndex((item) => item.id === quiz.id) % tilts.length]
   const stampHtml = stamps
@@ -329,7 +334,7 @@ function card(quiz, list, locale, t, { feature = false, stamps = [], related = f
     <h3>${esc(quiz.title)}</h3>
     <p class="card__blurb">${esc(quiz.blurb)}</p>
     <p class="card__tags">${tagHtml}</p>
-    <p class="card__meta"><span>${esc(formatHot(quiz.hot, locale.id))} ${esc(t.played)}</span><span>${esc(t.start)}</span></p>
+    <p class="card__meta"><span>${esc(t.start)}</span></p>
   </a>`
 }
 
@@ -608,7 +613,7 @@ for (const locale of locales) {
     const play = `<article class="play">
     <p class="kicker tag-row">${tagHtml}<span>${esc(kindLabel(quiz, locale.id))}</span></p>
     <h1>${esc(quiz.title)}</h1>
-    <p class="lede">${esc(quiz.blurb)}</p>${unverified}
+    <p class="lede">${esc(quiz.blurb)}</p>${unverified}${cultureHtml(quiz)}
     <div id="stage" class="stage" aria-live="polite">
       <p>${esc(t.preparing)}</p>
     </div>
@@ -766,7 +771,8 @@ for (const locale of locales) {
       <p class="hero__desc">${esc(t.heroDesc)}</p>${heroBadge}
     </div>
   </section>`
-  let homeMain = hero
+  let homeMain = `${hero}
+  <p class="home-intro">${esc(t.homeIntro)}</p>`
   if (list.length === 0) {
     homeMain += `
   <section class="miss coming">
