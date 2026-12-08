@@ -1,0 +1,97 @@
+{
+  "id": "korea-trip",
+  "kind": "quiz",
+  "title": "¿A dónde deberías ir en Corea?",
+  "emoji": "🧳",
+  "blurb": "Neón o amanecer. Tu primera parada se elige sola.",
+  "culture": "Corea es lo bastante pequeña como para que el tren bala KTX te lleve de Seúl a Busan en unas dos horas y media. Casi todos los primeros viajes empiezan en Seúl, pero cada ciudad tiene lo suyo. Busan tiene playas dentro de la ciudad. Jeonju tiene un barrio entero de casas tradicionales hanok. Gyeongju fue la capital del reino de Silla durante unos mil años. Gangneung es famosa por su calle de cafés junto al mar, y Jeju es una isla volcánica a un vuelo cortito al sur.",
+  "tags": [
+    "travel",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Primera noche. ¿El plan?",
+      "a": "Neón, multitudes, una calle que nunca duerme.",
+      "b": "Dormir temprano. Quiero ver el amanecer."
+    },
+    {
+      "q": "Elige una vista.",
+      "a": "El skyline desde una azotea.",
+      "b": "Mar o montaña. Sin edificios."
+    },
+    {
+      "q": "¿Cómo te mueves?",
+      "a": "Metro. Todas las líneas, todos los transbordos.",
+      "b": "Renta de auto, o caminando."
+    },
+    {
+      "q": "Meta de comida.",
+      "a": "Lo que tenga la fila más larga.",
+      "b": "Un lugar viejito donde los locales comen desde hace décadas."
+    },
+    {
+      "q": "Compras.",
+      "a": "Sí. Skincare, ropa, una maleta extra.",
+      "b": "Un recuerdo. Listo."
+    },
+    {
+      "q": "Tarde ideal.",
+      "a": "Ir de café en café entre spots para fotos.",
+      "b": "No hacer nada en una playa o un cerro."
+    }
+  ],
+  "results": [
+    {
+      "id": "seoul",
+      "min": 0,
+      "max": 1,
+      "title": "Seúl",
+      "meter": "Modo ciudad",
+      "summary": "Quieres la ciudad a todo volumen. Mercados nocturnos, transbordos de metro, un café en cada esquina y bolsas de compras desde el día dos.",
+      "comment": "Quédate cerca de Hongdae o Seongsu. Dormir es opcional."
+    },
+    {
+      "id": "busan",
+      "score": 2,
+      "title": "Busan",
+      "meter": "Ciudad con playa",
+      "summary": "Casi todo ciudad, pero necesitas aire de mar. Busan te da las dos: playas dentro de la ciudad, un mercado de pescado gigante y pueblos de colores en los cerros.",
+      "comment": "Come en el mercado de pescado y luego camina por la playa Haeundae."
+    },
+    {
+      "id": "jeonju",
+      "score": 3,
+      "title": "Jeonju",
+      "meter": "Calles viejas, comidas grandes",
+      "summary": "Mitad ciudad, mitad calma. Jeonju tiene un pueblo entero de casas hanok con techos de teja y se toma muy en serio el bibimbap.",
+      "comment": "Renta un hanbok para las fotos. Pide más guarniciones de las que necesitas."
+    },
+    {
+      "id": "gyeongju",
+      "score": 4,
+      "title": "Gyeongju",
+      "meter": "Paseo de mil años",
+      "summary": "Te inclinas por lo tranqui. Gyeongju fue capital real durante unos mil años y puedes ir en bici entre tumbas reales cubiertas de pasto y templos antiguos.",
+      "comment": "Renta una bici. Quédate hasta que se ilumine el estanque del palacio."
+    },
+    {
+      "id": "gangneung",
+      "score": 5,
+      "title": "Gangneung",
+      "meter": "Café junto al mar",
+      "summary": "Casi todo calma. Gangneung tiene una calle de cafés frente a la playa y de los mejores amaneceres de la costa este.",
+      "comment": "Pon alarma para el amanecer. El café después."
+    },
+    {
+      "id": "jeju",
+      "score": 6,
+      "title": "Isla Jeju",
+      "meter": "Tiempo de isla",
+      "summary": "Todo calma. Jeju es una isla volcánica con muros de piedra negra, cerritos de pasto llamados oreum y mandarinas por todas partes.",
+      "comment": "Renta un auto, elige una playa tranquila y no hagas nada a propósito."
+    }
+  ]
+}

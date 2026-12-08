@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-watcher",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "¿Qué tipo de fan de K-drama eres?",
+  "emoji": "🍿",
+  "blurb": "Un episodio por noche o los dieciséis en un finde.",
+  "culture": "Los fans internacionales ven K-dramas en streaming y con subtítulos de fans, y sus hábitos ya son una cultura. Algunos se avientan una serie entera en un fin de semana. Otros leen el final en internet primero. Muchos tienen su lista, lloran con el OST y aprenden palabras coreanas como daebak, oppa y saranghae sin querer.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "¿Cuántos episodios hoy?",
+      "a": "Uno y a dormir.",
+      "b": "Son las 4 de la mañana y voy en el once."
+    },
+    {
+      "q": "Spoilers.",
+      "a": "Jamás. Quiero sentirlo.",
+      "b": "Leo el final primero para relajarme."
+    },
+    {
+      "q": "Subtítulos.",
+      "a": "Siempre.",
+      "b": "Pauso para aprender las palabras en coreano."
+    },
+    {
+      "q": "El soundtrack.",
+      "a": "Buena música de fondo.",
+      "b": "En repeat. Lloro con la primera nota del piano."
+    },
+    {
+      "q": "Después del final.",
+      "a": "Empiezo otro.",
+      "b": "Lo vuelvo a ver de inmediato, con comentarios."
+    },
+    {
+      "q": "Tu lista.",
+      "a": "Unos títulos en la cabeza.",
+      "b": "Un Excel con calificaciones y colores."
+    }
+  ],
+  "results": [
+    {
+      "id": "casual",
+      "min": 0,
+      "max": 1,
+      "title": "Fan Casual",
+      "meter": "Uno por noche",
+      "summary": "Ves a un ritmo sano y de verdad duermes. Honestamente, impresionante.",
+      "comment": "Tus amigos creen que mientes."
+    },
+    {
+      "id": "crier",
+      "score": 2,
+      "title": "La que Llora Fácil",
+      "meter": "Pañuelos a la mano",
+      "summary": "Casi siempre tranqui, pero el soundtrack te gana. Primera nota del piano y ya valiste.",
+      "comment": "Lloraste en una escena de ramyeon. Fue emocional."
+    },
+    {
+      "id": "spoiler",
+      "score": 3,
+      "title": "Revisa Spoilers",
+      "meter": "Final primero",
+      "summary": "Mitad relax, mitad intensidad. Lees el final antes del episodio dos y disfrutas sin estrés.",
+      "comment": "Sabes quién muere. Nunca lo vas a decir."
+    },
+    {
+      "id": "learner",
+      "score": 4,
+      "title": "Aprende Coreano sin Querer",
+      "meter": "Daebak",
+      "summary": "Casi todo intenso. Pausas para aprender palabras, dices daebak en voz alta y ya pides ramyeon en coreano.",
+      "comment": "Tu teclado ya tiene hangul."
+    },
+    {
+      "id": "binger",
+      "min": 5,
+      "max": 6,
+      "title": "Maratonista de Finde",
+      "meter": "Dieciséis en dos días",
+      "summary": "Todo intenso. Terminaste una serie entre el viernes en la noche y el domingo, y tienes un Excel de prueba.",
+      "comment": "La luz del sol es un rumor. El episodio diecisiete no existe. Ya revisaste."
+    }
+  ]
+}

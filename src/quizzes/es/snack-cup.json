@@ -1,0 +1,96 @@
+{
+  "id": "snack-cup",
+  "kind": "worldcup",
+  "title": "Mundial de Snacks de Tienda Coreana",
+  "emoji": "🏆",
+  "blurb": "Elige lo que más se te antoje. El snack de hoy gana.",
+  "culture": "Las tiendas de conveniencia en Corea abren toda la noche y funcionan como mini food courts. Hay agua caliente para fideos instantáneos, microondas y una barra junto a la ventana para comer. Kimbap de atún, una barrita de pescado, una lata de cerveza y una bolsa de papas ya son cena completa de madrugada, y junto a la caja hay huevos asados. Las Honey Butter Chips se agotaron en todo el país cuando salieron en 2014. Los fideos Buldak se volvieron el reto picante que la gente graba mientras pierde.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 162400,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "kimbap",
+      "emoji": "🍙",
+      "name": "Kimbap de Atún",
+      "tease": "Enrollado, problema resuelto",
+      "title": "Fiel al Kimbap de Atún",
+      "meter": "Lo de siempre",
+      "summary": "Confías en la proporción. Incluso junto al producto nuevo, agarras lo de siempre.",
+      "comment": "Escuchas la recomendación de tu amigo. En la caja igual es atún."
+    },
+    {
+      "id": "ramyeon",
+      "emoji": "🍜",
+      "name": "Ramyeon de Vaso",
+      "tease": "Tres minutos, lo único exacto del día",
+      "title": "Tapa a Medio Abrir",
+      "meter": "3 minutos es una promesa",
+      "summary": "Eliges comida con espera exacta. Tres minutos es una promesa que sí puedes cumplir. Entre el vapor, el día se acomoda más o menos.",
+      "comment": "Fideos aguados significa que tu día se alargó."
+    },
+    {
+      "id": "hotbar",
+      "emoji": "🧀",
+      "name": "Barrita de Pescado con Queso",
+      "tease": "Apuesta de 30 segundos",
+      "title": "Apostador del Microondas",
+      "meter": "Apuesta de 30 segundos",
+      "summary": "Poquito y está fría, mucho y es lava. Compras ese límite a propósito. Espontáneo, pero viendo el reloj.",
+      "comment": "Treinta segundos más es tu filosofía. A veces se quema."
+    },
+    {
+      "id": "cone",
+      "emoji": "🍦",
+      "name": "Cono de Helado",
+      "tease": "El postre reemplaza la cena",
+      "title": "Directo al Congelador",
+      "meter": "Congelador primero",
+      "summary": "Comida y postre son la misma categoría. Se abre el congelador y se acabó el debate. Lo frío te aclara la mente.",
+      "comment": "Si te sale esto en invierno, ya lo sabías."
+    },
+    {
+      "id": "beer",
+      "emoji": "🍺",
+      "name": "Cerveza en Lata",
+      "tease": "Una, porque una se siente sola",
+      "title": "Indeciso de Una Lata",
+      "meter": "Solo una",
+      "summary": "Medio segundo de pausa en la caja. Dos preocupan a tu yo de mañana, cero desperdicia la noche. Casi siempre es una. Los cacahuates vienen incluidos.",
+      "comment": "No es tomar solo, es cerrar el día solo. La disculpa a tu yo de mañana es corta."
+    },
+    {
+      "id": "chip",
+      "emoji": "🍯",
+      "name": "Honey Butter Chips",
+      "tease": "Dulce salado, dedos dorados",
+      "title": "La Bolsa más Ruidosa",
+      "meter": "Ruido de bolsa",
+      "summary": "Dulce y salado es la respuesta. No puedes abrir una bolsa en silencio. Con los dedos todavía dorados, le cuentas a todos tu día.",
+      "comment": "Publica esto en el grupo y alguien llega con una bolsa."
+    },
+    {
+      "id": "egg",
+      "emoji": "🥚",
+      "name": "Dos Huevos Asados",
+      "tease": "No confunde hambre con sentimientos",
+      "title": "Suplemento de Realidad",
+      "meter": "Nutrición real",
+      "summary": "Entre tanto snack llamativo, agarras huevos. Distingues hambre de tristeza. La sal es gusto, no presunción.",
+      "comment": "Cuando tu amigo compra fideos, tú le das un huevo. Eso es amor."
+    },
+    {
+      "id": "buldak",
+      "emoji": "🌶️",
+      "name": "Fideos Buldak",
+      "tease": "Sacas el día a puro picante",
+      "title": "Conquistador del Picante",
+      "meter": "Quemarlo todo",
+      "summary": "Con lágrimas o sin ellas, el tenedor no para. El estrés de hoy sale como capsaicina. El agua espera, por orgullo.",
+      "comment": "Mañana temprano te arrepientes un poco. Igual lo volverías a elegir."
+    }
+  ]
+}

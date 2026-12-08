@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-ending",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Cómo termina tu K-drama",
+  "emoji": "🎞️",
+  "blurb": "Boda, salto en el tiempo o final abierto. El 16 es tuyo.",
+  "culture": "La mayoría de los K-dramas se planean como una sola temporada de unos dieciséis episodios, así que los fans discuten muchísimo los finales. Algunos cierran con boda y bebé. Muchos saltan de uno a tres años. Algunos lo dejan abierto y unos cuantos rompen corazones a propósito. El second lead casi nunca se queda con la chica, y los fans todavía firman peticiones por eso.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Prefieres.",
+      "a": "Que todo quede explicado.",
+      "b": "Un misterio que piense por semanas."
+    },
+    {
+      "q": "El villano.",
+      "a": "A la cárcel, caso cerrado.",
+      "b": "Arco de redención y spin-off."
+    },
+    {
+      "q": "La pareja.",
+      "a": "Casados, con perrito.",
+      "b": "Separados por el destino, se reencuentran en un cruce."
+    },
+    {
+      "q": "La línea de tiempo.",
+      "a": "Termina donde empezó.",
+      "b": "Tres años después, otro corte de pelo."
+    },
+    {
+      "q": "El second lead.",
+      "a": "Conoce a alguien nuevo. Todos felices.",
+      "b": "Se va caminando en la nieve. Los fans arden."
+    },
+    {
+      "q": "Última toma.",
+      "a": "Una cena familiar.",
+      "b": "Una banca vacía y una hoja cayendo."
+    }
+  ],
+  "results": [
+    {
+      "id": "wedding",
+      "min": 0,
+      "max": 1,
+      "title": "Boda y Perrito",
+      "meter": "Felices para siempre",
+      "summary": "Quieres todos los cabos atados. Boda, montaje de luna de miel, un cachorro y todo el elenco bailando en los créditos.",
+      "comment": "Solo hay lágrimas de felicidad."
+    },
+    {
+      "id": "epilogue",
+      "score": 2,
+      "title": "Epílogo Dulce",
+      "meter": "Una escena más",
+      "summary": "Casi todo ordenado, una sorpresa. El final es feliz y luego una escena post-créditos insinúa bebé o secuela.",
+      "comment": "Quédate hasta los créditos. Siempre."
+    },
+    {
+      "id": "timeskip",
+      "score": 3,
+      "title": "Salto de Tres Años",
+      "meter": "Otro corte de pelo",
+      "summary": "Mitad cierre, mitad drama. Todos se van al extranjero, maduran y se vuelven a ver justo donde empezó.",
+      "comment": "El corte de pelo dice qué tan triste fue la espera."
+    },
+    {
+      "id": "open",
+      "score": 4,
+      "title": "Final Abierto",
+      "meter": "Los fans siguen debatiendo",
+      "summary": "Elegiste misterio casi siempre. Una mirada, una sonrisa, corte a negro. Internet lo va a debatir por años.",
+      "comment": "En algún foro hay un hilo de 900 páginas sobre ti."
+    },
+    {
+      "id": "sad",
+      "min": 5,
+      "max": 6,
+      "title": "Final Trágico",
+      "meter": "Corazón roto nacional",
+      "summary": "Todo drama. Nieve, una carta de despedida y un final que hizo que un país entero faltara al trabajo.",
+      "comment": "El público necesita un drama healing después de ti."
+    }
+  ]
+}

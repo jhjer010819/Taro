@@ -1,0 +1,84 @@
+{
+  "id": "tteokbokki-hurry",
+  "kind": "quiz",
+  "title": "Tu pedido de tteokbokki",
+  "emoji": "🌶️",
+  "blurb": "Picante, toppings, la olla, arroz frito. ¿Aguantas?",
+  "culture": "El tteokbokki son pastelitos de arroz en una salsa de gochujang dulce y picante. En Corea se come de pie en un puesto callejero o sentado en un localito de antojitos, y lo primero que eliges es el nivel de picante. Queso, pastel de pescado y una porción de fideos ramyeon suelen compartir la olla. Llega todavía demasiado caliente para tocarlo. Muchos lugares luego fríen arroz en la salsa que sobra, y esa cucharada es el verdadero último bocado.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 106800,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Toca elegir el nivel de picante.",
+      "a": "Nivel 1. Mi lengua tiene planes mañana.",
+      "b": "El más picante. No voy a leer el resto del menú."
+    },
+    {
+      "q": "Toppings. Queso, pastel de pescado o ramyeon.",
+      "a": "Los nombro uno por uno y decido qué se derrite primero.",
+      "b": "Todo. Que los palillos lo resuelvan."
+    },
+    {
+      "q": "Llega la olla, todavía hirviendo.",
+      "a": "Le echo aire con los palillos y espero de verdad.",
+      "b": "Una soplada y adentro. Mi lengua que se queje después."
+    },
+    {
+      "q": "¿Plato o directo de la olla?",
+      "a": "Plato. Vine por el queso estirándose.",
+      "b": "Directo de la olla. Los platos son para gente con tiempo."
+    },
+    {
+      "q": "Sobró salsa. ¿Arroz frito en la misma olla?",
+      "a": "Arroz adentro, fuego medio, cada grano bañado.",
+      "b": "El arroz cae en la olla y mi cuchara ya va."
+    }
+  ],
+  "results": [
+    {
+      "id": "cool-down",
+      "score": 0,
+      "title": "Respeta el Vapor",
+      "meter": "Paciencia real",
+      "summary": "Picante, toppings, arroz, todo en orden. Dejas que se enfríe. Tus amigos ya acabaron. Tú vas en el primer bocado.",
+      "comment": "Nadie está esperando contigo."
+    },
+    {
+      "id": "one-bite",
+      "score": 1,
+      "title": "Un Bocado Imprudente",
+      "meter": "Casi tranqui",
+      "summary": "Esperas casi todo. Luego, una vez, los palillos se van solos y ese bocado gana.",
+      "comment": "Ese bocado es todo el resultado."
+    },
+    {
+      "id": "medium",
+      "min": 2,
+      "max": 3,
+      "title": "Pánico Medio",
+      "meter": "Un poco salvaje",
+      "summary": "Sí lo dejas enfriar. Poquito. El queso ni se ha estirado y ya estás adentro.",
+      "comment": "Tu paciencia dura lo que el pastel de pescado sigue firme."
+    },
+    {
+      "id": "pot-first",
+      "score": 4,
+      "title": "La Olla Primero",
+      "meter": "Bastante impaciente",
+      "summary": "Elegir tardó más que comer. Mañana lo vas a sentir.",
+      "comment": "El arroz frito no era plan. Tu mano lo hizo sola."
+    },
+    {
+      "id": "full-send",
+      "score": 5,
+      "title": "A Todo",
+      "meter": "Cero paciencia",
+      "summary": "El más picante, todos los toppings, directo de la olla, arroz frito. Te saltaste la espera cada vez.",
+      "comment": "Déjalo enfriar es una frase que no escuchas."
+    }
+  ]
+}

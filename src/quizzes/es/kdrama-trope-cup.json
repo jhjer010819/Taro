@@ -1,0 +1,97 @@
+{
+  "id": "kdrama-trope-cup",
+  "kind": "worldcup",
+  "series": "kdrama",
+  "title": "Mundial de Tropes de K-drama",
+  "emoji": "🏆",
+  "blurb": "Ocho momentos clásicos, un ganador. ¿Qué escena repetirías?",
+  "culture": "Los K-dramas repiten ciertas escenas tanto que los fans las enlistan como reglas. Un agarrón de muñeca detiene una pelea. La protagonista borracha se va en caballito. Un abrazo por la espalda aparece sin aviso. Un camión sale de la nada en el peor momento, y la amnesia o un secreto de nacimiento voltean la trama. Los fans se quejan de estas escenas y luego las vuelven a ver.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "umbrella",
+      "emoji": "☂️",
+      "name": "El Paraguas",
+      "tease": "La lluvia para, solo para ti",
+      "title": "Romántica del Paraguas",
+      "meter": "Amor a prueba de lluvia",
+      "summary": "Te encanta el momento en que la lluvia deja de caerte porque alguien llega de repente. Tranquilo, cinematográfico, inolvidable.",
+      "comment": "Ten un paraguas extra. Por si acaso."
+    },
+    {
+      "id": "piggyback",
+      "emoji": "🎒",
+      "name": "El Caballito",
+      "tease": "Demasiado soju",
+      "title": "Creyente del Caballito",
+      "meter": "Te llevan a casa",
+      "summary": "Amas el regreso borracho donde salen los secretos. Alguien fuerte, una calle callada y una confesión que no vas a recordar.",
+      "comment": "Mañana vas a negar todo."
+    },
+    {
+      "id": "wrist",
+      "emoji": "✋",
+      "name": "El Agarrón de Muñeca",
+      "tease": "Espera, no te vayas",
+      "title": "Fan del Agarrón",
+      "meter": "Detenida a medio paso",
+      "summary": "Vives para el segundo en que alguien agarra una muñeca y la música se corta. Es grosero. Es icónico.",
+      "comment": "Los doctores dicen esguince. Los fans dicen amor."
+    },
+    {
+      "id": "backhug",
+      "emoji": "🫂",
+      "name": "El Abrazo por la Espalda",
+      "tease": "De la nada",
+      "title": "Fan del Back Hug",
+      "meter": "Calidez sorpresa",
+      "summary": "Quieres el abrazo repentino por detrás mientras alguien cocina o llora. Sin palabras, solo violines.",
+      "comment": "El ramyeon siempre se enfría."
+    },
+    {
+      "id": "truck",
+      "emoji": "🚚",
+      "name": "El Camión del Destino",
+      "tease": "Salió de la nada",
+      "title": "Amante del Plot Twist",
+      "meter": "Frenos opcionales",
+      "summary": "Te encanta el momento en que todo sale mal a la vez. Un camión, un grito y un salto en el tiempo.",
+      "comment": "Mira a los dos lados. Dos veces."
+    },
+    {
+      "id": "amnesia",
+      "emoji": "🌀",
+      "name": "La Amnesia",
+      "tease": "¿Quién eres?",
+      "title": "Fan del Borrón",
+      "meter": "Empezar de cero",
+      "summary": "Te encanta el botón de reinicio. Un accidente y la pareja tiene que enamorarse otra vez desde cero.",
+      "comment": "Verías la primera cita dos veces. Literal."
+    },
+    {
+      "id": "secret",
+      "emoji": "📜",
+      "name": "El Secreto de Nacimiento",
+      "tease": "¿Somos parientes? Espera.",
+      "title": "Realeza Makjang",
+      "meter": "Árbol genealógico caótico",
+      "summary": "Quieres la cara de shock cuando leen el testamento y todos descubren quiénes son sus padres reales.",
+      "comment": "Tu árbol genealógico necesita un pizarrón."
+    },
+    {
+      "id": "timeskip",
+      "emoji": "⏳",
+      "name": "El Salto en el Tiempo",
+      "tease": "Tres años después",
+      "title": "Fan del Time Skip",
+      "meter": "Otro corte de pelo",
+      "summary": "Te encanta el salto: trabajos nuevos, pelo nuevo y el momento en que se vuelven a ver.",
+      "comment": "El aeropuerto siempre se ve igual."
+    }
+  ]
+}

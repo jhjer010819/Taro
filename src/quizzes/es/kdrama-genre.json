@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-genre",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "¿Qué género de K-drama es tu vida?",
+  "emoji": "📺",
+  "blurb": "Romcom, makjang, médico o venganza. Tu vida ya eligió.",
+  "culture": "La tele coreana tiene todos los géneros y los fans suelen ver varios a la vez. La comedia romántica es la entrada clásica. Los dramas makjang apilan secretos de nacimiento, amnesia y cachetadas. Los dramas médicos y legales siguen a profesionales brillantes y agotados. Los thrillers de venganza y las series de zombis llegaron a todo el mundo por streaming, y los dramas de fantasía mezclan fantasmas, goblins y viajes en el tiempo con el Seúl de todos los días.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Un martes normal.",
+      "a": "Trabajo, comida, casa. Bien.",
+      "b": "Alguien de mi pasado aparece en el café."
+    },
+    {
+      "q": "Tu chat de grupo.",
+      "a": "Memes y planes para cenar.",
+      "b": "Secretos, alianzas y un traidor."
+    },
+    {
+      "q": "Tu vida amorosa.",
+      "a": "Malentendidos tiernos.",
+      "b": "Triángulo amoroso con secreto de nacimiento."
+    },
+    {
+      "q": "Cuando algo sale mal.",
+      "a": "Me río, como algo, lo intento otra vez.",
+      "b": "Miro la lluvia y juro venganza."
+    },
+    {
+      "q": "La cena familiar.",
+      "a": "Ruidosa y cálida.",
+      "b": "Alguien saca un testamento."
+    },
+    {
+      "q": "Plot twist.",
+      "a": "Encuentro dinero en la chamarra.",
+      "b": "Mi jefe es mi hermano perdido."
+    }
+  ],
+  "results": [
+    {
+      "id": "slice",
+      "min": 0,
+      "max": 1,
+      "title": "Drama Healing de la Vida Diaria",
+      "meter": "Pequeño y cálido",
+      "summary": "Tu vida es un drama suave sobre amigos, comida y un barrio chiquito. Nadie grita y cada episodio termina con cena.",
+      "comment": "La gente te ve para relajarse."
+    },
+    {
+      "id": "romcom",
+      "score": 2,
+      "title": "Comedia Romántica",
+      "meter": "Malentendidos tiernos",
+      "summary": "Casi siempre tranqui, un poco caótico. Abrazos accidentales, novio falso, rival tierno y final feliz a la vista.",
+      "comment": "Alguien en tu vida es el second lead. Sé amable."
+    },
+    {
+      "id": "medical",
+      "score": 3,
+      "title": "Drama Médico",
+      "meter": "Emergencia cada jueves",
+      "summary": "Mitad calma, mitad crisis. Trabajas de más, duermes en una bodega y aun así encuentras romance junto a la máquina expendedora.",
+      "comment": "El café es un grupo alimenticio. Lo sabes."
+    },
+    {
+      "id": "revenge",
+      "score": 4,
+      "title": "Thriller de Venganza",
+      "meter": "Plan de diez años",
+      "summary": "Drama casi siempre. Sonríes en las juntas y guardas una carpeta de pruebas en casa.",
+      "comment": "Nadie sospecha de la persona callada."
+    },
+    {
+      "id": "makjang",
+      "min": 5,
+      "max": 6,
+      "title": "Makjang Total",
+      "meter": "Cachetadas y secretos de nacimiento",
+      "summary": "Todo exageradísimo. Amnesia, hermanos ocultos, cachetadas con kimchi y lectura de testamento en el final.",
+      "comment": "Makjang significa drama escandaloso. Tú eres horario estelar."
+    }
+  ]
+}

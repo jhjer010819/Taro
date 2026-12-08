@@ -1,0 +1,90 @@
+{
+  "id": "korean-night-out",
+  "kind": "quiz",
+  "title": "Tu salida nocturna coreana",
+  "emoji": "🎶",
+  "blurb": "Cena, segunda ronda, karaoke. ¿Dónde termina?",
+  "culture": "Una salida nocturna en Corea suele ir por rondas, llamadas cha. La primera es la cena, muchas veces parrillada con soju. La segunda es un bar o una carpita callejera llamada pojangmacha. La tercera puede ser noraebang, un cuarto privado de karaoke que se renta por hora, con panderos y libro de canciones. Algunas noches terminan en la tienda de conveniencia con ramyeon a las 3 de la mañana.",
+  "tags": [
+    "food",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Se acabó la cena.",
+      "a": "Me voy a casa feliz.",
+      "b": "Segunda ronda. Obvio."
+    },
+    {
+      "q": "Elige lugar.",
+      "a": "Un bar tranquilo con buena botana.",
+      "b": "Una carpita con bancos de plástico."
+    },
+    {
+      "q": "El cuarto de karaoke.",
+      "a": "Escucho y aplaudo.",
+      "b": "Elijo la primera canción y el pandero."
+    },
+    {
+      "q": "Tu canción de karaoke.",
+      "a": "Una balada suave.",
+      "b": "Una canción de idols con coreografía completa."
+    },
+    {
+      "q": "Son las 2 de la mañana.",
+      "a": "Taxi. Cama.",
+      "b": "Ramyeon de tienda y luego decido."
+    },
+    {
+      "q": "A la mañana siguiente.",
+      "a": "Estoy bien.",
+      "b": "Sopa para la cruda. Haejang-guk."
+    }
+  ],
+  "results": [
+    {
+      "id": "firstround",
+      "min": 0,
+      "max": 1,
+      "title": "Primera Ronda y a Casa",
+      "meter": "Leyenda saludable",
+      "summary": "Disfrutas la cena y te vas mientras vas ganando. Tu yo de mañana te lo agradece.",
+      "comment": "Te van a llegar muchas fotos de la tercera ronda al grupo."
+    },
+    {
+      "id": "bar",
+      "score": 2,
+      "title": "Fiel a la Segunda Ronda",
+      "meter": "Botana y anécdotas",
+      "summary": "Casi todo tranqui, un poco social. Una segunda ronda acogedora con botana y buena plática, y a casa.",
+      "comment": "Das los mejores consejos después de un vaso."
+    },
+    {
+      "id": "pocha",
+      "score": 3,
+      "title": "Filósofo de la Carpita",
+      "meter": "Charla profunda en banco de plástico",
+      "summary": "Mitad calma, mitad noctámbulo. Bancos de plástico, una olla caliente y pláticas sobre el sentido de la vida a la 1 de la mañana.",
+      "comment": "Hiciste amistad con la mesa de al lado. Otra vez."
+    },
+    {
+      "id": "karaoke",
+      "score": 4,
+      "title": "Estrella del Karaoke",
+      "meter": "Pandero en mano",
+      "summary": "Casi todo intenso. Reservas el cuarto, eliges la primera canción y das una nota que no tiene explicación.",
+      "comment": "Siempre pides una hora más."
+    },
+    {
+      "id": "allnight",
+      "min": 5,
+      "max": 6,
+      "title": "El que Sigue Hasta el Amanecer",
+      "meter": "Hasta que sale el sol",
+      "summary": "Todo hasta el final. Cena, carpita, karaoke, ramyeon a las 3 y sopa para la cruda al amanecer.",
+      "comment": "Tu leyenda crece con cada ronda."
+    }
+  ]
+}

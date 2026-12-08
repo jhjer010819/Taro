@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-role",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Tu papel en un K-drama",
+  "emoji": "🎬",
+  "blurb": "Lluvia, soju, agarrón de muñeca. ¿Qué papel te tocó?",
+  "culture": "Los dramas coreanos suelen durar unos dieciséis episodios y se acaban para siempre, así que cada escena tiene una misión. Los fans se saben los momentos clásicos: el paraguas que aparece bajo la lluvia, el regreso a casa en caballito después de tomar, el agarrón de muñeca en plena pelea, el zoom lento antes de la confesión. Las familias ricas manejan conglomerados llamados chaebol, y siempre hay una madre que ofrece un sobre con dinero para que la pareja de su hijo desaparezca. Cuando un drama se pasa de intenso, en Corea le dicen makjang.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Empieza a llover. No traes paraguas.",
+      "a": "Espero bajo un techito. Ya va a parar.",
+      "b": "Me quedo bajo la lluvia. Alguien llegará corriendo con paraguas."
+    },
+    {
+      "q": "Tomaste demasiado soju.",
+      "a": "Taxi a casa. Aviso al grupo cuando llegue.",
+      "b": "Me llevan en caballito. Confesión en el camino."
+    },
+    {
+      "q": "Te agarran la muñeca en plena discusión.",
+      "a": "Suéltame, porfa. Hablemos.",
+      "b": "Miro fijo. Zoom lento. Tres segundos de silencio."
+    },
+    {
+      "q": "Llega una mala noticia.",
+      "a": "Suspiro. Hago un plan.",
+      "b": "El vaso se cae. Se rompe en cámara lenta."
+    },
+    {
+      "q": "Tu familia no aprueba la relación.",
+      "a": "Lo hablamos en la cena.",
+      "b": "Lluvia, un portón enorme y yo de rodillas afuera."
+    },
+    {
+      "q": "Episodio 16. El final.",
+      "a": "Boda tranquila. Nadie llora.",
+      "b": "Aeropuerto, salto de dos años y una mirada en el cruce peatonal."
+    }
+  ],
+  "results": [
+    {
+      "id": "best-friend",
+      "min": 0,
+      "max": 1,
+      "title": "La Bestie Leal",
+      "meter": "Heroína de fondo",
+      "summary": "Te mantuviste tranquila siempre. Eres quien escucha a las 2 de la mañana en el puestito de la calle, y siempre sabes dónde está el paraguas.",
+      "comment": "La mitad de la trama se resuelve en tu cocina."
+    },
+    {
+      "id": "second-lead",
+      "score": 2,
+      "title": "Síndrome de Second Lead",
+      "meter": "El del paraguas",
+      "summary": "Casi siempre tranqui, con uno o dos chispazos de drama. Llegas con el paraguas, la sopa y las palabras exactas, y la cámara igual enfoca a otra persona.",
+      "comment": "Medio público está de tu lado. El guionista no."
+    },
+    {
+      "id": "heir",
+      "score": 3,
+      "title": "Heredero Chaebol",
+      "meter": "Frío por fuera",
+      "summary": "Mitad calma, mitad drama. Hielo en la oficina, blandito bajo la lluvia. Solo tu secretaria conoce tu verdadero yo.",
+      "comment": "Literal nunca has pagado una comida tú mismo."
+    },
+    {
+      "id": "rival",
+      "score": 4,
+      "title": "La Rival con Pasado",
+      "meter": "Plot twist",
+      "summary": "Drama casi siempre. Eres problema en el episodio dos y el flashback más triste en el once.",
+      "comment": "El público te odiaba hasta que lloró por ti."
+    },
+    {
+      "id": "envelope-mom",
+      "min": 5,
+      "max": 6,
+      "title": "La Madre del Sobre",
+      "meter": "Makjang total",
+      "summary": "Drama en cada respuesta. Deslizas un sobre por la mesa del café y le dices a alguien que lo tome y deje a tu hijo.",
+      "comment": "Makjang significa exageradísimo. Tú eres la cima."
+    }
+  ]
+}

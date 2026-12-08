@@ -1,0 +1,90 @@
+{
+  "id": "kbeauty-routine",
+  "kind": "quiz",
+  "title": "¿Cuántos pasos tiene tu skincare?",
+  "emoji": "🧴",
+  "blurb": "Limpiador y ya, o noche de diez pasos.",
+  "culture": "El skincare coreano es famoso por sus rutinas en capas. Una rutina completa puede empezar con limpiador en aceite y limpiador en espuma, luego tónico, esencia, sérum, mascarilla de tela, contorno de ojos, crema hidratante y, en la mañana, protector solar. Las mascarillas de tela son baratas y están en todos lados, y las tiendas de belleza de Seúl son parada obligada para los turistas. La mayoría hace muchos menos pasos, y eso también está bien.",
+  "tags": [
+    "bored",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Rutina de la mañana.",
+      "a": "Agua y listo.",
+      "b": "Tónico, sérum, hidratante, protector solar."
+    },
+    {
+      "q": "Protector solar.",
+      "a": "Cuando hace sol.",
+      "b": "Diario, aunque esté en casa."
+    },
+    {
+      "q": "Mascarillas de tela.",
+      "a": "De vez en cuando.",
+      "b": "Tengo un cajón lleno."
+    },
+    {
+      "q": "Limpieza.",
+      "a": "Una lavada.",
+      "b": "Primero aceite, luego espuma."
+    },
+    {
+      "q": "De compras en Seúl.",
+      "a": "Una mascarilla de recuerdo.",
+      "b": "Una maleta extra solo para skincare."
+    },
+    {
+      "q": "Tu repisa del baño.",
+      "a": "Tres botes.",
+      "b": "Un sistema etiquetado por temporada."
+    }
+  ],
+  "results": [
+    {
+      "id": "one",
+      "min": 0,
+      "max": 1,
+      "title": "Héroe de Un Paso",
+      "meter": "Agua y buena vibra",
+      "summary": "Agua, quizás jabón, y una cara que no se preocupa por nada. Tal vez tienes buenos genes. Tal vez no has revisado.",
+      "comment": "Pídele una mascarilla a tu amiga. Solo pruébala."
+    },
+    {
+      "id": "three",
+      "score": 2,
+      "title": "Básico de Tres Pasos",
+      "meter": "Limpia, hidrata, vámonos",
+      "summary": "Casi todo simple, un buen hábito. Limpiador, hidratante y protector cuando te acuerdas.",
+      "comment": "Honestamente, los dermatólogos estarían orgullosos."
+    },
+    {
+      "id": "five",
+      "score": 3,
+      "title": "Regular de Cinco Pasos",
+      "meter": "Creyente del protector",
+      "summary": "Mitad simple, mitad en serio. Tienes tónico, sérum y opiniones sobre la textura del protector solar.",
+      "comment": "Le recomendaste un producto a una desconocida. Le funcionó."
+    },
+    {
+      "id": "seven",
+      "score": 4,
+      "title": "Devota de Siete Pasos",
+      "meter": "Domingos de mascarilla",
+      "summary": "Casi todo intenso. Doble limpieza, esencia, sérum y un cajón de mascarillas del que presumes.",
+      "comment": "Usas protector solar dentro de tu depa. Inteligente."
+    },
+    {
+      "id": "ten",
+      "min": 5,
+      "max": 6,
+      "title": "Master de Diez Pasos",
+      "meter": "El ritual completo",
+      "summary": "Todo intenso. Doble limpieza, siete productos en capas y un viaje a Seúl planeado alrededor de tiendas de belleza.",
+      "comment": "Tu piel tiene agenda. Tu piel está ocupada."
+    }
+  ]
+}

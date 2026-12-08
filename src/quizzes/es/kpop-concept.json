@@ -1,0 +1,91 @@
+{
+  "id": "kpop-concept",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "El concepto de tu debut",
+  "emoji": "✨",
+  "blurb": "Girl crush, dreamy, dark o retro. ¿Cómo sería tu debut?",
+  "culture": "Cada comeback de K-pop tiene un concepto: un look, una historia y un sonido que unen el video, la ropa y las fotos. Muchos grupos debutan frescos y tiernos y luego cambian a algo dark o poderoso. Los fans les ponen nombres como girl crush, dreamy, retro y teen crush, y las fotos del álbum se planean con tanto cuidado como las canciones.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Elige una paleta.",
+      "a": "Pasteles.",
+      "b": "Negro y rojo."
+    },
+    {
+      "q": "Locación del video.",
+      "a": "Una escuela, un campo de flores.",
+      "b": "Un edificio en llamas de noche."
+    },
+    {
+      "q": "Outfit de escenario.",
+      "a": "Suéteres iguales.",
+      "b": "Cuero, cadenas, botas."
+    },
+    {
+      "q": "La coreografía.",
+      "a": "Un paso tierno que todos copian.",
+      "b": "Fuerte, sincronizada con cada drop."
+    },
+    {
+      "q": "Tu vibra en cámara.",
+      "a": "Sonrisota.",
+      "b": "Contacto visual sin parpadear."
+    },
+    {
+      "q": "Nombre del álbum.",
+      "a": "Spring Diary.",
+      "b": "Villain Era."
+    }
+  ],
+  "results": [
+    {
+      "id": "fresh",
+      "min": 0,
+      "max": 1,
+      "title": "Fresco y Tierno",
+      "meter": "Diario de primavera",
+      "summary": "Pastel, brillante e imposible de odiar. Tu debut tiene uniformes, campos de flores y un paso que copian todos los niños.",
+      "comment": "Tu fandom tiene un nombre adorable."
+    },
+    {
+      "id": "dreamy",
+      "score": 2,
+      "title": "Dreamy",
+      "meter": "Enfoque suave",
+      "summary": "Casi todo suave con algo de misterio. Nubes, brillitos y una canción que suena a dormirte feliz.",
+      "comment": "Tus videos tienen lore. Los fans siguen descifrándolo."
+    },
+    {
+      "id": "retro",
+      "score": 3,
+      "title": "Retro",
+      "meter": "Casetes",
+      "summary": "Mitad dulce, mitad audaz. Autos vintage, luces de disco y un sintetizador de una década en la que no habías nacido.",
+      "comment": "Tu merch incluye un casete de verdad."
+    },
+    {
+      "id": "crush",
+      "score": 4,
+      "title": "Girl Crush",
+      "meter": "Segura e intocable",
+      "summary": "Casi todo audaz. Coreografía fuerte, outfits filosos y letras sobre no necesitar a nadie.",
+      "comment": "Tu mirada a cámara debería ser ilegal."
+    },
+    {
+      "id": "dark",
+      "min": 5,
+      "max": 6,
+      "title": "Concepto Dark",
+      "meter": "Era villana",
+      "summary": "Todo dark. Fuego, cadenas, un álbum con nombre de villano y un escenario con fuego real.",
+      "comment": "El video tiene advertencia de contenido. Es un cumplido."
+    }
+  ]
+}

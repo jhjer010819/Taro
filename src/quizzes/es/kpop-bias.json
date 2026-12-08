@@ -1,0 +1,91 @@
+{
+  "id": "kpop-bias",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "Tu tipo de bias de K-pop",
+  "emoji": "💖",
+  "blurb": "El líder, el maknae, el visual, el chistoso. ¿Quién te gana?",
+  "culture": "En el K-pop, tu bias es tu miembro favorito, y tu bias wrecker es el miembro que te tienta a cambiar. Los fans conocen la personalidad de cada miembro por los programas de variedades y los lives, no solo por la música. Algunos caen por el líder confiable, otros por el maknae caótico y otros por el callado que resulta ser el más chistoso.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Lo primero que te atrapa.",
+      "a": "Un gesto amable con una fan.",
+      "b": "Una presentación que me destruye."
+    },
+    {
+      "q": "Elige una personalidad.",
+      "a": "Responsable y cálido.",
+      "b": "Impredecible y ruidoso."
+    },
+    {
+      "q": "La energía en un live.",
+      "a": "Plática tranquila, buenos consejos.",
+      "b": "Caos. Algo se cae."
+    },
+    {
+      "q": "Su mejor cualidad.",
+      "a": "Su voz.",
+      "b": "Su presencia en el escenario."
+    },
+    {
+      "q": "Un momento de variedades.",
+      "a": "Ayudar a un miembro sin que se note.",
+      "b": "Ganar un juego haciendo trampa descarada."
+    },
+    {
+      "q": "¿Tienes bias wrecker?",
+      "a": "No, soy leal.",
+      "b": "Tengo cuatro y todos lo saben."
+    }
+  ],
+  "results": [
+    {
+      "id": "leader",
+      "min": 0,
+      "max": 1,
+      "title": "El Líder Confiable",
+      "meter": "Manos seguras",
+      "summary": "Caes por la amabilidad. El miembro que revisa que todos comieron, da los discursos y se sabe los nombres de los fans.",
+      "comment": "Tu bias se preocuparía por ti. En el buen sentido."
+    },
+    {
+      "id": "vocal",
+      "score": 2,
+      "title": "El Vocalista Suave",
+      "meter": "Una nota y caíste",
+      "summary": "Casi todo tranqui, un poco arrastrada. Una voz que te hace dejar de scrollear y una sonrisa tímida después de la nota alta.",
+      "comment": "Tienes sus clips en vivo descargados. Para emergencias."
+    },
+    {
+      "id": "quiet",
+      "score": 3,
+      "title": "El Callado Chistoso",
+      "meter": "Gracioso en secreto",
+      "summary": "Mitad calma, mitad caos. Casi no habla y luego dice una frase que tira a todo el grupo de risa.",
+      "comment": "Te ríes antes de que termine el chiste."
+    },
+    {
+      "id": "performer",
+      "score": 4,
+      "title": "Monstruo del Escenario",
+      "meter": "Otra persona en el escenario",
+      "summary": "Casi todo intensidad. Tímido fuera, imparable arriba. Caíste en un dance break y no te levantaste.",
+      "comment": "Has visto un fancam más de cien veces."
+    },
+    {
+      "id": "maknae",
+      "min": 5,
+      "max": 6,
+      "title": "El Maknae Caótico",
+      "meter": "Campeón bias wrecker",
+      "summary": "Todo caos. Te gusta el más chico, el más ruidoso y el más caótico, y tu lista de bias cambia cada semana.",
+      "comment": "La lealtad es un concepto. Tú eres fan de los conceptos."
+    }
+  ]
+}

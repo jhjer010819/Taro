@@ -1,0 +1,90 @@
+{
+  "id": "seoul-neighborhood",
+  "kind": "quiz",
+  "title": "¿Qué barrio de Seúl eres?",
+  "emoji": "🏙️",
+  "blurb": "Hongdae, Gangnam, Seongsu, Bukchon. ¿Dónde vivirías?",
+  "culture": "Los barrios de Seúl tienen personalidades muy distintas. Hongdae es la zona universitaria con músicos callejeros, clubes y tiendas indie. Gangnam es brillante, agitado y lleno de oficinas y clínicas de belleza. Seongsu convirtió fábricas viejas en cafés y tiendas pop-up. Itaewon es internacional, Myeongdong es la calle de compras que recorre todo turista, y Bukchon conserva casas hanok antiguas en calles tranquilas en subida.",
+  "tags": [
+    "travel",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Sábado en la tarde.",
+      "a": "Un paseo tranqui y un museo.",
+      "b": "Músicos callejeros y una multitud."
+    },
+    {
+      "q": "Elige café.",
+      "a": "Uno chiquito en una casa vieja.",
+      "b": "Una fábrica convertida en café, con fila afuera."
+    },
+    {
+      "q": "Tu estilo.",
+      "a": "Clásico y simple.",
+      "b": "Lo que sea que salió esta semana."
+    },
+    {
+      "q": "Planes de noche.",
+      "a": "En casa a las once.",
+      "b": "Un club y luego comida a las 4."
+    },
+    {
+      "q": "Compras.",
+      "a": "Una cosa buena que dure.",
+      "b": "Tiendas pop-up, lanzamientos limitados."
+    },
+    {
+      "q": "Tu depa ideal.",
+      "a": "Calle tranquila, árboles viejos.",
+      "b": "Torre de cristal, piso 30, vista a la ciudad."
+    }
+  ],
+  "results": [
+    {
+      "id": "bukchon",
+      "min": 0,
+      "max": 1,
+      "title": "Bukchon",
+      "meter": "Calma hanok",
+      "summary": "Quieres cerros tranquilos, techos de teja y una casa de té sin música. La historia de Seúl es tu vecina.",
+      "comment": "Los turistas le van a tomar foto a tu puerta. Sonríe."
+    },
+    {
+      "id": "myeongdong",
+      "score": 2,
+      "title": "Myeongdong",
+      "meter": "Seúl clásico",
+      "summary": "Casi todo tranqui con lado shopping. Carritos de comida, tiendas de skincare y el Seúl que todos imaginan primero.",
+      "comment": "Sabes qué puesto tiene el mejor pan de huevo."
+    },
+    {
+      "id": "seongsu",
+      "score": 3,
+      "title": "Seongsu",
+      "meter": "Cafés en fábricas",
+      "summary": "Mitad calma, mitad tendencia. Fábricas viejas convertidas en cafés, pop-ups y tiendas de diseño que visitas cada fin.",
+      "comment": "Hiciste una hora de fila por un pop-up. Valió la pena."
+    },
+    {
+      "id": "hongdae",
+      "score": 4,
+      "title": "Hongdae",
+      "meter": "Música en la calle y desvelos",
+      "summary": "Casi todo energía. Músicos callejeros, tiendas indie, clubes y comida callejera hasta que pasa el primer metro.",
+      "comment": "Has bailado con desconocidos en la calle. Dos veces."
+    },
+    {
+      "id": "gangnam",
+      "min": 5,
+      "max": 6,
+      "title": "Gangnam",
+      "meter": "Torres de cristal y vida nocturna",
+      "summary": "Todo a lo grande. Torres de cristal, bares en azoteas, lo más nuevo de todo y la vista desde el piso 30.",
+      "comment": "Sí, te sabes la canción. Todos te preguntan."
+    }
+  ]
+}

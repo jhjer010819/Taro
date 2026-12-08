@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-lead",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Tu vibra de protagonista",
+  "emoji": "👑",
+  "blurb": "Candy girl, reina de hielo o heredera chaebol. ¿Cuál eres?",
+  "culture": "Las protagonistas de K-drama tienen tipos que los fans reconocen al instante. La candy girl es pobre, alegre y nunca se rinde, y el nombre viene de una caricatura clásica. La mujer de carrera dirige la oficina y no tiene tiempo para el amor, hasta que sí. La heredera chaebol creció en una casa de cristal y está harta. Últimamente los fans aman a las protagonistas que se defienden, resuelven el caso y salvan al protagonista.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Lunes por la mañana.",
+      "a": "Café, plan, listo.",
+      "b": "Tarde, pan en la boca, choco con alguien."
+    },
+    {
+      "q": "Alguien te insulta.",
+      "a": "Lo dejo pasar.",
+      "b": "Le aviento el agua. Luego el vaso."
+    },
+    {
+      "q": "Una familia rica te ofrece dinero para que te vayas.",
+      "a": "Rechazo con educación.",
+      "b": "Pregunto si aceptan tarjeta."
+    },
+    {
+      "q": "Tu mejor habilidad.",
+      "a": "Paciencia y trabajo duro.",
+      "b": "Caos, timing y un derechazo firme."
+    },
+    {
+      "q": "Tu interés amoroso está en peligro.",
+      "a": "Pido ayuda.",
+      "b": "La ayuda soy yo."
+    },
+    {
+      "q": "Tu escena final.",
+      "a": "Una sonrisa tranquila en mi propio cafecito.",
+      "b": "Discurso en la junta de accionistas y luego un beso."
+    }
+  ],
+  "results": [
+    {
+      "id": "candy",
+      "min": 0,
+      "max": 1,
+      "title": "La Candy Girl",
+      "meter": "Nunca se rinde",
+      "summary": "Amable, estable y más difícil de romper de lo que creen. Tienes tres trabajos de medio tiempo y aun así le llevas sopa al vecino enfermo.",
+      "comment": "El chico rico no tenía chance."
+    },
+    {
+      "id": "career",
+      "score": 2,
+      "title": "La Mujer de Carrera",
+      "meter": "Bandeja en cero",
+      "summary": "Casi siempre tranqui, con filo. Diriges el departamento y no buscabas romance. Te encontró en el elevador.",
+      "comment": "Tu agenda tiene una sección de sentimientos. Está vacía."
+    },
+    {
+      "id": "heiress",
+      "score": 3,
+      "title": "La Heredera Chaebol",
+      "meter": "Harta de la casa de cristal",
+      "summary": "Mitad calma, mitad caos. Creciste con todo y lo cambiarías por un día normal en un puesto de comida.",
+      "comment": "Nunca te has subido a un camión. Te va a encantar."
+    },
+    {
+      "id": "detective",
+      "score": 4,
+      "title": "La Detective Protagonista",
+      "meter": "Lo resuelve primero",
+      "summary": "Valiente casi siempre. Resuelves el caso, persigues al villano a pie y llegas a tiempo a cenar.",
+      "comment": "El protagonista sigue siendo rescatado. Por ti."
+    },
+    {
+      "id": "revenge",
+      "min": 5,
+      "max": 6,
+      "title": "La Reina de la Venganza",
+      "meter": "Plan frío, café caliente",
+      "summary": "Todo a lo grande. Volviste después de diez años con otro nombre, un plan y labial rojo para la última junta.",
+      "comment": "Olvidaron tu cara. Tú recordaste todas las suyas."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "dessert-cup",
+  "kind": "worldcup",
+  "title": "Mundial de Postres Coreanos",
+  "emoji": "🏆",
+  "blurb": "Ocho postres, un ganador. ¿Por cuál harías fila?",
+  "culture": "Los postres coreanos van desde dulces antiguos de palacio hasta lo que se hizo viral el verano pasado. El bingsu es una montaña de hielo raspado de leche con toppings. El yakgwa es una galleta de miel con siglos de historia. El dalgona es un caramelo de azúcar prensado al que los niños le recortaban figuras. Los cafés siguen inventando postres nuevos, y se hacen filas afuera de lo que esté de moda ese mes.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "bingsu",
+      "emoji": "🍧",
+      "name": "Bingsu",
+      "tease": "Montaña de hielo raspado",
+      "title": "Cima de Bingsu",
+      "meter": "Hecho para compartir",
+      "summary": "Hielo de leche esponjoso con frijol rojo, fruta o polvo de injeolmi. Eliges el postre que necesita cuatro cucharas y te lo acabas con una.",
+      "comment": "Vas a decir que lo compartimos. No."
+    },
+    {
+      "id": "dalgona",
+      "emoji": "🍬",
+      "name": "Dalgona",
+      "tease": "Caramelo de azúcar con figura",
+      "title": "Pulso Firme",
+      "meter": "Que no se rompa",
+      "summary": "Un disco delgado de azúcar derretida y bicarbonato, con una figura marcada. Te gusta el postre que también es prueba de nervios.",
+      "comment": "Ya rompiste la estrella. Lo intentaste otra vez."
+    },
+    {
+      "id": "yakgwa",
+      "emoji": "🍪",
+      "name": "Yakgwa",
+      "tease": "Galleta de miel de siglos",
+      "title": "Alma Vieja",
+      "meter": "Sabor clásico",
+      "summary": "Una galleta con forma de flor bañada en miel y jengibre. Eliges el dulce tradicional que tu abuela aprobaría.",
+      "comment": "Las modas van y vienen. El yakgwa se queda."
+    },
+    {
+      "id": "hotteok",
+      "emoji": "🥞",
+      "name": "Hotteok",
+      "tease": "El jarabe muerde de vuelta",
+      "title": "Centro Derretido",
+      "meter": "Con cuidado",
+      "summary": "Un panqué chicloso relleno de azúcar morena y semillas. Sabes que adentro hay lava y aun así muerdes.",
+      "comment": "Agárralo con el vasito de papel. Aprende de otros."
+    },
+    {
+      "id": "honeybread",
+      "emoji": "🍞",
+      "name": "Honey Bread",
+      "tease": "Pan tostado con helado encima",
+      "title": "Realeza de Café",
+      "meter": "A lo grande",
+      "summary": "Una barra entera de pan grueso, con mantequilla y miel, coronada con helado y crema batida. Pides el postre que llega como monumento.",
+      "comment": "Cubiertos para uno. Calorías para cuatro."
+    },
+    {
+      "id": "croffle",
+      "emoji": "🥐",
+      "name": "Croffle",
+      "tease": "Croissant en wafflera",
+      "title": "Cazadora de Tendencias",
+      "meter": "Capas crujientes",
+      "summary": "Masa de croissant aplastada en la wafflera hasta quedar caramelizada. Encuentras el café del que todos hablan antes de que lo publiquen.",
+      "comment": "Tú lo supiste primero. Lo vas a mencionar."
+    },
+    {
+      "id": "injeolmi",
+      "emoji": "🍡",
+      "name": "Injeolmi",
+      "tease": "Pastelito de arroz en polvo de soya",
+      "title": "Purista del Chicloso",
+      "meter": "Tostadito y suave",
+      "summary": "Pastelito de arroz suave rebozado en polvo de soya tostada. Te gusta el dulce tranquilo y tostadito, y un poco de polvo en la manga.",
+      "comment": "No estornudes. El polvo vuela por todos lados."
+    },
+    {
+      "id": "fishicecream",
+      "emoji": "🐟",
+      "name": "Helado con Forma de Pez",
+      "tease": "Oblea de pez, helado adentro",
+      "title": "Niña del Congelador",
+      "meter": "Frío y crujiente",
+      "summary": "Helado y frijol rojo dentro de una oblea con forma de pez del congelador de la tienda. Eliges la felicidad barata que nunca falla.",
+      "comment": "Cabeza o cola primero. Tienes una regla."
+    }
+  ]
+}

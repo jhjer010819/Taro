@@ -1,0 +1,96 @@
+{
+  "id": "street-food-cup",
+  "kind": "worldcup",
+  "title": "Mundial de Comida Callejera Coreana",
+  "emoji": "🏆",
+  "blurb": "Ocho puestos, un ganador. ¿Por cuál te detendrías?",
+  "culture": "La comida callejera coreana vive en carritos y carpas en calles concurridas y mercados como Myeongdong y el mercado Gwangjang en Seúl. El invierno es la temporada fuerte: el hotteok y el bungeoppang con forma de pez aparecen en cuanto hace frío. Los puestos de odeng tienen una olla de caldo caliente y lo tomas en vasito de papel mientras comes. En muchos puestos tú mismo cuentas tus palitos vacíos al pagar.",
+  "tags": [
+    "food",
+    "travel"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "tteokbokki",
+      "emoji": "🌶️",
+      "name": "Tteokbokki",
+      "tease": "Pastelitos de arroz en rojo picante",
+      "title": "Fiel a la Salsa Roja",
+      "meter": "Dulce picante",
+      "summary": "Quieres el clásico y lo quieres picante. Chicloso, pegajoso, salsa roja por todos lados, y el último pedazo no se comparte.",
+      "comment": "Mojarías cualquier cosa en esa salsa. Cualquier cosa."
+    },
+    {
+      "id": "hotteok",
+      "emoji": "🥞",
+      "name": "Hotteok",
+      "tease": "El jarabe muerde de vuelta",
+      "title": "Centro Derretido",
+      "meter": "Con cuidado",
+      "summary": "Crujiente por fuera, lava de azúcar morena por dentro. Sabes que la primera mordida quema y aun así muerdes.",
+      "comment": "Solo un vasito de papel te separa del jarabe."
+    },
+    {
+      "id": "bungeoppang",
+      "emoji": "🐟",
+      "name": "Bungeoppang",
+      "tease": "Con forma de pez, relleno de frijol rojo",
+      "title": "Cabeza o Cola",
+      "meter": "Ritual de invierno",
+      "summary": "Un pancito con forma de pez relleno de frijol rojo dulce, se vende calientito por bolsa. Tienes una opinión firme sobre qué lado comer primero.",
+      "comment": "Cabeza primero es audaz. Cola primero es paciente. Elige."
+    },
+    {
+      "id": "gyeranppang",
+      "emoji": "🥚",
+      "name": "Gyeranppang",
+      "tease": "Un huevo entero sobre pan dulce",
+      "title": "Desayuno en un Pan",
+      "meter": "Llena en silencio",
+      "summary": "Pan dulce con un huevo entero horneado encima. Eliges el snack que en secreto es comida y te vas feliz.",
+      "comment": "Te lo comes de pie, de camino a algún lado."
+    },
+    {
+      "id": "odeng",
+      "emoji": "🍢",
+      "name": "Brocheta de Odeng",
+      "tease": "Caldo gratis en vasito",
+      "title": "Fan del Caldito",
+      "meter": "Manos calientes",
+      "summary": "Pastel de pescado doblado en un palito, remojado en caldo caliente. Te paras junto a la olla, tomas del vasito y cuentas tus palitos con honestidad.",
+      "comment": "El vendedor confía en que cuentes. Y cuentas."
+    },
+    {
+      "id": "tornado",
+      "emoji": "🥔",
+      "name": "Papa Tornado",
+      "tease": "Una papa, una espiral larguísima",
+      "title": "Cazador de Espirales",
+      "meter": "Primero la foto",
+      "summary": "Una papa entera cortada en espiral en un palito. Mitad snack, mitad accesorio para fotos, y vas por las dos.",
+      "comment": "El polvito de sazonador siempre acaba en tu manga."
+    },
+    {
+      "id": "sundae",
+      "emoji": "🌭",
+      "name": "Sundae",
+      "tease": "Moronga coreana",
+      "title": "Comensal Valiente",
+      "meter": "Sin miedo",
+      "summary": "Moronga rellena de fideos de vidrio, mojada en sal. Te saltas lo seguro y pides lo que piden los locales.",
+      "comment": "Siempre pides el hígado a un lado."
+    },
+    {
+      "id": "dakkochi",
+      "emoji": "🍗",
+      "name": "Dakkochi",
+      "tease": "Pollo a la parrilla glaseado",
+      "title": "Sigue el Humo",
+      "meter": "Te guía el olor",
+      "summary": "Pollo y cebollín en brocheta, asados y barnizados con salsa dulce picante. Encontraste el puesto por el olor antes de verlo.",
+      "comment": "Una brocheta es solo el calentamiento."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "kpop-trainee",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "¿Sobrevivirías como trainee de K-pop?",
+  "emoji": "🏋️",
+  "blurb": "Evaluaciones, reglas del dormitorio, ensayo a las 6.",
+  "culture": "La mayoría de los idols de K-pop entrenan años antes de debutar. Los trainees viven en dormitorios de la agencia, toman clases de canto, baile e idiomas, y enfrentan evaluaciones mensuales donde los pueden sacar. El celular y las relaciones suelen estar restringidos. Los programas de supervivencia convirtieron este sistema en tele, con rankings cada semana y el público votando quién debuta.",
+  "tags": [
+    "screen",
+    "work"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Llamado a ensayar a las 6 de la mañana.",
+      "a": "Me levanto, pero lento.",
+      "b": "Llevo calentando desde las cinco."
+    },
+    {
+      "q": "La dieta.",
+      "a": "La sigo casi todos los días.",
+      "b": "Registrada al gramo."
+    },
+    {
+      "q": "Evaluación mensual.",
+      "a": "Que sea lo que sea.",
+      "b": "La ensayé doscientas veces."
+    },
+    {
+      "q": "Te quitan el celular.",
+      "a": "Eso va a estar difícil.",
+      "b": "Bien. Menos distracciones."
+    },
+    {
+      "q": "Un compañero está mal.",
+      "a": "Lo consuelo.",
+      "b": "Ensayamos juntos hasta las 3."
+    },
+    {
+      "q": "Debutar es un quizás, en años.",
+      "a": "Consideraría otras opciones.",
+      "b": "No me voy hasta debutar."
+    }
+  ],
+  "results": [
+    {
+      "id": "visitor",
+      "min": 0,
+      "max": 1,
+      "title": "Fuera el Primer Día",
+      "meter": "Extrañé mi cama",
+      "summary": "Durarías un día, y honestamente eso es sano. El sueño, los snacks y el celular te importan.",
+      "comment": "Serías una fan excelente, eso sí."
+    },
+    {
+      "id": "week",
+      "score": 2,
+      "title": "Sobreviviste el Primer Mes",
+      "meter": "Adolorida pero orgullosa",
+      "summary": "Casi humana, un poco ambiciosa. Pasarías la primera evaluación y luego te preguntarías por qué aceptaste.",
+      "comment": "Tus piernas recuerdan ese mes."
+    },
+    {
+      "id": "steady",
+      "score": 3,
+      "title": "Trainee de Largo Plazo",
+      "meter": "Años en el dormitorio",
+      "summary": "Mitad normal, mitad máquina. Te quedarías años, mejorarías cada mes y serías la compañera de cuarto favorita.",
+      "comment": "La paciencia es tu posición secreta."
+    },
+    {
+      "id": "finalist",
+      "score": 4,
+      "title": "Finalista de Survival Show",
+      "meter": "Ranking cada semana",
+      "summary": "Casi todo intenso. Llegarías a la final del programa y llorarías en el escenario cuando digan tu nombre.",
+      "comment": "La edición te puso de villana. No te lo merecías."
+    },
+    {
+      "id": "debut",
+      "min": 5,
+      "max": 6,
+      "title": "Debut en el Centro",
+      "meter": "Naciste para esto",
+      "summary": "Todo intenso. Cinco de la mañana, comidas registradas, sin celular, sin quejas. Debutas en el centro.",
+      "comment": "Tu foto de trainee se va a hacer viral algún día. Prepárate."
+    }
+  ]
+}

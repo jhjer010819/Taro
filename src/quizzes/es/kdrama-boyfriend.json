@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-boyfriend",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Tu novio de K-drama",
+  "emoji": "💘",
+  "blurb": "CEO frío o menor con ojitos de cachorro. ¿Quién llega por ti?",
+  "culture": "Los novios de K-drama vienen en tipos que los fans reconocen en una escena. Está el heredero rico y frío que se derrite en el episodio ocho, el amigo de la infancia que siempre estuvo ahí, y el chico menor que en Corea llaman yeonha-nam, un junior que le dice noona a la protagonista. Los protagonistas cocinan ramyeon a medianoche, cargan en caballito y aparecen con paraguas justo en el momento exacto.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Tuviste un día horrible.",
+      "a": "Alguien que se siente conmigo sin decir nada.",
+      "b": "Alguien que reserva una cena en una terraza y lo arregla todo."
+    },
+    {
+      "q": "Elige un regalo.",
+      "a": "Algo pequeño que notó que necesitaba.",
+      "b": "Una tienda entera, cerrada solo para mí."
+    },
+    {
+      "q": "Cómo escribe.",
+      "a": "Corto y constante. Buenos días, todos los días.",
+      "b": "Casi nunca, pero cuando escribe es un discurso."
+    },
+    {
+      "q": "Idea de cita.",
+      "a": "Ramyeon de tienda junto al río.",
+      "b": "Yate privado. Los fuegos artificiales ya están pagados."
+    },
+    {
+      "q": "Alguien es grosero contigo.",
+      "a": "Me aleja con calma.",
+      "b": "Compra la empresa donde trabaja esa persona."
+    },
+    {
+      "q": "Cómo se confiesa.",
+      "a": "En voz baja, después de diez años de amistad.",
+      "b": "Bajo la lluvia, frente a todos, sin aviso."
+    }
+  ],
+  "results": [
+    {
+      "id": "puppy",
+      "min": 0,
+      "max": 1,
+      "title": "El Menor con Ojitos de Cachorro",
+      "meter": "Te dice noona",
+      "summary": "Te gusta lo cálido y estable. Es menor, te da los buenos días diario y hasta sus celos son tiernos.",
+      "comment": "Te carga la mochila aunque no le pidas."
+    },
+    {
+      "id": "friend",
+      "score": 2,
+      "title": "El Amigo de la Infancia",
+      "meter": "Siempre estuvo ahí",
+      "summary": "Casi siempre tranqui, con un poquito de brillo. Te conoce desde los ocho años y tardó dieciséis episodios en decirlo.",
+      "comment": "Revisa la foto de tu cumpleaños número seis. Ahí está."
+    },
+    {
+      "id": "doctor",
+      "score": 3,
+      "title": "El Doctor Adicto al Trabajo",
+      "meter": "Salva vidas, olvida cenar",
+      "summary": "Mitad calma, mitad grandeza. Brillante, cansado y amable, aparece a las 3 de la mañana con bata y dos cafés.",
+      "comment": "Se sabe tus alergias y nada de su propia agenda."
+    },
+    {
+      "id": "bad-boy",
+      "score": 4,
+      "title": "El Chico Malo con Pasado",
+      "meter": "Moto y un secreto",
+      "summary": "Te vas por el drama. Chamarra de cuero, una cicatriz con historia y un lado suave que solo sale cuando llueve.",
+      "comment": "Su historia tiene un episodio entero. Ten pañuelos."
+    },
+    {
+      "id": "ceo",
+      "min": 5,
+      "max": 6,
+      "title": "El CEO Frío",
+      "meter": "Hielo, luego fuegos artificiales",
+      "summary": "Todo a lo grande. Es dueño del edificio, del yate y de los fuegos artificiales, y se derrite por completo en el episodio ocho.",
+      "comment": "Su secretaria lo ha visto todo. Jamás va a hablar."
+    }
+  ]
+}

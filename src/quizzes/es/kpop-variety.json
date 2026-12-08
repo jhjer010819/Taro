@@ -1,0 +1,91 @@
+{
+  "id": "kpop-variety",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "Tu papel en un show de variedades",
+  "emoji": "🎮",
+  "blurb": "El competitivo, el dormilón, el que hace trampa.",
+  "culture": "Los idols de K-pop pasan mucho tiempo en programas de variedades y en sus propias series web: juegos, retos de cocina, episodios de viaje y misiones de castigo. Los fans los ven para conocer la personalidad real de los miembros, y los clips editados con subtítulos, efectos de sonido y textos gigantes se viralizan. Algunos idols se hicieron famosos más por la variedad que por la música.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Empieza el juego.",
+      "a": "Primero leo las reglas.",
+      "b": "Ya rompí una regla."
+    },
+    {
+      "q": "Misión de castigo.",
+      "a": "La acepto con dignidad.",
+      "b": "Negocio, regateo y luego corro."
+    },
+    {
+      "q": "Reto de cocina.",
+      "a": "Sigo la receta.",
+      "b": "Algo se está quemando. Todo bien."
+    },
+    {
+      "q": "Tu equipo pierde.",
+      "a": "Buen juego, gente.",
+      "b": "Exijo revancha frente a la cámara."
+    },
+    {
+      "q": "La cámara te enfoca y no hay nada que hacer.",
+      "a": "Me duermo.",
+      "b": "Empiezo a bailar sin guion."
+    },
+    {
+      "q": "El subtítulo que te ponen.",
+      "a": "El Amable.",
+      "b": "Agente del Caos."
+    }
+  ],
+  "results": [
+    {
+      "id": "sleepy",
+      "min": 0,
+      "max": 1,
+      "title": "El Dormilón",
+      "meter": "Siesta en la esquina",
+      "summary": "Te mantienes tranqui, cooperas y de algún modo te duermes en cada episodio. Los editores te pusieron ronquidos.",
+      "comment": "Los fans hicieron una compilación. Extrañamente relaja."
+    },
+    {
+      "id": "mom",
+      "score": 2,
+      "title": "La Mamá del Grupo",
+      "meter": "Snacks para todos",
+      "summary": "Casi todo tranqui, siempre cuidando. Traes snacks, arreglas las reglas y evitas que el maknae se coma la comida de utilería.",
+      "comment": "El camarógrafo también recibe snack."
+    },
+    {
+      "id": "chef",
+      "score": 3,
+      "title": "El Chef Desastre",
+      "meter": "Cocina en llamas",
+      "summary": "Mitad calma, mitad desastre. Hiciste un reto de cocina y la alarma de incendios tuvo su propio subtítulo.",
+      "comment": "Dijiste que sabía bien. Nadie te creyó."
+    },
+    {
+      "id": "competitor",
+      "score": 4,
+      "title": "El Mal Perdedor",
+      "meter": "Revancha, ya",
+      "summary": "Casi todo intensidad. Te tomas en serio cada juego, acusas trampa y exiges repetir.",
+      "comment": "El clip de tu reacción tiene más vistas que la canción."
+    },
+    {
+      "id": "chaos",
+      "min": 5,
+      "max": 6,
+      "title": "Agente del Caos",
+      "meter": "Rompe todas las reglas",
+      "summary": "Todo caos. Rompes el juego, sobornas al staff y bailas sin que nadie te lo pida. El show se hizo famoso gracias a ti.",
+      "comment": "Los productores tienen junta sobre ti cada semana."
+    }
+  ]
+}

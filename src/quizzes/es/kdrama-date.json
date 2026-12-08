@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-date",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Tu primera cita de K-drama",
+  "emoji": "🌃",
+  "blurb": "Ramyeon junto al río, candados o parque. ¿Dónde empieza?",
+  "culture": "Hay lugares que salen tanto en los K-dramas que los fans los visitan cuando viajan. Las parejas comen ramyeon instantáneo de máquina en una tienda junto al río Han. Cuelgan candados del amor en la N Seoul Tower, en la montaña Namsan. Se suben a juegos en Lotte World, caminan por los callejones hanok de Bukchon o cierran la noche en una azotea con toda la ciudad encendida.",
+  "tags": [
+    "screen",
+    "travel"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Elige la hora.",
+      "a": "En la tarde. Con luz, sin presión.",
+      "b": "Medianoche. La ciudad es nuestra."
+    },
+    {
+      "q": "Comida.",
+      "a": "Un restaurante tranquilo que él reservó.",
+      "b": "Ramyeon de máquina junto al río."
+    },
+    {
+      "q": "Outfit.",
+      "a": "Cómodo, normal.",
+      "b": "Sudaderas de pareja que me regaló de sorpresa."
+    },
+    {
+      "q": "El paseo.",
+      "a": "Por un barrio de casas hanok antiguas.",
+      "b": "Subir la montaña hasta una torre llena de candados."
+    },
+    {
+      "q": "Una sorpresa.",
+      "a": "Recordó mi canción favorita.",
+      "b": "Fuegos artificiales. Nadie sabe quién los pagó."
+    },
+    {
+      "q": "Buenas noches.",
+      "a": "Un adiós desde la parada.",
+      "b": "Abrazo por la espalda en la puerta, cámara lenta."
+    }
+  ],
+  "results": [
+    {
+      "id": "bukchon",
+      "min": 0,
+      "max": 1,
+      "title": "Paseo por Callejones Hanok",
+      "meter": "Tranqui y bonito",
+      "summary": "Te gusta lo calmado. Un paseo entre casas de tejas, té en un café diminuto y mucho silencio cómodo.",
+      "comment": "Renta hanbok para las fotos. Él va a insistir."
+    },
+    {
+      "id": "cafe",
+      "score": 2,
+      "title": "Café en Azotea",
+      "meter": "Golden hour",
+      "summary": "Casi todo tranqui con un poco de magia. Café en una azotea al atardecer, bebidas iguales y la ciudad encendiéndose atrás.",
+      "comment": "Pide el latte de fresa. Es regla de drama."
+    },
+    {
+      "id": "themepark",
+      "score": 3,
+      "title": "Día de Parque de Diversiones",
+      "meter": "Gritos y luego manitas",
+      "summary": "Mitad calma, mitad adrenalina. Diademas de orejitas, un juego que da miedo y una mano que no pensabas agarrar.",
+      "comment": "Se te confiesa en la casa del terror. Siempre."
+    },
+    {
+      "id": "namsan",
+      "score": 4,
+      "title": "Candados en la Torre Namsan",
+      "meter": "Amor en la reja",
+      "summary": "Casi todo gestos grandes. Teleférico, un candado con los dos nombres y la llave tirada donde nunca la encontrarán.",
+      "comment": "Escribe la fecha en el candado. Vas a querer pruebas."
+    },
+    {
+      "id": "hangang",
+      "min": 5,
+      "max": 6,
+      "title": "Ramyeon de Medianoche en el Río Han",
+      "meter": "K-drama nivel dios",
+      "summary": "Todo drama total. Medianoche, el río, ramyeon de máquina y fuegos artificiales que nadie planeó para ti.",
+      "comment": "Si te invitan a subir por ramyeon, no es por el ramyeon."
+    }
+  ]
+}

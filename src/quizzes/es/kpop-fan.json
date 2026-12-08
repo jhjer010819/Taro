@@ -1,0 +1,91 @@
+{
+  "id": "kpop-fan",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "¿Qué tipo de fan de K-pop eres?",
+  "emoji": "💜",
+  "blurb": "Comebacks, photocards, fanchants. ¿Qué tan hondo caíste?",
+  "culture": "Los fandoms de K-pop tienen sus propios rituales. Cuando un grupo regresa con música nueva se le dice comeback, y los fans hacen cuenta regresiva. Los álbumes traen photocards al azar, así que la gente compra varios y cambia las repetidas. En los conciertos los fans gritan el fanchant, los nombres de los miembros y frases sincronizadas con cada canción, y agitan un lightstick oficial que el lugar puede sincronizar por color. En el cumpleaños del bias, los fans rentan cafés, los decoran y regalan cup sleeves.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Anuncian un comeback.",
+      "a": "Va. Lo escucho cuando salga.",
+      "b": "Cuenta regresiva en la pantalla. Teorías ya publicadas."
+    },
+    {
+      "q": "El álbum trae photocards al azar.",
+      "a": "Un álbum. Me sale quien me salga.",
+      "b": "Cinco álbumes. La lista de intercambio está lista."
+    },
+    {
+      "q": "Concierto. El fanchant.",
+      "a": "Aplaudo y disfruto el show.",
+      "b": "Cada nombre, cada línea, en el beat exacto."
+    },
+    {
+      "q": "Tu lightstick.",
+      "a": "No tengo. La linterna del cel funciona.",
+      "b": "Cargado, sincronizado, en su estuche, pilas extra."
+    },
+    {
+      "q": "Cumpleaños de tu bias.",
+      "a": "Publico un feliz cumpleaños.",
+      "b": "Ruta de cafés de cumpleaños. Regreso con una bolsa de cup sleeves."
+    },
+    {
+      "q": "Alguien dice que solo es música.",
+      "a": "Justo. Lo dejo pasar.",
+      "b": "Le mando una presentación de cuarenta diapositivas."
+    }
+  ],
+  "results": [
+    {
+      "id": "casual",
+      "min": 0,
+      "max": 1,
+      "title": "Oyente Casual",
+      "meter": "Modo aleatorio",
+      "summary": "Te gustan las canciones y ya. Sin lightstick, sin estrés, solo una playlist que crece y crece.",
+      "comment": "Ve a un concierto. Así empieza todo."
+    },
+    {
+      "id": "fresh",
+      "score": 2,
+      "title": "Stan Nuevo",
+      "meter": "Cayendo rápido",
+      "summary": "Casi todo casual, pero una o dos respuestas te delataron. Ya te sabes los nombres de todos y viste demasiados clips de variedades.",
+      "comment": "El hoyo es profundo. Ya vas a la mitad."
+    },
+    {
+      "id": "collector",
+      "score": 3,
+      "title": "Coleccionista de Photocards",
+      "meter": "Carpeta llena",
+      "summary": "Mitad casual, mitad intenso. Tu carpeta tiene micas, tus intercambios tienen reglas y tu cartera tiene opiniones.",
+      "comment": "Sabes el precio exacto de un cartoncito."
+    },
+    {
+      "id": "chant",
+      "score": 4,
+      "title": "Capitán del Fanchant",
+      "meter": "La sección más ruidosa",
+      "summary": "Casi todo intenso. Te sabes cada fanchant, cada señal y el momento exacto para subir el lightstick.",
+      "comment": "Al día siguiente de cada concierto no tienes voz."
+    },
+    {
+      "id": "pillar",
+      "min": 5,
+      "max": 6,
+      "title": "Pilar del Fandom",
+      "meter": "Devoción total",
+      "summary": "Todo intenso. Cafés de cumpleaños, metas de streaming, la presentación de cuarenta diapositivas. El fandom funciona gracias a gente como tú.",
+      "comment": "Has viajado más lejos por un evento de fans que por unas vacaciones."
+    }
+  ]
+}

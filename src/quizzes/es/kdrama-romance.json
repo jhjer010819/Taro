@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-romance",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Tu trope romántico de K-drama",
+  "emoji": "💞",
+  "blurb": "Contrato, rivales, destino o viaje en el tiempo. Elige tu trama.",
+  "culture": "Los dramas románticos coreanos usan un puñado de premisas que los fans aman nombrar. Relaciones por contrato, donde dos personas fingen por alguna razón y terminan enamorándose de verdad. Enemies to lovers, donde el primer episodio es una pelea. Amores destinados que se conocieron de niños y lo olvidaron. Y tramas de fantasía con viajes en el tiempo, cambios de cuerpo o un ser de novecientos años que necesita novia.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "¿Cómo se conocen?",
+      "a": "Poco a poco, en el trabajo, con café.",
+      "b": "Choca conmigo y se cae todo."
+    },
+    {
+      "q": "Primera impresión.",
+      "a": "Buena onda. Ya veremos.",
+      "b": "No lo soporto. Literal."
+    },
+    {
+      "q": "¿Quién sabe de ustedes?",
+      "a": "Todo el mundo, no es secreto.",
+      "b": "Nadie. Firmamos papeles."
+    },
+    {
+      "q": "El obstáculo.",
+      "a": "Mal timing y mucho trabajo.",
+      "b": "Su familia, una maldición y quizás otro siglo."
+    },
+    {
+      "q": "El primer beso.",
+      "a": "Natural, al final de un paseo largo.",
+      "b": "Sin planear, fingido, y de pronto ya no tan fingido."
+    },
+    {
+      "q": "El final.",
+      "a": "Lento, dulce, inevitable.",
+      "b": "Un milagro que rompe las leyes de la física."
+    }
+  ],
+  "results": [
+    {
+      "id": "slow-burn",
+      "min": 0,
+      "max": 1,
+      "title": "Slow Burn de Oficina",
+      "meter": "Café a las nueve",
+      "summary": "Elegiste el camino tranqui siempre. Dos compañeros de trabajo, muchos almuerzos juntos y un amor que les cae de sorpresa.",
+      "comment": "Toda la oficina lo supo antes que tú."
+    },
+    {
+      "id": "first-love",
+      "score": 2,
+      "title": "Regresa el Primer Amor",
+      "meter": "Destino, versión suave",
+      "summary": "Casi todo tranqui, un giro. La persona nueva resulta ser quien prometió casarse contigo a los siete años.",
+      "comment": "Guarda la pulsera. Importa en el episodio doce."
+    },
+    {
+      "id": "rivals",
+      "score": 3,
+      "title": "Enemies to Lovers",
+      "meter": "Pelear es coquetear",
+      "summary": "Mitad calma, mitad caos. Se odiaban en el episodio uno y en el seis ya son inseparables.",
+      "comment": "Cada pelea es una escena romántica disfrazada."
+    },
+    {
+      "id": "contract",
+      "score": 4,
+      "title": "Relación por Contrato",
+      "meter": "Fingido, luego real",
+      "summary": "Drama casi todo el tiempo. Firmaste para fingir, y entre citas falsas el papel dejó de importar.",
+      "comment": "Lee la cláusula siete. Prohibido enamorarse. Muy tarde."
+    },
+    {
+      "id": "fantasy",
+      "min": 5,
+      "max": 6,
+      "title": "Fantasía con Viaje en el Tiempo",
+      "meter": "Física opcional",
+      "summary": "Todo a lo grande. Maldiciones, otros siglos, quizá un goblin. Tu historia de amor necesita efectos especiales.",
+      "comment": "Las zonas horarias son una sugerencia. La mortalidad también."
+    }
+  ]
+}

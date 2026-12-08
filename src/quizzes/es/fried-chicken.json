@@ -1,0 +1,90 @@
+{
+  "id": "fried-chicken",
+  "kind": "quiz",
+  "title": "Tu pedido de pollo frito coreano",
+  "emoji": "🍗",
+  "blurb": "Natural o con salsa. La mitad de la respuesta está en el menú.",
+  "culture": "El pollo frito coreano se fríe dos veces, así que la piel se queda crujiente. Lo pides natural, en yangnyeom dulce picante y pegajoso, de soya con ajo, o mitad y mitad cuando nadie se decide. Es comida a domicilio: pides desde el celular y llega con un vasito de rábano blanco encurtido en cubitos llamado chicken-mu. El pollo con cerveza tiene su propia palabra, chimaek. En las noches de verano la gente lo pide directo a un mantel de picnic junto al río Han en Seúl.",
+  "tags": [
+    "food",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Estás frente al menú.",
+      "a": "Natural. Lo de siempre.",
+      "b": "Mitad yangnyeom, mitad soya con ajo. Indecisión resuelta."
+    },
+    {
+      "q": "¿Con hueso o sin hueso?",
+      "a": "Con hueso. Roer es la mitad de la experiencia.",
+      "b": "Sin hueso. Mis manos quedan limpias."
+    },
+    {
+      "q": "Los cubitos de rábano.",
+      "a": "Un vasito basta.",
+      "b": "Pido extra. Me tomo hasta el jugo."
+    },
+    {
+      "q": "¿Qué hay en el vaso?",
+      "a": "Refresco de cola. El pollo es el protagonista.",
+      "b": "Cerveza. Eso es chimaek, y es un plan."
+    },
+    {
+      "q": "Hay dos piernitas en la caja.",
+      "a": "Pregunto y las reparto.",
+      "b": "Ya están en mi plato."
+    },
+    {
+      "q": "Lo que sobra.",
+      "a": "Lo envuelvo y al refri.",
+      "b": "Freidora de aire mañana temprano. Esa es la secuela."
+    }
+  ],
+  "results": [
+    {
+      "id": "classic",
+      "min": 0,
+      "max": 1,
+      "title": "Purista del Natural",
+      "meter": "Lo de siempre",
+      "summary": "Casi todo fue clásico. Con hueso, un vasito de rábano y las piernitas se comparten.",
+      "comment": "El cliente más fácil de la pollería."
+    },
+    {
+      "id": "half",
+      "score": 2,
+      "title": "Diplomático del Mitad y Mitad",
+      "meter": "Un poquito ambicioso",
+      "summary": "Casi todo clásico, con una o dos decisiones ambiciosas. Para ti mitad y mitad no es un platillo, es un tratado de paz.",
+      "comment": "También decides quién se queda las piernitas."
+    },
+    {
+      "id": "mood",
+      "score": 3,
+      "title": "Pide Según el Mood",
+      "meter": "Justo a la mitad",
+      "summary": "Tres clásicas, tres ambiciosas. El pedido de hoy depende de cómo te fue.",
+      "comment": "El último en soltar el menú."
+    },
+    {
+      "id": "chimaek",
+      "score": 4,
+      "title": "Crew del Chimaek",
+      "meter": "La cerveza está agendada",
+      "summary": "El pollo no se come, se vive. Cerveza, rábano extra y una piernita apartada desde el inicio.",
+      "comment": "Hay un mantel de picnic en tu cajuela."
+    },
+    {
+      "id": "morning",
+      "min": 5,
+      "max": 6,
+      "title": "Freidora de Aire al Día Siguiente",
+      "meter": "Las sobras son el plan",
+      "summary": "Casi todo ambicioso. Sin hueso, rábano extra, primera piernita, y lo demás a la freidora mañana.",
+      "comment": "Dices que el pollo frío es mejor, y lo dices en serio."
+    }
+  ]
+}

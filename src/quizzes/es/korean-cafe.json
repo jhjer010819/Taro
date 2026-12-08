@@ -1,0 +1,90 @@
+{
+  "id": "korean-cafe",
+  "kind": "quiz",
+  "title": "Tu pedido en un café coreano",
+  "emoji": "☕",
+  "blurb": "Americano con hielo en enero. Tu pedido lo dice todo.",
+  "culture": "Corea tiene muchísimas cafeterías por persona y muchas son temáticas: cafés de animales, cafés en azoteas, cafés en casas hanok antiguas. Los coreanos toman americano con hielo todo el año, incluso en invierno, y hasta hay una frase de broma que significa congelarse por un americano helado. El postre también importa, desde el hielo raspado llamado bingsu hasta croffles y pasteles gigantes.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Enero, diez grados bajo cero.",
+      "a": "Un latte caliente, porfa.",
+      "b": "Americano con hielo. Grande."
+    },
+    {
+      "q": "Elige café.",
+      "a": "Uno tranquilo cerca de casa.",
+      "b": "Uno temático que vi en internet."
+    },
+    {
+      "q": "Postre.",
+      "a": "Nada, solo café.",
+      "b": "Un bingsu para cuatro, para mí."
+    },
+    {
+      "q": "¿Cuánto te quedas?",
+      "a": "Treinta minutos.",
+      "b": "Cuatro horas, laptop, tres recargas."
+    },
+    {
+      "q": "Fotos.",
+      "a": "No, solo me lo tomo.",
+      "b": "Veinte ángulos antes del primer sorbo."
+    },
+    {
+      "q": "Tu tarjeta de sellos.",
+      "a": "Siempre la olvido.",
+      "b": "Llena hasta el último sello, dos veces."
+    }
+  ],
+  "results": [
+    {
+      "id": "latte",
+      "min": 0,
+      "max": 1,
+      "title": "Latte Caliente",
+      "meter": "Calientito y simple",
+      "summary": "Pides lo que tiene sentido y te lo tomas calientito. Cero drama, buen gusto.",
+      "comment": "El barista se sabe tu pedido. Eres el cliente fácil."
+    },
+    {
+      "id": "tea",
+      "score": 2,
+      "title": "Té de Yuja",
+      "meter": "Hora acogedora",
+      "summary": "Casi todo tranqui con un lado dulce. Té de yuja caliente, una rebanada de pastel y una hora para ti.",
+      "comment": "Siempre traes un libro. Siempre lees tres páginas."
+    },
+    {
+      "id": "croffle",
+      "score": 3,
+      "title": "Cazadora de Croffles",
+      "meter": "Postre primero",
+      "summary": "Mitad calma, mitad antojo. Encuentras el café con los mejores croffles y pides dos para compartir, y no compartes.",
+      "comment": "Tu galería es casi pura foto de postres."
+    },
+    {
+      "id": "bingsu",
+      "score": 4,
+      "title": "Montaña de Bingsu",
+      "meter": "El postre es la comida",
+      "summary": "Casi todo intenso. Una torre de hielo raspado, leche condensada y frijol rojo, para una persona, en invierno.",
+      "comment": "Le dices snack ligero. No lo es."
+    },
+    {
+      "id": "iced",
+      "min": 5,
+      "max": 6,
+      "title": "Americano Helado por Siempre",
+      "meter": "Aunque estemos a menos diez",
+      "summary": "Todo extremo. Americano con hielo en plena nevada, café temático, cuatro horas y veinte fotos.",
+      "comment": "Los coreanos tienen una frase para ti. Significa congelarse por un café helado."
+    }
+  ]
+}

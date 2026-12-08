@@ -1,0 +1,90 @@
+{
+  "id": "jjimjilbang",
+  "kind": "quiz",
+  "title": "Tu tipo de supervivencia en jjimjilbang",
+  "emoji": "🧖",
+  "blurb": "Saunas, gorro de toalla, huevos asados. ¿Cómo la vives?",
+  "culture": "Un jjimjilbang es un spa y sauna coreano que abre hasta tarde o las 24 horas. Te dan playera y short iguales, y te mueves entre cuartos calientes, cuartos fríos y un salón enorme donde la gente se duerme en el piso. Los snacks son parte del ritual: huevos asados y una bebida dulce de arroz llamada sikhye. Las toallas se doblan en gorritos con dos orejas enrolladas, que se hicieron famosos por los K-dramas.",
+  "tags": [
+    "travel",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Elige cuarto.",
+      "a": "El tibio. Moderado.",
+      "b": "El más caliente. Hasta que ya no pueda."
+    },
+    {
+      "q": "La toalla.",
+      "a": "Al cuello.",
+      "b": "Doblada en gorro de borreguito, con orejas."
+    },
+    {
+      "q": "Snacks.",
+      "a": "Agua, porfa.",
+      "b": "Huevos asados, rotos en la frente, y sikhye."
+    },
+    {
+      "q": "Dormir en el piso.",
+      "a": "Solo si no hay de otra.",
+      "b": "Ya aparté lugar y almohada de madera."
+    },
+    {
+      "q": "¿Cuánto tiempo?",
+      "a": "Una hora.",
+      "b": "Llegué el viernes en la noche. Ya es sábado en la tarde."
+    },
+    {
+      "q": "Alberca de agua fría.",
+      "a": "Paso.",
+      "b": "Directo, saliendo del cuarto más caliente."
+    }
+  ],
+  "results": [
+    {
+      "id": "visitor",
+      "min": 0,
+      "max": 1,
+      "title": "Visitante Educado",
+      "meter": "Tibio, no caliente",
+      "summary": "Lo pruebas con calma, te quedas en los cuartos tibios y sales relajado. Una primera visita respetable.",
+      "comment": "La próxima, prueba el huevo. Confía en el proceso."
+    },
+    {
+      "id": "napper",
+      "score": 2,
+      "title": "Dormilón del Piso",
+      "meter": "Encontró su rincón",
+      "summary": "Casi todo tranqui, un gran talento. Encontraste el lugar perfecto en el piso calientito y dormiste como bebé.",
+      "comment": "Vas a volver solo por la siesta."
+    },
+    {
+      "id": "snacker",
+      "score": 3,
+      "title": "Fan del Huevo y el Sikhye",
+      "meter": "Los snacks son lo importante",
+      "summary": "Mitad calma, mitad hambre. Huevos asados, bebida dulce de arroz, quizá ramyeon. El sauna es actividad secundaria.",
+      "comment": "Sabes qué jjimjilbang tiene los mejores huevos."
+    },
+    {
+      "id": "hatmaster",
+      "score": 4,
+      "title": "Master del Gorro de Borreguito",
+      "meter": "Orejas de toalla puestas",
+      "summary": "Casi todo intenso. Gorro de toalla, cuarto caliente, alberca fría, repetir. Pareces póster de K-drama.",
+      "comment": "Ya le enseñaste a tres turistas a doblar el gorro."
+    },
+    {
+      "id": "legend",
+      "min": 5,
+      "max": 6,
+      "title": "Leyenda de Toda la Noche",
+      "meter": "Ya vive aquí",
+      "summary": "Todo extremo. Cuarto más caliente, agua fría, huevo en la frente y una noche en el piso. Saliste al día siguiente en la tarde.",
+      "comment": "El staff te saluda por tu nombre."
+    }
+  ]
+}

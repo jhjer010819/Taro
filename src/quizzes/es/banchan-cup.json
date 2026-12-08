@@ -1,0 +1,96 @@
+{
+  "id": "banchan-cup",
+  "kind": "worldcup",
+  "title": "Mundial de Guarniciones Coreanas",
+  "emoji": "🏆",
+  "blurb": "Ocho guarniciones gratis. ¿Cuál rellenas primero?",
+  "culture": "Las comidas coreanas vienen con banchan, platitos de guarnición que llegan gratis con el plato principal y que casi siempre se rellenan gratis también. El kimchi nunca falta, pero en la mesa también puede haber omelet enrollado, fideos japchae, germinados sazonados, papitas guisadas y pastel de pescado salteado. Muchos restaurantes tienen un rincón de autoservicio para rellenarlas tú.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "kimchi",
+      "emoji": "🥬",
+      "name": "Kimchi",
+      "tease": "El que siempre está",
+      "title": "Fiel al Kimchi",
+      "meter": "Nunca falta",
+      "summary": "Picante, ácido, crujiente y en la mesa en cada comida. No necesitas novedad, necesitas lo auténtico.",
+      "comment": "Calificas restaurantes por su kimchi. Y tienes razón."
+    },
+    {
+      "id": "gyeranmari",
+      "emoji": "🥚",
+      "name": "Omelet Enrollado",
+      "tease": "Gyeran-mari, capas suaves",
+      "title": "Fan del Omelet",
+      "meter": "Confort primero",
+      "summary": "Capas suaves de huevo enrolladas, a veces con verduras. Eliges la guarnición por la que todos se pelean en secreto.",
+      "comment": "Siempre pides relleno. Con educación, rápido."
+    },
+    {
+      "id": "japchae",
+      "emoji": "🍜",
+      "name": "Japchae",
+      "tease": "Fideos de vidrio, dulce y salado",
+      "title": "Plato de Fiesta",
+      "meter": "Modo celebración",
+      "summary": "Fideos de camote chiclosos con verduras y ajonjolí. Es el plato de cumpleaños y fiestas, y quieres que cada comida se sienta así.",
+      "comment": "Te lo comerías como plato fuerte. Ya lo hiciste."
+    },
+    {
+      "id": "kongnamul",
+      "emoji": "🌱",
+      "name": "Germinados Sazonados",
+      "tease": "Kongnamul, crujido tranqui",
+      "title": "Crujido Tranqui",
+      "meter": "Fresco y ligero",
+      "summary": "Germinados con aceite de ajonjolí y ajo. Te gusta lo simple que hace que todo sepa mejor.",
+      "comment": "Eres la amiga que mejora al grupo sin esfuerzo."
+    },
+    {
+      "id": "gamja",
+      "emoji": "🥔",
+      "name": "Papitas Guisadas",
+      "tease": "Gamja jorim, soya dulce",
+      "title": "Alma de Soya Dulce",
+      "meter": "Comida reconfortante",
+      "summary": "Papitas guisadas en soya dulce hasta brillar. Vas por lo calientito, dulce y familiar.",
+      "comment": "Te las comes una por una. Lento. Con respeto."
+    },
+    {
+      "id": "eomuk",
+      "emoji": "🍢",
+      "name": "Pastel de Pescado Salteado",
+      "tease": "Eomuk bokkeum, sabor a lonchera",
+      "title": "Nostalgia de Lonchera",
+      "meter": "Sabor a infancia",
+      "summary": "Pastel de pescado delgado salteado en soya dulce o chile. Sabe a la lonchera de cualquier niño coreano.",
+      "comment": "Cambiarías lo que fuera por un pedazo más."
+    },
+    {
+      "id": "myeolchi",
+      "emoji": "🐟",
+      "name": "Anchoas Salteadas",
+      "tease": "Myeolchi bokkeum, chiquitas y crujientes",
+      "title": "Pequeña pero Poderosa",
+      "meter": "Crujiente y proteína",
+      "summary": "Anchoas secas chiquitas glaseadas con soya dulce y nueces. Eliges la audaz que los primerizos se saltan.",
+      "comment": "Te las comes con palillos de una en una. Precisión."
+    },
+    {
+      "id": "spinach",
+      "emoji": "🥗",
+      "name": "Espinacas Sazonadas",
+      "tease": "Sigeumchi namul, verde con ajonjolí",
+      "title": "Equilibrio Verde",
+      "meter": "Lado saludable",
+      "summary": "Espinacas blanqueadas con aceite de ajonjolí y ajo. Equilibras cada comida pesada con algo verde.",
+      "comment": "Tus papás estarían orgullosos."
+    }
+  ]
+}

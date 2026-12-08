@@ -60,13 +60,15 @@ function chars(value) {
 }
 
 function isMostlyLatin(text) {
+  // Count kana and Han with Hangul: a Japanese title like K-POPグループ… has more
+  // Latin letters than Hangul and was being laid out as English, off the poster.
   let latin = 0
-  let hangul = 0
+  let cjk = 0
   for (const ch of String(text)) {
     if (/[A-Za-z]/.test(ch)) latin += 1
-    else if (/[\uac00-\ud7af]/.test(ch)) hangul += 1
+    else if (/[\uac00-\ud7af\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff]/.test(ch)) cjk += 1
   }
-  return latin > hangul
+  return latin > cjk
 }
 
 function lineMax(text, cjkMax) {
@@ -269,6 +271,11 @@ function textLine(line, y, size, x = 600) {
   return `<text x="${x}" y="${y}" text-anchor="middle" font-family="Gmarket Sans" font-size="${size}" font-weight="700" fill="#141414">${xml(line)}</text>`
 }
 
+// The stamp box is sized for about seven Latin letters (RESULTADO is nine).
+function kickerSize(kicker) {
+  return chars(kicker).length > 7 ? 21 : 28
+}
+
 function poster({ kicker, corner, lines, size, firstY, meter, blurbLines, blurbY }) {
   const headlines = lines
     .map((line, index) => textLine(line, firstY + index * (size + 8), size))
@@ -292,7 +299,7 @@ function poster({ kicker, corner, lines, size, firstY, meter, blurbLines, blurbY
   <rect width="1200" height="630" fill="#ffe600"/>
   <rect x="28" y="28" width="1144" height="574" fill="#fffdf8" stroke="#141414" stroke-width="14"/>
   <rect x="70" y="72" width="196" height="58" fill="#ff007f" stroke="#141414" stroke-width="6" transform="rotate(-3 168 101)"/>
-  <text x="168" y="110" text-anchor="middle" font-family="Gmarket Sans" font-size="28" font-weight="700" fill="#141414">${xml(kicker)}</text>
+  <text x="168" y="110" text-anchor="middle" font-family="Gmarket Sans" font-size="${kickerSize(kicker)}" font-weight="700" fill="#141414">${xml(kicker)}</text>
   <text x="1090" y="112" text-anchor="end" font-family="Gmarket Sans" font-size="${cornerFontSize(corner)}" font-weight="700" fill="#141414">${xml(corner)}</text>
   ${headlines}
   ${meterMarkup}
@@ -337,7 +344,7 @@ function storyPoster({ kicker, quizLines, resultLines, summaryLines }) {
   <rect width="1080" height="1920" fill="#ffe600"/>
   <rect x="36" y="36" width="1008" height="1848" fill="#fffdf8" stroke="#141414" stroke-width="16"/>
   <rect x="78" y="96" width="250" height="68" fill="#ff007f" stroke="#141414" stroke-width="6" transform="rotate(-3 203 130)"/>
-  <text x="203" y="140" text-anchor="middle" font-family="Gmarket Sans" font-size="28" font-weight="700" fill="#141414">${xml(kicker)}</text>
+  <text x="203" y="140" text-anchor="middle" font-family="Gmarket Sans" font-size="${kickerSize(kicker)}" font-weight="700" fill="#141414">${xml(kicker)}</text>
   ${quizMarkup}
   ${titles}
   ${summaries}

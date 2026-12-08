@@ -1,0 +1,91 @@
+{
+  "id": "kpop-position",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "Tu posición en un grupo de K-pop",
+  "emoji": "🎤",
+  "blurb": "Main vocal, main dancer, rapper, visual. ¿Dónde estás?",
+  "culture": "Los grupos de K-pop le dan a cada miembro posiciones oficiales y los fans se las saben todas. El líder habla por el grupo. El main vocal canta las notas altas, el main dancer sostiene la coreografía y el rapper se encarga de los versos. El visual es la cara del grupo, y el maknae es el miembro más joven, consentido y molestado por todos.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Sala de ensayo, 2 de la mañana.",
+      "a": "Me aseguro de que todos lleguen a casa.",
+      "b": "Sigo repitiendo los mismos ocho tiempos."
+    },
+    {
+      "q": "La cámara te enfoca.",
+      "a": "Saludo educado. Vuelvo a ensayar.",
+      "b": "Guiño. Viral al instante."
+    },
+    {
+      "q": "La canción tiene una nota altísima.",
+      "a": "Que la cante quien mejor lo haga.",
+      "b": "Dámela a mí. Ya."
+    },
+    {
+      "q": "Hora de la entrevista.",
+      "a": "Respondo por el grupo.",
+      "b": "Digo algo random y los conductores se mueren de risa."
+    },
+    {
+      "q": "Snack en el backstage.",
+      "a": "Comparto el mío.",
+      "b": "Le robo al mayor."
+    },
+    {
+      "q": "Tu momento solo.",
+      "a": "Un gracias desde el corazón.",
+      "b": "Un dance break que nadie vio venir."
+    }
+  ],
+  "results": [
+    {
+      "id": "leader",
+      "min": 0,
+      "max": 1,
+      "title": "El Líder",
+      "meter": "Habla por el equipo",
+      "summary": "Tranqui y responsable siempre. Mantienes unido al grupo, das los discursos y te sabes el cumpleaños de todos.",
+      "comment": "Nadie sabe lo cansado que estás. Tú nunca lo dirías."
+    },
+    {
+      "id": "vocal",
+      "score": 2,
+      "title": "Main Vocal",
+      "meter": "La nota alta",
+      "summary": "Casi todo estable, con un gran momento. Te toca la nota que pone la piel chinita a todo el estadio.",
+      "comment": "Tu calentamiento tiene su propio calentamiento."
+    },
+    {
+      "id": "rapper",
+      "score": 3,
+      "title": "El Rapper",
+      "meter": "Escribe los versos",
+      "summary": "Mitad calma, mitad fuego. Escribes tus propias líneas y pasas de suave a salvaje en ocho compases.",
+      "comment": "Tu libreta está llena de letras y listas del súper."
+    },
+    {
+      "id": "dancer",
+      "score": 4,
+      "title": "Main Dancer",
+      "meter": "Centro de la formación",
+      "summary": "Audaz casi siempre. Corriges los ángulos de todos, te quedas tarde ensayando y te adueñas de cada dance break.",
+      "comment": "Tu fancam tiene más vistas que el video oficial."
+    },
+    {
+      "id": "maknae",
+      "min": 5,
+      "max": 6,
+      "title": "El Maknae",
+      "meter": "El más chico y el más ruidoso",
+      "summary": "Todo caos. Eres el menor, robas snacks, molestas al líder y de algún modo todos te perdonan.",
+      "comment": "Los mayores fingen enojo. Te adoran."
+    }
+  ]
+}

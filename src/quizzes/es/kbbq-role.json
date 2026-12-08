@@ -1,0 +1,90 @@
+{
+  "id": "kbbq-role",
+  "kind": "quiz",
+  "title": "Tu papel en una parrillada coreana",
+  "emoji": "🥩",
+  "blurb": "Pinzas, tijeras, tacos de lechuga. ¿Cuál es tu chamba?",
+  "culture": "En la parrillada coreana la carne se asa en la mesa y todos tienen un rol. Alguien agarra las pinzas y las tijeras, porque la carne se corta con tijeras de cocina directo en la parrilla. Las guarniciones llamadas banchan son gratis y se rellenan. La carne se envuelve en lechuga con ajo y salsa ssamjang, y siempre hay alguien sirviendo soju a toda la mesa.",
+  "tags": [
+    "food",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "La carne cae en la parrilla.",
+      "a": "Espero a que alguien más la voltee.",
+      "b": "Las pinzas ya están en mi mano."
+    },
+    {
+      "q": "¿Quién corta la carne?",
+      "a": "Quien quiera.",
+      "b": "Yo. Con tijeras. Tiras perfectas."
+    },
+    {
+      "q": "Tacos de lechuga.",
+      "a": "Pequeños, limpios, de un bocado.",
+      "b": "Carne, ajo, kimchi, arroz, salsa. Enorme."
+    },
+    {
+      "q": "Se acaban las guarniciones.",
+      "a": "Espero al mesero.",
+      "b": "Ya apreté el botón para llamar."
+    },
+    {
+      "q": "Bebidas.",
+      "a": "Agua está bien.",
+      "b": "Le sirvo a toda la mesa, con las dos manos."
+    },
+    {
+      "q": "Ya casi termina la comida.",
+      "a": "Estoy lleno.",
+      "b": "Arroz frito en la parrilla. Y otra ronda de cerdo."
+    }
+  ],
+  "results": [
+    {
+      "id": "eater",
+      "min": 0,
+      "max": 1,
+      "title": "El que Solo Come Feliz",
+      "meter": "Solo vine a comer",
+      "summary": "Dejas el fuego a otros y te concentras en comer. Tu plato se llena solo y das las gracias cada vez.",
+      "comment": "Al parrillero le encanta alimentarte. Todos ganan."
+    },
+    {
+      "id": "wrapper",
+      "score": 2,
+      "title": "Artista del Taco de Lechuga",
+      "meter": "Ssam perfecto",
+      "summary": "Casi todo tranqui, con una pasión: el taco de lechuga perfecto. Le armas uno al de al lado sin que te pida.",
+      "comment": "Tus tacos tienen ingeniería estructural."
+    },
+    {
+      "id": "refiller",
+      "score": 3,
+      "title": "Gerente de Banchan",
+      "meter": "Guarniciones bajo control",
+      "summary": "Mitad calma, mitad mando. Vigilas cada guarnición y aprietas el botón antes de que se vacíe el kimchi.",
+      "comment": "Los meseros ya te conocen. Les caes bien."
+    },
+    {
+      "id": "pourer",
+      "score": 4,
+      "title": "El que Sirve",
+      "meter": "Vasos nunca vacíos",
+      "summary": "Casi siempre en acción. Le sirves a todos, mantienes la mesa animada y recuerdas quién quería agua.",
+      "comment": "Conoces la regla: sirve a los demás, nunca a ti."
+    },
+    {
+      "id": "master",
+      "min": 5,
+      "max": 6,
+      "title": "Maestro Parrillero",
+      "meter": "Pinzas y tijeras",
+      "summary": "Todo control. Pinzas en una mano, tijeras en la otra. Nadie toca la carne más que tú.",
+      "comment": "Nunca te has comido un pedazo calientito. Héroe."
+    }
+  ]
+}

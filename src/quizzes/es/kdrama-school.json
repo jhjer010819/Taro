@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-school",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Tu papel en un K-drama escolar",
+  "emoji": "🏫",
+  "blurb": "Jefe de grupo, alumno nuevo o leyenda de la escuela.",
+  "culture": "Los dramas escolares son todo un género en Corea, con uniformes, maestros estrictos y estudio nocturno hasta las diez. Cada elenco tiene al jefe de grupo, al primer lugar callado, al niño rico, al rebelde y al misterioso alumno transferido que lo cambia todo. Las azoteas son para secretos, y la tienda de conveniencia después de clases es donde nacen las amistades.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Primer día del semestre.",
+      "a": "Primera fila, libreta lista.",
+      "b": "Llego tarde, en moto."
+    },
+    {
+      "q": "La hora de la comida.",
+      "a": "Con mi grupo de siempre.",
+      "b": "En la azotea, solo, misterioso."
+    },
+    {
+      "q": "Estudio nocturno.",
+      "a": "Sí estudio.",
+      "b": "Me brinco la barda por tteokbokki."
+    },
+    {
+      "q": "Empieza una pelea.",
+      "a": "Voy por un maestro.",
+      "b": "Estoy justo en medio."
+    },
+    {
+      "q": "El festival escolar.",
+      "a": "Yo lo organizo.",
+      "b": "Me presento y toda la escuela grita."
+    },
+    {
+      "q": "Tu frase del anuario.",
+      "a": "El esfuerzo vale la pena.",
+      "b": "Nadie supo quién era yo en realidad."
+    }
+  ],
+  "results": [
+    {
+      "id": "president",
+      "min": 0,
+      "max": 1,
+      "title": "Jefe de Grupo",
+      "meter": "Con portapapeles",
+      "summary": "Tranqui y organizado siempre. Los maestros confían en ti, todos copian tus apuntes y en secreto manejas la escuela.",
+      "comment": "Sabes los secretos de todos porque tú recoges los formularios."
+    },
+    {
+      "id": "topstudent",
+      "score": 2,
+      "title": "Primer Lugar Callado",
+      "meter": "Top del ranking",
+      "summary": "Casi siempre tranqui con un lado oculto. Primer lugar en los exámenes y nadie sabe que cantas.",
+      "comment": "Tu rival es también tu crush. Clásico."
+    },
+    {
+      "id": "bestie",
+      "score": 3,
+      "title": "Bestie Leal",
+      "meter": "Alivio cómico",
+      "summary": "Mitad calma, mitad caos. Sabes todo, comes todo y salvas el día por accidente.",
+      "comment": "Media trama pasa porque escuchaste algo."
+    },
+    {
+      "id": "transfer",
+      "score": 4,
+      "title": "Alumno Transferido Misterioso",
+      "meter": "Llegó a mitad del semestre",
+      "summary": "Casi todo audaz. Llegaste en marzo sin explicación y para abril toda la escuela habla de ti.",
+      "comment": "Tu casillero tiene un secreto. Tu escuela anterior también."
+    },
+    {
+      "id": "legend",
+      "min": 5,
+      "max": 6,
+      "title": "Leyenda de la Escuela",
+      "meter": "Realeza de azotea",
+      "summary": "Todo a lo grande. Moto, azotea, escenario del festival. Los de primero cuentan historias sobre ti.",
+      "comment": "Los maestros ya se rindieron. En secreto son tus fans."
+    }
+  ]
+}
