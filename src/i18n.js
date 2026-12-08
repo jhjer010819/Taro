@@ -118,13 +118,14 @@ export const copy = {
         main: `<section class="miss doc">
       <p class="stamp stamp--result">안내</p>
       <h1>개인정보 처리방침</h1>
-      <p>타로는 마이멜로(MyMallow)가 운영하는 오락용 웹사이트입니다. 회원가입 없이 이용합니다. 아래는 사이트가 실제로 하는 일만 짧게 적었습니다. 2026년 11월 12일에 정리했습니다.</p>
+      <p>타로는 마이멜로(MyMallow)가 운영하는 오락용 웹사이트입니다. 회원가입 없이 이용합니다. 아래는 사이트가 실제로 하는 일만 짧게 적었습니다. 2026년 12월 8일에 고쳤습니다.</p>
       <h2>수집과 저장</h2>
-      <p>퀴즈 답과 월드컵 선택은 결과 화면을 만들기 위해, 이용 중인 브라우저 안에서만 계산됩니다. 답변을 서버에 저장하지 않고, 계정도 만들지 않습니다.</p>
+      <p>퀴즈 답과 월드컵 선택은 결과 화면을 만들기 위해, 이용 중인 브라우저 안에서만 계산됩니다. 답변을 서버에 저장하지 않고, 계정도 만들지 않습니다. 방금 끝낸 결과는 결과 화면의 버튼 순서를 정하려고 브라우저의 세션 저장소에 잠시 남기며, 탭을 닫으면 지워집니다.</p>
       <h2>카카오톡 공유</h2>
       <p>결과 화면에서 공유를 누르면 결과 제목, 짧은 문구, 이미지 주소, 페이지 주소가 기기의 공유 기능으로 넘어가거나 링크가 복사됩니다. 카카오톡 공유가 연결되어 있으면 같은 내용이 카카오톡 공유로 전달될 수 있습니다. 타로가 그 내용을 따로 보관하지는 않습니다.</p>
       <h2>분석과 광고</h2>
-      <p>방문 통계를 위한 분석 도구나 광고는 넣어 두지 않았습니다.</p>
+      <p>방문 통계를 위해 Google Analytics를 씁니다. Google Analytics는 쿠키로 방문을 구분하고, 연 페이지, 대략적인 지역, 기기와 브라우저 종류, 그리고 테스트 시작·완료, 나온 결과, 공유 버튼, 다른 테스트 클릭 같은 이용 기록을 Google에 보냅니다. 문항마다 고른 답은 보내지 않습니다. 이 정보는 어떤 테스트가 읽히는지 보는 데만 씁니다. 브라우저에서 쿠키를 막거나 <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics 차단 부가기능</a>을 쓰면 수집되지 않습니다.</p>
+      <p>지금은 광고가 없습니다. 광고를 붙이게 되면 이 페이지를 먼저 고칩니다.</p>
       <h2>운영</h2>
       <p>마이멜로 (MyMallow). 문의 연락처는 이 사이트에 따로 공개되어 있지 않습니다.</p>
     </section>`,
@@ -263,13 +264,14 @@ export const copy = {
         main: `<section class="miss doc">
       <p class="stamp stamp--result">Note</p>
       <h1>Privacy</h1>
-      <p>Taro is an entertainment site run by MyMallow. No account required. This page only describes what the site actually does. Written November 12, 2026.</p>
+      <p>Taro is an entertainment site run by MyMallow. No account required. This page only describes what the site actually does. Updated December 8, 2026.</p>
       <h2>What gets stored</h2>
-      <p>Quiz answers and bracket picks are calculated in your browser so the result page can load. Answers are not saved on a server, and no account is created.</p>
+      <p>Quiz answers and bracket picks are calculated in your browser so the result page can load. Answers are not saved on a server, and no account is created. The result you just finished is kept in your browser's session storage to order the buttons on the result page, and it is gone when you close the tab.</p>
       <h2>Sharing</h2>
       <p>When you share a result, the title, a short line, the image address, and the page address go to your device's share sheet, or the link is copied. If KakaoTalk sharing is connected, that same bundle can be handed to KakaoTalk. Taro does not keep a copy.</p>
       <h2>Analytics and ads</h2>
-      <p>Analytics tools and ads for visit stats are not installed.</p>
+      <p>Taro uses Google Analytics for visit stats. It uses cookies to tell visits apart and sends Google the pages you open, your rough location, your device and browser type, and events such as starting or finishing a test, the result you got, share buttons and clicks on other tests. The answer you pick for each question is not sent. We only use this to see which tests get read. Blocking cookies or using the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out add-on</a> stops it.</p>
+      <p>There are no ads right now. If ads are added, this page changes first.</p>
       <h2>Who runs this</h2>
       <p>MyMallow. There is no public contact address on this site.</p>
     </section>`,
@@ -407,13 +409,14 @@ export const copy = {
         main: `<section class="miss doc">
       <p class="stamp stamp--result">Nota</p>
       <h1>Privacidad</h1>
-      <p>Taro es un sitio de entretenimiento de MyMallow. No hace falta cuenta. Aquí solo está lo que el sitio hace de verdad. Escrito el 12 de noviembre de 2026.</p>
+      <p>Taro es un sitio de entretenimiento de MyMallow. No hace falta cuenta. Aquí solo está lo que el sitio hace de verdad. Actualizado el 8 de diciembre de 2026.</p>
       <h2>Qué se guarda</h2>
       <p>Las respuestas se calculan en tu navegador para abrir la página de resultado. No se guardan en un servidor y no se crea ninguna cuenta.</p>
       <h2>Compartir</h2>
       <p>Si compartes un resultado, el título, una frase, la imagen y la dirección pasan a la hoja de compartir de tu dispositivo, o se copia el enlace. Taro no se queda una copia.</p>
       <h2>Visitas y anuncios</h2>
-      <p>Hay un contador de visitas (Google Analytics) para ver qué páginas se abren. No hay anuncios. Las respuestas del test no se mandan ahí.</p>
+      <p>Usamos Google Analytics para contar visitas. Usa cookies para distinguir visitas y manda a Google las páginas que abres, tu zona aproximada, el tipo de dispositivo y navegador, y eventos como empezar o terminar un test, el resultado que te salió, los botones de compartir y los clics en otros tests. La respuesta de cada pregunta no se manda. Si bloqueas las cookies o usas el <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">complemento de inhabilitación de Google Analytics</a>, no se recoge nada.</p>
+      <p>Ahora no hay anuncios. Si se ponen, esta página cambia antes.</p>
       <h2>Quién lo lleva</h2>
       <p>MyMallow. En el sitio no hay un contacto público.</p>
     </section>`,
@@ -551,13 +554,14 @@ export const copy = {
         main: `<section class="miss doc">
       <p class="stamp stamp--result">Catatan</p>
       <h1>Privasi</h1>
-      <p>Taro situs hiburan dari MyMallow. Tanpa akun. Halaman ini cuma menceritakan yang benar-benar dilakukan situs. Ditulis 12 November 2026.</p>
+      <p>Taro situs hiburan dari MyMallow. Tanpa akun. Halaman ini cuma menceritakan yang benar-benar dilakukan situs. Diperbarui 8 Desember 2026.</p>
       <h2>Yang disimpan</h2>
       <p>Jawaban dihitung di browsermu supaya halaman hasil bisa terbuka. Tidak disimpan di server, dan tidak ada akun yang dibuat.</p>
       <h2>Berbagi</h2>
       <p>Kalau kamu berbagi hasil, judul, kalimat pendek, alamat gambar, dan alamat halaman masuk ke lembar berbagi perangkatmu, atau tautannya disalin. Taro tidak menyimpan salinannya.</p>
       <h2>Kunjungan dan iklan</h2>
-      <p>Ada penghitung kunjungan (Google Analytics) untuk melihat halaman yang dibuka. Tidak ada iklan. Jawaban tes tidak dikirim ke sana.</p>
+      <p>Kami pakai Google Analytics untuk menghitung kunjungan. Google Analytics memakai cookie untuk membedakan kunjungan dan mengirim ke Google halaman yang kamu buka, perkiraan lokasi, jenis perangkat dan browser, serta kejadian seperti mulai atau selesai tes, hasil yang keluar, tombol berbagi, dan klik ke tes lain. Jawaban tiap pertanyaan tidak dikirim. Kalau cookie diblokir atau kamu pakai <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">add-on penonaktifan Google Analytics</a>, tidak ada yang dikumpulkan.</p>
+      <p>Sekarang tidak ada iklan. Kalau nanti ada, halaman ini diubah dulu.</p>
       <h2>Yang menjalankan</h2>
       <p>MyMallow. Tidak ada kontak publik di situs ini.</p>
     </section>`,
@@ -694,13 +698,14 @@ export const copy = {
         main: `<section class="miss doc">
       <p class="stamp stamp--result">案内</p>
       <h1>プライバシー</h1>
-      <p>タロは MyMallow の娯楽サイト。アカウントはいらない。ここには、サイトが実際にやってることだけ書いた。2026年11月12日。</p>
+      <p>タロは MyMallow の娯楽サイト。アカウントはいらない。ここには、サイトが実際にやってることだけ書いた。2026年12月8日に更新。</p>
       <h2>保存</h2>
       <p>答えは結果ページを出すために、使ってるブラウザの中だけで計算する。サーバーには残さない。アカウントも作らない。</p>
       <h2>共有</h2>
       <p>結果を共有すると、タイトル、短い文、画像のアドレス、ページのアドレスが端末の共有シートに渡るか、リンクがコピーされる。タロはそのコピーを持たない。</p>
       <h2>アクセスと広告</h2>
-      <p>どのページが開かれたかを見るために Google Analytics を入れてある。広告はない。テストの答えはそこへ送らない。</p>
+      <p>アクセス集計に Google Analytics を使ってる。Cookie で訪問を見分けて、開いたページ、だいたいの地域、端末とブラウザの種類、それにテストの開始・完了、出た結果、共有ボタン、ほかのテストのクリックみたいな記録を Google に送る。質問ごとに選んだ答えは送らない。Cookie をブロックするか <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google アナリティクス オプトアウト アドオン</a>を使えば集められない。</p>
+      <p>今は広告はない。広告を入れるときは、先にこのページを書き直す。</p>
       <h2>運営</h2>
       <p>MyMallow。このサイトに公開の連絡先はない。</p>
     </section>`,
