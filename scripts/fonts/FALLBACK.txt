@@ -12,3 +12,15 @@ DroidSansFallback-subset.ttf
   Copyright 2006-2010 Google Corp.
   Licensed under the Apache License, Version 2.0.
   http://www.apache.org/licenses/LICENSE-2.0
+
+Regenerating the Han subset
+  npm run generate stops with "no font draws ..." when a quiz uses a Han character
+  the subset lacks. Rebuild it from the full Droid Sans Fallback (Apache 2.0, AOSP
+  frameworks/base data/fonts/DroidSansFallbackFull.ttf) with fonttools:
+
+    node scripts/fallback-chars.mjs > /tmp/han.txt
+    pyftsubset DroidSansFallbackFull.ttf --unicodes-file=<(tr ',' '\n' < /tmp/han.txt) \
+      --output-file=scripts/fonts/DroidSansFallback-subset.ttf \
+      --layout-features='' --no-hinting --desubroutinize
+
+  Poster file names hash the text, not the font, so existing PNGs keep their names.

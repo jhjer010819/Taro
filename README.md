@@ -19,6 +19,8 @@ npm run preview
 npm run check
 ```
 
+`npm run coverage`는 테스트별로 어느 언어에 있는지 표로 보여 준다. `npm run coverage -- --todo`는 빈칸이 있는 것만 보여 준다. 해외판 양산 계획은 [docs/overseas-plan.md](docs/overseas-plan.md)에 있다.
+
 `check`는 문항, 언어별 홈, 예전 주소의 이동 페이지, 결과 페이지의 noindex, 스토리 이미지, 관련 테스트가 고르게 붙는지 확인한다. 퀴즈 파일이 깨지면 그 파일 이름을 찍고 실패한다.
 
 ## 페이지

@@ -1,0 +1,96 @@
+{
+  "id": "snack-cup",
+  "kind": "worldcup",
+  "title": "K-Convenience Store Snack World Cup",
+  "emoji": "🏆",
+  "blurb": "Pick whichever pulls harder. Tonight's snack wins.",
+  "culture": "Korean convenience stores stay open all night and work like tiny food courts. There's a hot water tap for cup noodles, a microwave, and a counter by the window where people eat. Tuna kimbap, a fish cake bar, a can of beer and a bag of chips is a full late-night dinner, and roasted eggs sit by the register. Honey Butter Chips sold out across the country when they launched in 2014. Buldak noodles became the spicy challenge people film themselves losing.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 162400,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "kimbap",
+      "emoji": "🍙",
+      "name": "Tuna Kimbap",
+      "tease": "Rolled up, problem solved",
+      "title": "Tuna Kimbap Loyalist",
+      "meter": "The usual",
+      "summary": "You trust the ratio. Even next to the new release, you grab the usual.",
+      "comment": "You'll hear out a friend's pick. At the register it's still tuna."
+    },
+    {
+      "id": "ramyeon",
+      "emoji": "🍜",
+      "name": "Cup Ramyeon",
+      "tease": "Three minutes, the one exact thing today",
+      "title": "Lid Half Open",
+      "meter": "3 minutes is a promise",
+      "summary": "You pick food with an exact wait. Three minutes is a promise you can keep. In the steam, today gets sorted, roughly.",
+      "comment": "Soggy noodles mean the day ran late."
+    },
+    {
+      "id": "hotbar",
+      "emoji": "🧀",
+      "name": "Cheese Fish Cake Bar",
+      "tease": "A 30-second gamble",
+      "title": "Microwave Gambler",
+      "meter": "30-second bet",
+      "summary": "Too short and it's cold, too long and it's lava. You buy the edge on purpose. Spontaneous, but you watch the clock.",
+      "comment": "Just 30 more seconds is how you live. Sometimes it burns."
+    },
+    {
+      "id": "cone",
+      "emoji": "🍦",
+      "name": "Ice Cream Cone",
+      "tease": "Dessert replaces dinner",
+      "title": "Straight to the Freezer",
+      "meter": "Freezer first",
+      "summary": "Meal and dessert are one category. The freezer door opens and the debate is over. Cold clears your head.",
+      "comment": "Get this result in winter and you already knew."
+    },
+    {
+      "id": "beer",
+      "emoji": "🍺",
+      "name": "Canned Beer",
+      "tease": "One, because one is lonely",
+      "title": "One-Can Hesitator",
+      "meter": "Just the one",
+      "summary": "Half a second of pause at the register. Two worries tomorrow, zero wastes tonight. It's usually one. Peanuts come along.",
+      "comment": "Not drinking alone, just closing out the day alone. The apology to tomorrow is short."
+    },
+    {
+      "id": "chip",
+      "emoji": "🍯",
+      "name": "Honey Butter Chips",
+      "tease": "Sweet-salty, fingers go gold first",
+      "title": "Loudest Bag in the Room",
+      "meter": "Bag noise",
+      "summary": "Sweet and salty is the answer. You can't open a bag quietly. Fingertips still gold, you tell everyone how your day went.",
+      "comment": "Post this in the group chat and someone shows up with a bag."
+    },
+    {
+      "id": "egg",
+      "emoji": "🥚",
+      "name": "Two Roasted Eggs",
+      "tease": "Doesn't mistake hunger for feelings",
+      "title": "Reality Supplement",
+      "meter": "Actual nutrition",
+      "summary": "Among the flashy stuff, you grab eggs. You can tell hungry from sad. Salt is taste, not a show.",
+      "comment": "When a friend buys cup noodles, you hand them an egg. That's love."
+    },
+    {
+      "id": "buldak",
+      "emoji": "🌶️",
+      "name": "Buldak Noodles",
+      "tease": "Sends the day out through spice",
+      "title": "Spice Conqueror",
+      "meter": "Burn it off",
+      "summary": "Tears or not, the fork keeps going. Today's stress leaves as capsaicin. Water waits, out of pride.",
+      "comment": "Tomorrow morning you regret it a little. You'd still pick it again."
+    }
+  ]
+}

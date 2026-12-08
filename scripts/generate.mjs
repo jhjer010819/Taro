@@ -208,6 +208,26 @@ function loadFormat4(fontPath) {
 }
 
 const gmarketCoverage = loadFormat4(fontFile)
+const posterCoverage = new Set([
+  ...gmarketCoverage,
+  ...loadFormat4(latinFallbackFile),
+  ...loadFormat4(cjkFallbackFile),
+])
+
+// A glyph no font has turns into a box on the shared image. Stop the build instead,
+// and name the characters so the fallback subset can be regenerated
+// (scripts/fonts/FALLBACK.txt has the command).
+function assertDrawable(svg, file) {
+  const text = svg.replace(/<[^>]*>/g, "").replaceAll("&amp;", "&").replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&quot;", '"')
+  const missing = new Set()
+  for (const ch of text) {
+    if (/\s/.test(ch)) continue
+    if (!posterCoverage.has(ch.codePointAt(0))) missing.add(ch)
+  }
+  if (missing.size > 0) {
+    throw new Error(`${file}: no font draws ${[...missing].join("")} (regenerate scripts/fonts/DroidSansFallback-subset.ttf)`)
+  }
+}
 
 function needsFallback(svg) {
   for (const ch of svg) {
@@ -218,6 +238,7 @@ function needsFallback(svg) {
 }
 
 function renderPng(svg, file, width = 1200) {
+  assertDrawable(svg, file)
   const fontFiles = [fontFile]
   if (needsFallback(svg)) fontFiles.push(latinFallbackFile, cjkFallbackFile)
   const resvg = new Resvg(svg, {

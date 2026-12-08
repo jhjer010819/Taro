@@ -1,0 +1,90 @@
+{
+  "id": "fried-chicken",
+  "kind": "quiz",
+  "title": "Korean Fried Chicken Order",
+  "emoji": "🍗",
+  "blurb": "Plain or sauced. Half the answer is already on the menu.",
+  "culture": "Korean fried chicken is fried twice, so the skin stays loud. You order it plain, sticky sweet-hot yangnyeom, soy garlic, or half-and-half when nobody can decide. It is a delivery food: you order from your phone, and it comes with a little tub of pickled white radish cubes called chicken-mu. Chicken with beer has its own word, chimaek. On summer nights people get it delivered straight to a picnic mat by the Han River in Seoul.",
+  "tags": [
+    "food",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "You're at the menu.",
+      "a": "Plain fried. The usual.",
+      "b": "Half yangnyeom, half soy garlic. Indecision solved."
+    },
+    {
+      "q": "Bone-in or boneless.",
+      "a": "Bone-in. Gnawing is half the meal.",
+      "b": "Boneless. My hands stay clean."
+    },
+    {
+      "q": "The pickled radish cubes.",
+      "a": "One tub is plenty.",
+      "b": "Ask for extra. I drink the brine too."
+    },
+    {
+      "q": "What's in the glass.",
+      "a": "Cola. The chicken is the main act.",
+      "b": "Beer. That's chimaek, and it's a plan."
+    },
+    {
+      "q": "Two drumsticks in the box.",
+      "a": "Ask first, then split.",
+      "b": "Already on my plate."
+    },
+    {
+      "q": "Leftovers.",
+      "a": "Wrap it, fridge.",
+      "b": "Air fryer tomorrow morning. That's the sequel."
+    }
+  ],
+  "results": [
+    {
+      "id": "classic",
+      "min": 0,
+      "max": 1,
+      "title": "Plain Fried Purist",
+      "meter": "The usual",
+      "summary": "Almost every pick was the classic. Bone-in, one tub of radish, drumsticks get shared.",
+      "comment": "The chicken shop's easiest customer."
+    },
+    {
+      "id": "half",
+      "score": 2,
+      "title": "Half-and-Half Diplomat",
+      "meter": "A little greedy",
+      "summary": "Mostly classic, then one or two greedy calls. For you half-and-half isn't a menu item, it's a treaty.",
+      "comment": "You also decide who gets the drumsticks."
+    },
+    {
+      "id": "mood",
+      "score": 3,
+      "title": "Mood Orderer",
+      "meter": "Split down the middle",
+      "summary": "Three classic, three greedy. Tonight's order depends on how the day went.",
+      "comment": "Last one to put the menu down."
+    },
+    {
+      "id": "chimaek",
+      "score": 4,
+      "title": "Chimaek Crew",
+      "meter": "Beer is scheduled",
+      "summary": "Chicken isn't something you eat, it's something you do. Beer, extra radish, a drumstick claimed early.",
+      "comment": "There's a picnic mat in your trunk."
+    },
+    {
+      "id": "morning",
+      "min": 5,
+      "max": 6,
+      "title": "Next-Morning Air Fryer",
+      "meter": "Leftovers are the plan",
+      "summary": "Nearly every pick went greedy. Boneless, extra radish, first dibs, and the rest goes in the air fryer tomorrow.",
+      "comment": "You say cold chicken is better, and you mean it."
+    }
+  ]
+}

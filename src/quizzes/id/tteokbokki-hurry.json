@@ -1,0 +1,84 @@
+{
+  "id": "tteokbokki-hurry",
+  "kind": "quiz",
+  "title": "Pesanan Tteokbokki-mu",
+  "emoji": "🌶️",
+  "blurb": "Level pedas, topping, uap, panci, nasi goreng. Seberapa lama kamu bisa nunggu.",
+  "culture": "Tteokbokki adalah kue beras dalam saus gochujang yang manis-pedas. Di Korea, orang makan sambil berdiri di kedai pinggir jalan atau duduk di warung jajanan kecil, dan level pedas dipilih paling dulu. Keju, odeng (fish cake), dan mi ramyeon biasanya masuk ke panci yang sama. Datangnya masih terlalu panas buat disentuh. Banyak kedai lalu menggoreng nasi di sisa sausnya, dan sendok itulah suapan terakhir yang sebenarnya.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 106800,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Waktunya pilih level pedas.",
+      "a": "Level 1. Lidahku masih ada jadwal besok.",
+      "b": "Yang paling pedas. Sisa menunya nggak kubaca."
+    },
+    {
+      "q": "Topping. Keju, odeng, atau mi ramyeon.",
+      "a": "Kusebut satu-satu, kuatur mana yang meleleh duluan.",
+      "b": "Semua. Biar sumpit yang beresin."
+    },
+    {
+      "q": "Pancinya datang, masih mendidih.",
+      "a": "Kukipas pakai sumpit, lalu benar-benar nunggu.",
+      "b": "Tiup sekali, langsung masuk. Protes lidah nanti saja."
+    },
+    {
+      "q": "Piring, atau langsung dari panci?",
+      "a": "Piring. Aku datang buat lihat kejunya molor.",
+      "b": "Langsung dari panci. Piring buat orang yang punya waktu."
+    },
+    {
+      "q": "Sausnya sisa. Nasi goreng di panci yang sama?",
+      "a": "Nasi masuk, api sedang, tiap butir kebagian saus.",
+      "b": "Nasi baru jatuh ke panci, sendokku sudah jalan."
+    }
+  ],
+  "results": [
+    {
+      "id": "cool-down",
+      "score": 0,
+      "title": "Penghormat Uap",
+      "meter": "Sabar beneran",
+      "summary": "Level pedas, topping, nasi, semuanya urut. Kamu tunggu sampai dingin. Temanmu sudah selesai. Kamu masih di suapan pertama.",
+      "comment": "Nggak ada yang ikut nunggu bareng kamu."
+    },
+    {
+      "id": "one-bite",
+      "score": 1,
+      "title": "Satu Suapan Nekat",
+      "meter": "Hampir santai",
+      "summary": "Hampir semua bisa kamu tunggu. Lalu sekali saja sumpitmu jalan sendiri, dan suapan itu yang menang.",
+      "comment": "Satu suapan itu adalah seluruh hasilnya."
+    },
+    {
+      "id": "medium",
+      "min": 2,
+      "max": 3,
+      "title": "Panik Sedang",
+      "meter": "Agak liar",
+      "summary": "Kamu memang menunggu dingin. Sedikit. Kejunya belum molor, sumpitmu sudah masuk.",
+      "comment": "Sabarmu bertahan selama odengnya masih kenyal."
+    },
+    {
+      "id": "pot-first",
+      "score": 4,
+      "title": "Panci Duluan",
+      "meter": "Lumayan nggak sabar",
+      "summary": "Milihnya lebih lama daripada makannya. Besok bakal terasa.",
+      "comment": "Nasi gorengnya bukan rencana. Tanganmu saja yang jalan."
+    },
+    {
+      "id": "full-send",
+      "score": 5,
+      "title": "Gas Pol",
+      "meter": "Nol sabar",
+      "summary": "Level paling pedas, semua topping, langsung dari panci, sampai nasi goreng. Bagian nunggunya kamu lewati terus.",
+      "comment": "Tunggu dingin dulu bukan kalimat yang kamu dengar."
+    }
+  ]
+}
