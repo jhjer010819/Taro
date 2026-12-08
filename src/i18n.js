@@ -106,11 +106,17 @@ export const copy = {
         main: `<section class="miss doc">
       <p class="stamp stamp--result">안내</p>
       <h1>소개</h1>
-      <p>타로는 마이멜로(MyMallow)가 운영하는 심심풀이 사이트입니다. 짧은 퀴즈랑 월드컵으로 엉뚱한 결과가 나오고, 그 결과를 카카오톡으로 보낼 수 있습니다.</p>
-      <p>결과는 재미용입니다. 성격, 진로, 건강, 사람 관계를 판단하거나 맞히지 않습니다.</p>
+      <p>타로는 마이멜로(MyMallow)가 운영하는 심심풀이 테스트 사이트입니다. 점심 메뉴, 카톡 답장, 출근길 환승, 치킨 주문처럼 누구나 겪는 일상 장면으로 짧은 퀴즈와 이상형 월드컵을 만듭니다. 한 판에 1분 정도면 끝나고, 나온 결과는 이미지나 링크로 친구에게 보낼 수 있습니다.</p>
+      <h2>테스트는 이렇게 돌아갑니다</h2>
+      <p>퀴즈는 장면마다 두 가지 중 하나를 고르고, 고른 답을 세어 결과를 정합니다. 이상형 월드컵은 두 개씩 붙여서 더 끌리는 쪽을 남기는 토너먼트입니다. 계산은 모두 이용 중인 브라우저 안에서 끝나고, 답을 서버에 저장하지 않습니다. 회원가입도 없습니다.</p>
+      <h2>어떤 테스트가 있나요</h2>
+      <p>한국어 테스트는 회사, 인간관계, 음식, 돈, 여행처럼 생활에서 나온 소재를 다룹니다. 영어, 스페인어, 인도네시아어, 일본어 페이지에는 한국 음식, 여행지, 드라마와 K팝처럼 외국인이 궁금해하는 한국 문화를 소재로 한 테스트가 따로 있고, 테스트마다 배경 설명을 붙였습니다.</p>
+      <h2>결과는 재미용입니다</h2>
+      <p>결과는 웃자고 만든 것입니다. 성격, 진로, 건강, 투자, 사람 관계를 판단하거나 맞히지 않습니다. 기획과 검수는 마이멜로가 하고, 잘못된 내용이 보이면 알려 주시는 대로 고칩니다.</p>
       <h2>운영</h2>
-      <p>마이멜로 (MyMallow)</p>
-      <p>문의 연락처는 이 사이트에 따로 공개되어 있지 않습니다.</p>
+      <p>마이멜로 (MyMallow) · <a href="https://mymallow.cloud/" rel="noopener">mymallow.cloud</a></p>
+      <p>문의: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
+      <p>타로는 무료로 운영되며, 운영비를 위해 광고가 표시될 수 있습니다. 자세한 내용은 <a href="/ko/privacy.html">개인정보 처리방침</a>에 있습니다.</p>
     </section>`,
       },
       {
@@ -127,9 +133,10 @@ export const copy = {
       <p>결과 화면에서 공유를 누르면 결과 제목, 짧은 문구, 이미지 주소, 페이지 주소가 기기의 공유 기능으로 넘어가거나 링크가 복사됩니다. 카카오톡 공유가 연결되어 있으면 같은 내용이 카카오톡 공유로 전달될 수 있습니다. 타로가 그 내용을 따로 보관하지는 않습니다.</p>
       <h2>분석과 광고</h2>
       <p>방문 통계를 위해 Google Analytics를 씁니다. Google Analytics는 쿠키로 방문을 구분하고, 연 페이지, 대략적인 지역, 기기와 브라우저 종류, 그리고 테스트 시작·완료, 나온 결과, 공유 버튼, 다른 테스트 클릭 같은 이용 기록을 Google에 보냅니다. 문항마다 고른 답은 보내지 않습니다. 이 정보는 어떤 테스트가 읽히는지 보는 데만 씁니다. 브라우저에서 쿠키를 막거나 <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics 차단 부가기능</a>을 쓰면 수집되지 않습니다.</p>
-      <p>지금은 광고가 없습니다. 광고를 붙이게 되면 이 페이지를 먼저 고칩니다.</p>
+      <p>타로에는 Google AdSense 광고가 표시될 수 있습니다. Google을 포함한 제3자 광고 업체는 쿠키를 사용해, 이용자가 이 사이트나 다른 사이트를 방문한 기록을 바탕으로 광고를 보여 줍니다. Google은 광고 쿠키를 사용해 이용자가 이 사이트와 인터넷의 다른 사이트를 방문한 기록에 맞춰 광고를 게재합니다.</p>
+      <p>맞춤 광고는 <a href="https://adssettings.google.com/" rel="noopener">Google 광고 설정</a>에서 끌 수 있고, 제3자 업체의 맞춤 광고 쿠키는 <a href="https://www.aboutads.info/choices/" rel="noopener">www.aboutads.info</a>에서 끌 수 있습니다. Google이 이 정보를 어떻게 쓰는지는 <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google 파트너 사이트 데이터 사용 안내</a>에 나와 있습니다.</p>
       <h2>운영</h2>
-      <p>마이멜로 (MyMallow). 문의 연락처는 이 사이트에 따로 공개되어 있지 않습니다.</p>
+      <p>마이멜로 (MyMallow). 문의: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
     </section>`,
       },
       {
@@ -145,7 +152,7 @@ export const copy = {
       <h2>결과</h2>
       <p>결과는 언제든지 바뀌거나 내려갈 수 있습니다. 이 페이지는 법적 효력을 단정하는 계약서가 아니라, 사이트가 어떤 곳인지 알리는 안내입니다.</p>
       <h2>운영</h2>
-      <p>마이멜로 (MyMallow). 문의 연락처는 이 사이트에 따로 공개되어 있지 않습니다.</p>
+      <p>마이멜로 (MyMallow). 문의: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
     </section>`,
       },
     ],
@@ -254,11 +261,17 @@ export const copy = {
         main: `<section class="miss doc">
       <p class="stamp stamp--result">Note</p>
       <h1>About</h1>
-      <p>Taro is a just-for-fun site run by MyMallow. Short quizzes and goofy brackets hand you a ridiculous result you can drop in the group chat.</p>
-      <p>The results are entertainment. They do not judge your personality, your job, your health, or your relationships.</p>
+      <p>Taro is a just-for-fun quiz site run by MyMallow. Each test is built around an everyday moment, like ordering fried chicken, picking your favorite Korean side dish, or picking a K-drama boyfriend, and hands you a ridiculous result you can drop in the group chat. One round takes about a minute.</p>
+      <h2>How the tests work</h2>
+      <p>Quizzes ask you to pick one of two answers for each scene, then count your picks to land on a result. World Cups are brackets: two options face off and you keep the one you like more until one is left. Everything is calculated in your browser. Nothing is saved on a server and there is no sign-up.</p>
+      <h2>What you will find</h2>
+      <p>The English tests are about Korean culture for people outside Korea: food like ramyeon, tteokbokki and banchan, places to visit, K-dramas and K-pop. Every test comes with a short note on the real thing behind it, so you learn a little about Korea while you play.</p>
+      <h2>Results are for fun</h2>
+      <p>The results are entertainment. They do not judge your personality, your job, your health, or your relationships. MyMallow plans and reviews every test. If something is wrong, tell us and we will fix it.</p>
       <h2>Who runs this</h2>
-      <p>MyMallow</p>
-      <p>There is no public contact address on this site.</p>
+      <p>MyMallow · <a href="https://mymallow.cloud/" rel="noopener">mymallow.cloud</a></p>
+      <p>Contact: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
+      <p>Taro is free. It may show ads to cover running costs. Details are in the <a href="/en/privacy.html">privacy page</a>.</p>
     </section>`,
       },
       {
@@ -275,9 +288,10 @@ export const copy = {
       <p>When you share a result, the title, a short line, the image address, and the page address go to your device's share sheet, or the link is copied. If KakaoTalk sharing is connected, that same bundle can be handed to KakaoTalk. Taro does not keep a copy.</p>
       <h2>Analytics and ads</h2>
       <p>Taro uses Google Analytics for visit stats. It uses cookies to tell visits apart and sends Google the pages you open, your rough location, your device and browser type, and events such as starting or finishing a test, the result you got, share buttons and clicks on other tests. The answer you pick for each question is not sent. We only use this to see which tests get read. Blocking cookies or using the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out add-on</a> stops it.</p>
-      <p>There are no ads right now. If ads are added, this page changes first.</p>
+      <p>Taro may show ads through Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this site or other websites. Google’s use of advertising cookies lets it and its partners serve ads based on your visits to this site and other sites on the internet.</p>
+      <p>You can turn off personalized ads in <a href="https://adssettings.google.com/" rel="noopener">Google Ads Settings</a>, and opt out of third-party vendors’ cookies for personalized ads at <a href="https://www.aboutads.info/choices/" rel="noopener">www.aboutads.info</a>. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses data from partner sites</a>.</p>
       <h2>Who runs this</h2>
-      <p>MyMallow. There is no public contact address on this site.</p>
+      <p>MyMallow. Contact: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
     </section>`,
       },
       {
@@ -293,7 +307,7 @@ export const copy = {
       <h2>Results</h2>
       <p>Results can change or come down at any time. This page is a description of the site, not a contract that claims legal force.</p>
       <h2>Who runs this</h2>
-      <p>MyMallow. There is no public contact address on this site.</p>
+      <p>MyMallow. Contact: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
     </section>`,
       },
     ],
@@ -401,11 +415,17 @@ export const copy = {
         main: `<section class="miss doc">
       <p class="stamp stamp--result">Nota</p>
       <h1>Qué es esto</h1>
-      <p>Taro lo lleva MyMallow. Son tests cortos y eliminatorias tontas: te sale un resultado absurdo y lo puedes mandar al grupo.</p>
-      <p>El resultado es para reírse. No dice nada de tu personalidad, tu trabajo, tu salud ni tus relaciones.</p>
+      <p>Taro es un sitio de tests para matar el rato, de MyMallow. Cada test sale de un momento cotidiano, como pedir pollo frito coreano, elegir tu banchan favorito o elegir novio de K-drama, y te da un resultado absurdo para mandar al grupo. Una partida dura más o menos un minuto.</p>
+      <h2>Cómo funcionan</h2>
+      <p>En los tests eliges una de dos respuestas en cada escena y se cuentan tus elecciones para darte un resultado. Las eliminatorias enfrentan dos opciones y te quedas con la que más te gusta hasta que queda una. Todo se calcula en tu navegador. No se guarda nada en un servidor y no hace falta registrarse.</p>
+      <h2>Qué hay</h2>
+      <p>Los tests en español van de cultura coreana: comida como el ramyeon, el tteokbokki o el banchan, sitios para visitar, K-dramas y K-pop. Cada test trae una nota corta sobre lo que hay detrás, así aprendes algo de Corea mientras juegas.</p>
+      <h2>El resultado es para reírse</h2>
+      <p>No dice nada de tu personalidad, tu trabajo, tu salud ni tus relaciones. MyMallow planea y revisa cada test. Si ves algo mal, avísanos y lo arreglamos.</p>
       <h2>Quién lo lleva</h2>
-      <p>MyMallow</p>
-      <p>En el sitio no hay un contacto público.</p>
+      <p>MyMallow · <a href="https://mymallow.cloud/" rel="noopener">mymallow.cloud</a></p>
+      <p>Contacto: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
+      <p>Taro es gratis y puede mostrar anuncios para cubrir los gastos. Más detalles en <a href="/es/privacy.html">privacidad</a>.</p>
     </section>`,
       },
       {
@@ -422,9 +442,10 @@ export const copy = {
       <p>Si compartes un resultado, el título, una frase, la imagen y la dirección pasan a la hoja de compartir de tu dispositivo, o se copia el enlace. Taro no se queda una copia.</p>
       <h2>Visitas y anuncios</h2>
       <p>Usamos Google Analytics para contar visitas. Usa cookies para distinguir visitas y manda a Google las páginas que abres, tu zona aproximada, el tipo de dispositivo y navegador, y eventos como empezar o terminar un test, el resultado que te salió, los botones de compartir y los clics en otros tests. La respuesta de cada pregunta no se manda. Si bloqueas las cookies o usas el <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">complemento de inhabilitación de Google Analytics</a>, no se recoge nada.</p>
-      <p>Ahora no hay anuncios. Si se ponen, esta página cambia antes.</p>
+      <p>Taro puede mostrar anuncios de Google AdSense. Otros proveedores, incluido Google, usan cookies para mostrar anuncios según tus visitas anteriores a este sitio o a otros. Las cookies de publicidad permiten a Google y a sus socios mostrarte anuncios según tus visitas a este sitio y a otros sitios de internet.</p>
+      <p>Puedes desactivar los anuncios personalizados en la <a href="https://adssettings.google.com/" rel="noopener">configuración de anuncios de Google</a>, y las cookies de otros proveedores en <a href="https://www.aboutads.info/choices/" rel="noopener">www.aboutads.info</a>. Aquí se explica <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cómo usa Google los datos de los sitios asociados</a>.</p>
       <h2>Quién lo lleva</h2>
-      <p>MyMallow. En el sitio no hay un contacto público.</p>
+      <p>MyMallow. Contacto: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
     </section>`,
       },
       {
@@ -440,7 +461,7 @@ export const copy = {
       <h2>Resultados</h2>
       <p>Los resultados pueden cambiar o desaparecer cuando sea. Esta página describe el sitio. No es un contrato.</p>
       <h2>Quién lo lleva</h2>
-      <p>MyMallow. En el sitio no hay un contacto público.</p>
+      <p>MyMallow. Contacto: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
     </section>`,
       },
     ],
@@ -548,11 +569,17 @@ export const copy = {
         main: `<section class="miss doc">
       <p class="stamp stamp--result">Catatan</p>
       <h1>Tentang</h1>
-      <p>Taro dijalankan MyMallow. Tes pendek dan bagan iseng yang kasih hasil ngaco, siap dilempar ke grup.</p>
-      <p>Hasilnya hiburan. Tidak menilai kepribadian, kerjaan, kesehatan, atau hubunganmu.</p>
+      <p>Taro situs tes iseng dari MyMallow. Tiap tes diambil dari momen sehari-hari, kayak pesan ayam goreng Korea, milih banchan favorit, atau milih pacar ala K-drama, terus kasih hasil ngaco yang siap dilempar ke grup. Satu ronde kira-kira semenit.</p>
+      <h2>Cara kerjanya</h2>
+      <p>Di kuis, kamu pilih satu dari dua jawaban tiap adegan, lalu pilihanmu dihitung jadi hasil. Di World Cup, dua pilihan diadu dan kamu simpan yang paling kamu suka sampai tinggal satu. Semua dihitung di browsermu. Tidak ada yang disimpan di server dan tidak perlu daftar.</p>
+      <h2>Isinya apa</h2>
+      <p>Tes berbahasa Indonesia membahas budaya Korea: makanan seperti ramyeon, tteokbokki, dan banchan, tempat wisata, K-drama, dan K-pop. Tiap tes ada catatan singkat soal aslinya, jadi sambil main kamu juga kenal Korea sedikit.</p>
+      <h2>Hasilnya buat hiburan</h2>
+      <p>Tidak menilai kepribadian, kerjaan, kesehatan, atau hubunganmu. MyMallow merancang dan mengecek setiap tes. Kalau ada yang salah, kabari kami dan akan kami perbaiki.</p>
       <h2>Yang menjalankan</h2>
-      <p>MyMallow</p>
-      <p>Tidak ada kontak publik di situs ini.</p>
+      <p>MyMallow · <a href="https://mymallow.cloud/" rel="noopener">mymallow.cloud</a></p>
+      <p>Kontak: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
+      <p>Taro gratis dan bisa menampilkan iklan untuk biaya operasional. Detailnya ada di <a href="/id/privacy.html">halaman privasi</a>.</p>
     </section>`,
       },
       {
@@ -569,9 +596,10 @@ export const copy = {
       <p>Kalau kamu berbagi hasil, judul, kalimat pendek, alamat gambar, dan alamat halaman masuk ke lembar berbagi perangkatmu, atau tautannya disalin. Taro tidak menyimpan salinannya.</p>
       <h2>Kunjungan dan iklan</h2>
       <p>Kami pakai Google Analytics untuk menghitung kunjungan. Google Analytics memakai cookie untuk membedakan kunjungan dan mengirim ke Google halaman yang kamu buka, perkiraan lokasi, jenis perangkat dan browser, serta kejadian seperti mulai atau selesai tes, hasil yang keluar, tombol berbagi, dan klik ke tes lain. Jawaban tiap pertanyaan tidak dikirim. Kalau cookie diblokir atau kamu pakai <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">add-on penonaktifan Google Analytics</a>, tidak ada yang dikumpulkan.</p>
-      <p>Sekarang tidak ada iklan. Kalau nanti ada, halaman ini diubah dulu.</p>
+      <p>Taro bisa menampilkan iklan dari Google AdSense. Vendor pihak ketiga, termasuk Google, memakai cookie untuk menampilkan iklan berdasarkan kunjunganmu sebelumnya ke situs ini atau situs lain. Cookie iklan memungkinkan Google dan mitranya menampilkan iklan berdasarkan kunjunganmu ke situs ini dan situs lain di internet.</p>
+      <p>Iklan yang dipersonalisasi bisa dimatikan di <a href="https://adssettings.google.com/" rel="noopener">Setelan Iklan Google</a>, dan cookie vendor pihak ketiga bisa dimatikan di <a href="https://www.aboutads.info/choices/" rel="noopener">www.aboutads.info</a>. Lihat juga <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cara Google memakai data dari situs mitra</a>.</p>
       <h2>Yang menjalankan</h2>
-      <p>MyMallow. Tidak ada kontak publik di situs ini.</p>
+      <p>MyMallow. Kontak: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
     </section>`,
       },
       {
@@ -587,7 +615,7 @@ export const copy = {
       <h2>Hasil</h2>
       <p>Hasil bisa berubah atau diturunkan kapan saja. Halaman ini menjelaskan situs, bukan kontrak.</p>
       <h2>Yang menjalankan</h2>
-      <p>MyMallow. Tidak ada kontak publik di situs ini.</p>
+      <p>MyMallow. Kontak: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
     </section>`,
       },
     ],
@@ -694,11 +722,17 @@ export const copy = {
         main: `<section class="miss doc">
       <p class="stamp stamp--result">案内</p>
       <h1>このサイト</h1>
-      <p>タロは MyMallow がやってる暇つぶしサイトだよ。短いテストと対決で変な結果が出て、それをグループに投げられる。</p>
-      <p>結果はネタ。性格も仕事も健康も人間関係も、判定しない。</p>
+      <p>タロは MyMallow がやってる暇つぶしテストサイトだよ。韓国のチキンを頼むとき、好きなパンチャンを選ぶとき、韓ドラの彼氏を選ぶとき、みたいな日常の場面からテストを作ってて、変な結果をそのままグループに投げられる。1回だいたい1分。</p>
+      <h2>テストのしくみ</h2>
+      <p>クイズは場面ごとに2択から選んで、選んだ答えを数えて結果が決まる。ワールドカップは2つずつ対決させて、好きな方を残していくトーナメント。計算は全部ブラウザの中で終わって、サーバーには何も残らない。登録もいらない。</p>
+      <h2>どんなテストがある?</h2>
+      <p>日本語のテストは韓国カルチャーがテーマ。ラーメン、トッポッキ、パンチャンみたいな食べ物、旅行先、韓ドラ、K-POP。テストごとに元ネタの短い解説がついてるから、遊びながら韓国のことも少しわかる。</p>
+      <h2>結果はネタ</h2>
+      <p>性格も仕事も健康も人間関係も判定しない。テストは MyMallow が企画してチェックしてる。間違いを見つけたら教えてくれれば直すよ。</p>
       <h2>運営</h2>
-      <p>MyMallow</p>
-      <p>このサイトに公開の連絡先はない。</p>
+      <p>MyMallow · <a href="https://mymallow.cloud/" rel="noopener">mymallow.cloud</a></p>
+      <p>連絡先: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
+      <p>タロは無料。運営費のために広告が出ることがある。くわしくは<a href="/ja/privacy.html">プライバシー</a>へ。</p>
     </section>`,
       },
       {
@@ -715,9 +749,10 @@ export const copy = {
       <p>結果を共有すると、タイトル、短い文、画像のアドレス、ページのアドレスが端末の共有シートに渡るか、リンクがコピーされる。タロはそのコピーを持たない。</p>
       <h2>アクセスと広告</h2>
       <p>アクセス集計に Google Analytics を使ってる。Cookie で訪問を見分けて、開いたページ、だいたいの地域、端末とブラウザの種類、それにテストの開始・完了、出た結果、共有ボタン、ほかのテストのクリックみたいな記録を Google に送る。質問ごとに選んだ答えは送らない。Cookie をブロックするか <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google アナリティクス オプトアウト アドオン</a>を使えば集められない。</p>
-      <p>今は広告はない。広告を入れるときは、先にこのページを書き直す。</p>
+      <p>タロには Google AdSense の広告が表示されることがある。Google を含む第三者配信事業者は Cookie を使って、このサイトやほかのサイトへの過去の訪問に基づいた広告を出す。Google は広告 Cookie を使うことで、このサイトやインターネット上のほかのサイトへの訪問に基づいた広告を配信できる。</p>
+      <p>パーソナライズ広告は <a href="https://adssettings.google.com/" rel="noopener">Google 広告設定</a>でオフにできる。第三者配信事業者の Cookie は <a href="https://www.aboutads.info/choices/" rel="noopener">www.aboutads.info</a> でオフにできる。Google のデータの使い方は<a href="https://policies.google.com/technologies/partner-sites" rel="noopener">こちら</a>。</p>
       <h2>運営</h2>
-      <p>MyMallow。このサイトに公開の連絡先はない。</p>
+      <p>MyMallow。連絡先: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
     </section>`,
       },
       {
@@ -733,7 +768,7 @@ export const copy = {
       <h2>結果</h2>
       <p>結果はいつでも変わるか、降りる。このページはサイトの説明で、契約書ではない。</p>
       <h2>運営</h2>
-      <p>MyMallow。このサイトに公開の連絡先はない。</p>
+      <p>MyMallow。連絡先: <a href="mailto:contact@mymallow.cloud">contact@mymallow.cloud</a></p>
     </section>`,
       },
     ],

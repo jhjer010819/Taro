@@ -510,6 +510,7 @@ function shell({ locale, t, title, description, path, image, script, json, main,
 </script>${kakaoSdk}
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-adsense-account" content="ca-pub-5854572232694460" />
   <meta name="format-detection" content="telephone=no" />
   <meta name="theme-color" content="#ffe600" />
   <title>${esc(title)}</title>
@@ -956,6 +957,7 @@ write(
 </script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-adsense-account" content="ca-pub-5854572232694460" />
   <meta name="theme-color" content="#ffe600" />
   <title>Taro</title>
   <meta name="description" content="${esc(pickerDescription)}" />
