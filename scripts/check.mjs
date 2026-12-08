@@ -42,6 +42,11 @@ function pngSize(path) {
   return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20), bytes: buf.length }
 }
 
+// A KAKAO_JS_KEY build adds data-kakao-key to <html>, so allow attributes after lang.
+function hasLang(html, locale) {
+  return new RegExp(`<html lang="${locale.htmlLang}"[ >]`).test(html)
+}
+
 function homePath(locale) {
   return `${locale.prefix.replace(/^\//, "")}/index.html`
 }
@@ -132,7 +137,7 @@ for (const locale of locales) {
   const list = quizzesByLocale[locale.id]
   const homeFile = homePath(locale)
   const home = read(homeFile)
-  if (!home.includes(`<html lang="${locale.htmlLang}">`)) throw new Error(`${locale.id} home lang`)
+  if (!hasLang(home, locale)) throw new Error(`${locale.id} home lang`)
   if (!home.includes(`property="og:locale" content="${locale.ogLocale}"`)) throw new Error(`${locale.id} home og locale`)
   if (!home.includes(strings.client.toastLinkOk)) throw new Error(`${locale.id} home missing share copy`)
   if (!strings.homeIntro || !home.includes(strings.homeIntro)) throw new Error(`${locale.id} home missing intro`)
@@ -164,7 +169,7 @@ for (const locale of locales) {
     if (!home.includes(quizHref(quiz, locale.id))) throw new Error(`${locale.id} home missing link ${quiz.id}`)
     const playFile = quizHref(quiz, locale.id).slice(1)
     const play = read(playFile)
-    if (!play.includes(`<html lang="${locale.htmlLang}">`)) throw new Error(`${playFile} lang`)
+    if (!hasLang(play, locale)) throw new Error(`${playFile} lang`)
     if (!play.includes(strings.browse)) throw new Error(`${playFile} missing browse`)
     if (!play.includes("🏠")) throw new Error(`${playFile} missing home`)
     if (strings.unverified && !play.includes(strings.unverified)) throw new Error(`${playFile} missing unverified line`)
@@ -211,7 +216,7 @@ for (const locale of locales) {
       for (const needle of needles) {
         if (!html.includes(needle)) throw new Error(`${file} missing ${needle}`)
       }
-      if (!html.includes(`<html lang="${locale.htmlLang}">`)) throw new Error(`${file} lang`)
+      if (!hasLang(html, locale)) throw new Error(`${file} lang`)
       if (!html.includes(`property="og:locale" content="${locale.ogLocale}"`)) throw new Error(`${file} og locale`)
       if (!html.includes('name="robots" content="noindex, follow"')) throw new Error(`${file} missing noindex`)
       if (!html.includes('property="og:image"')) throw new Error(`${file} missing og image`)
