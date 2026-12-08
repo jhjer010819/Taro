@@ -207,12 +207,58 @@ if (resultPage) {
   resultPage.dataset.mode = own ? "own" : "friend"
 }
 
+// Save image. On phones, hand the PNG itself to the share sheet: its Save Image
+// action puts it straight into Photos / Gallery, and Instagram, KakaoTalk, LINE or
+// WhatsApp are one tap away. A plain download link lands in Files or Downloads
+// behind a confirm. Desktop browsers and anything without file sharing keep the link.
+const coarse = window.matchMedia?.("(pointer: coarse)").matches
+const storyFiles = new Map()
+
+function storyFile(link) {
+  if (!storyFiles.has(link)) {
+    // Fetched ahead of the tap: Safari only lets share() run straight from the tap,
+    // so the file has to be ready before the click arrives.
+    storyFiles.set(
+      link,
+      fetch(link.href)
+        .then((response) => (response.ok ? response.blob() : null))
+        .then((blob) => (blob ? new File([blob], link.getAttribute("download") || "taro.png", { type: "image/png" }) : null))
+        .catch(() => null),
+    )
+  }
+  return storyFiles.get(link)
+}
+
 for (const link of document.querySelectorAll("[data-story-save]")) {
-  link.addEventListener("click", () => {
-    track("story_save", {
-      id: resultPage?.dataset.quiz || "",
-      result: resultPage?.dataset.result || "",
+  const canShareFiles = coarse && typeof navigator.canShare === "function"
+  let file = null
+  if (canShareFiles) {
+    storyFile(link).then((ready) => {
+      if (ready && navigator.canShare({ files: [ready] })) file = ready
     })
+  }
+  link.addEventListener("click", async (event) => {
+    const base = { id: resultPage?.dataset.quiz || "", result: resultPage?.dataset.result || "" }
+    if (!file) {
+      track("story_save", { ...base, method: "download" })
+      return
+    }
+    event.preventDefault()
+    try {
+      // Files only: a title or text makes some apps drop the image, and iOS hides
+      // Save Image when the share carries anything but the file.
+      await navigator.share({ files: [file] })
+      track("story_save", { ...base, method: "share" })
+    } catch (error) {
+      if (error?.name === "AbortError") return
+      track("story_save", { ...base, method: "download" })
+      const fallback = document.createElement("a")
+      fallback.href = link.href
+      fallback.download = link.getAttribute("download") || ""
+      document.body.append(fallback)
+      fallback.click()
+      fallback.remove()
+    }
   })
 }
 
