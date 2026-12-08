@@ -71,6 +71,8 @@ export const tags = [
   { id: "people", label: "인간관계" },
   { id: "food", label: "음식" },
   { id: "work", label: "직장" },
+  { id: "screen", label: "드라마·K팝" },
+  { id: "travel", label: "여행" },
 ]
 
 const quizDir = join(dirname(fileURLToPath(import.meta.url)), "quizzes")

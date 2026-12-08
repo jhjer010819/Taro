@@ -1,0 +1,97 @@
+{
+  "id": "korea-trip",
+  "kind": "quiz",
+  "title": "Where to Go in Korea",
+  "emoji": "🧳",
+  "blurb": "Neon or sunrise. Your first stop picks itself.",
+  "culture": "Korea is small enough that the KTX high-speed train gets you from Seoul to Busan in about two and a half hours. Most first trips start in Seoul, but every city has its own thing. Busan has beaches inside the city. Jeonju has a whole neighborhood of traditional hanok houses. Gyeongju was the capital of the Silla kingdom for about a thousand years. Gangneung is known for its coffee street by the sea, and Jeju is a volcanic island a short flight south.",
+  "tags": [
+    "travel",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "First night. What's the plan.",
+      "a": "Neon, crowds, a street that never sleeps.",
+      "b": "Early night. I want the sunrise."
+    },
+    {
+      "q": "Pick a view.",
+      "a": "A skyline from a rooftop.",
+      "b": "Sea or mountain. No buildings."
+    },
+    {
+      "q": "How do you get around.",
+      "a": "Subway. Every line, every transfer.",
+      "b": "Rent a car, or just walk."
+    },
+    {
+      "q": "Food goal.",
+      "a": "Whatever has the longest line.",
+      "b": "One old place locals have eaten at for decades."
+    },
+    {
+      "q": "Shopping.",
+      "a": "Yes. Skincare, clothes, an extra suitcase.",
+      "b": "One souvenir. Done."
+    },
+    {
+      "q": "Ideal afternoon.",
+      "a": "Café hopping between photo spots.",
+      "b": "Doing nothing on a beach or a hill."
+    }
+  ],
+  "results": [
+    {
+      "id": "seoul",
+      "min": 0,
+      "max": 1,
+      "title": "Seoul",
+      "meter": "City mode",
+      "summary": "You want the city at full volume. Night markets, subway transfers, a café on every corner and shopping bags by day two.",
+      "comment": "Stay near Hongdae or Seongsu. Sleep is optional."
+    },
+    {
+      "id": "busan",
+      "score": 2,
+      "title": "Busan",
+      "meter": "City with a beach",
+      "summary": "Mostly city, with a need for sea air. Busan gives you both: beaches inside the city, a huge fish market and hillside villages painted in color.",
+      "comment": "Eat at the fish market, then walk it off on Haeundae Beach."
+    },
+    {
+      "id": "jeonju",
+      "score": 3,
+      "title": "Jeonju",
+      "meter": "Old streets, big meals",
+      "summary": "Half city, half slow. Jeonju has a whole village of tiled-roof hanok houses, and it takes its bibimbap very seriously.",
+      "comment": "Rent a hanbok for the photos. Order more side dishes than you need."
+    },
+    {
+      "id": "gyeongju",
+      "score": 4,
+      "title": "Gyeongju",
+      "meter": "Thousand-year walk",
+      "summary": "You lean slow. Gyeongju was a royal capital for about a thousand years, and you can bike between grassy royal tombs and old temples.",
+      "comment": "Rent a bike. Stay until the palace pond lights up at night."
+    },
+    {
+      "id": "gangneung",
+      "score": 5,
+      "title": "Gangneung",
+      "meter": "Coffee by the sea",
+      "summary": "Almost all slow. Gangneung has a coffee street along the beach and some of the best sunrises on the east coast.",
+      "comment": "Set an alarm for sunrise. Coffee after."
+    },
+    {
+      "id": "jeju",
+      "score": 6,
+      "title": "Jeju Island",
+      "meter": "Island time",
+      "summary": "Every pick went slow. Jeju is a volcanic island of black stone walls, small grassy hills called oreum and tangerines everywhere.",
+      "comment": "Rent a car, pick a quiet beach, do nothing on purpose."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "kpop-fan",
+  "kind": "quiz",
+  "title": "What Kind of K-Pop Fan Are You",
+  "emoji": "💜",
+  "blurb": "Comebacks, photocards, fan chants. How deep did you go.",
+  "culture": "K-pop fandoms run on their own rituals. A group's return with new music is called a comeback, and fans count down to it. Albums come with random photocards, so people buy several copies and trade the duplicates. At concerts, fans shout a fan chant, the members' names and set lines timed to each song, and wave an official lightstick that the venue can sync by color. On an idol's birthday, fans rent out cafés, decorate them and hand out free cup sleeves.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "A comeback is announced.",
+      "a": "Nice. I'll listen when it drops.",
+      "b": "Countdown on my lock screen. Theories already posted."
+    },
+    {
+      "q": "The album has random photocards.",
+      "a": "One album. Whoever I get, I get.",
+      "b": "Five albums. Trading list is ready."
+    },
+    {
+      "q": "Concert time. The fan chant.",
+      "a": "I clap and enjoy the show.",
+      "b": "Every name, every line, right on the beat."
+    },
+    {
+      "q": "Your lightstick.",
+      "a": "Don't own one. Phone flashlight works.",
+      "b": "Charged, synced, in a case, spare batteries."
+    },
+    {
+      "q": "Your favorite member's birthday.",
+      "a": "I post a happy birthday.",
+      "b": "Birthday café trip. I come home with a bag of cup sleeves."
+    },
+    {
+      "q": "Someone says it's just music.",
+      "a": "Fair. I let it go.",
+      "b": "I send them a forty-slide presentation."
+    }
+  ],
+  "results": [
+    {
+      "id": "casual",
+      "min": 0,
+      "max": 1,
+      "title": "Casual Listener",
+      "meter": "Shuffle mode",
+      "summary": "You like the songs and that's the end of it. No lightstick, no stress, just a playlist that keeps getting longer.",
+      "comment": "Go to one concert. That's how it starts."
+    },
+    {
+      "id": "fresh",
+      "score": 2,
+      "title": "Fresh Stan",
+      "meter": "Falling fast",
+      "summary": "Mostly casual, but one or two answers gave you away. You've learned every member's name and watched one variety clip too many.",
+      "comment": "The rabbit hole is deep. You're already halfway down."
+    },
+    {
+      "id": "collector",
+      "score": 3,
+      "title": "Photocard Collector",
+      "meter": "Binder full",
+      "summary": "Half casual, half all-in. Your binder has sleeves, your trades have rules and your wallet has opinions.",
+      "comment": "You know the exact market value of a small cardboard rectangle."
+    },
+    {
+      "id": "chant",
+      "score": 4,
+      "title": "Fan Chant Captain",
+      "meter": "Loudest section",
+      "summary": "Almost all-in. You know every fan chant, every cue and exactly when the lightsticks go up.",
+      "comment": "Your voice is gone the day after every concert."
+    },
+    {
+      "id": "pillar",
+      "min": 5,
+      "max": 6,
+      "title": "Fandom Pillar",
+      "meter": "Full devotion",
+      "summary": "Every pick went all-in. Birthday cafés, streaming goals, the forty-slide deck. The fandom runs on people like you.",
+      "comment": "You've traveled farther for a fan event than for a vacation."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "street-food-cup",
+  "kind": "worldcup",
+  "title": "Korean Street Food World Cup",
+  "emoji": "🏆",
+  "blurb": "Eight carts, one winner. Pick whichever you'd stop walking for.",
+  "culture": "Korean street food lives in carts and tents along busy streets and in markets like Myeongdong and Gwangjang Market in Seoul. Winter is peak season: hotteok and fish-shaped bungeoppang appear as soon as it gets cold. Fish cake stalls keep a pot of hot broth, and you sip it from a paper cup while you eat. At many stalls you count your own empty skewers when you pay.",
+  "tags": [
+    "food",
+    "travel"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "tteokbokki",
+      "emoji": "🌶️",
+      "name": "Tteokbokki",
+      "tease": "Rice cakes in red heat",
+      "title": "Red Sauce Regular",
+      "meter": "Sweet heat",
+      "summary": "You want the classic and you want it hot. Chewy, sticky, red sauce everywhere, and you are not sharing the last piece.",
+      "comment": "You'll dip anything in that sauce. Anything."
+    },
+    {
+      "id": "hotteok",
+      "emoji": "🥞",
+      "name": "Hotteok",
+      "tease": "Syrup that bites back",
+      "title": "Molten Center",
+      "meter": "Handle with care",
+      "summary": "Crispy outside, brown sugar lava inside. You know the first bite burns and you take it anyway.",
+      "comment": "A paper cup is the only thing between you and the syrup."
+    },
+    {
+      "id": "bungeoppang",
+      "emoji": "🐟",
+      "name": "Bungeoppang",
+      "tease": "Fish-shaped, red bean inside",
+      "title": "Head or Tail",
+      "meter": "Winter ritual",
+      "summary": "A fish-shaped pastry filled with sweet red bean, sold warm by the bag. You have a firm opinion on which end to eat first.",
+      "comment": "Head first means bold. Tail first means patient. Pick a side."
+    },
+    {
+      "id": "gyeranppang",
+      "emoji": "🥚",
+      "name": "Gyeranppang",
+      "tease": "A whole egg on a sweet bun",
+      "title": "Breakfast in a Bun",
+      "meter": "Quietly filling",
+      "summary": "Sweet bread with a whole egg baked on top. You pick the snack that's secretly a meal and walk off satisfied.",
+      "comment": "You eat it standing up, on the way to somewhere."
+    },
+    {
+      "id": "odeng",
+      "emoji": "🍢",
+      "name": "Fish Cake Skewer",
+      "tease": "Free broth in a paper cup",
+      "title": "Broth Sipper",
+      "meter": "Warm hands",
+      "summary": "Folded fish cake on a stick, soaking in hot broth. You stand by the pot, sip from a paper cup and count your skewers honestly.",
+      "comment": "The vendor trusts you to count your sticks. You do."
+    },
+    {
+      "id": "tornado",
+      "emoji": "🥔",
+      "name": "Tornado Potato",
+      "tease": "One potato, one long spiral",
+      "title": "Spiral Seeker",
+      "meter": "Photo first",
+      "summary": "A whole potato cut into one long spiral on a stick. Half snack, half photo prop, and you're there for both.",
+      "comment": "The seasoning powder always ends up on your sleeve."
+    },
+    {
+      "id": "sundae",
+      "emoji": "🌭",
+      "name": "Sundae",
+      "tease": "Korean blood sausage",
+      "title": "Brave Eater",
+      "meter": "No fear",
+      "summary": "Blood sausage stuffed with glass noodles, dipped in salt. You skip the safe options and order what the locals order.",
+      "comment": "You ask for the liver on the side."
+    },
+    {
+      "id": "dakkochi",
+      "emoji": "🍗",
+      "name": "Dakkochi",
+      "tease": "Grilled chicken, glazed",
+      "title": "Grill Smoke Follower",
+      "meter": "Follows the smell",
+      "summary": "Chicken and scallion on a skewer, grilled and brushed with sweet-spicy sauce. You found the stall by smell before you saw it.",
+      "comment": "One skewer is a warm-up."
+    }
+  ]
+}

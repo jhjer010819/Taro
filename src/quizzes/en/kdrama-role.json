@@ -1,0 +1,90 @@
+{
+  "id": "kdrama-role",
+  "kind": "quiz",
+  "title": "Your K-Drama Role",
+  "emoji": "🎬",
+  "blurb": "Rain, soju, a wrist grab. Which part were you cast in.",
+  "culture": "Korean dramas usually run about sixteen episodes and then end for good, so every scene has a job. Fans know the classic beats by heart: the umbrella that appears in the rain, the drunk piggyback ride home, the wrist grab in the middle of an argument, the slow zoom before a confession. Rich families run conglomerates called chaebol, and at least one mother offers an envelope of money to make her son's partner disappear. When a show goes completely over the top, Koreans call it makjang.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "It starts raining. No umbrella.",
+      "a": "Wait under the awning. It'll pass.",
+      "b": "Stand in it. Someone will come running with an umbrella."
+    },
+    {
+      "q": "Too much soju.",
+      "a": "Taxi home. Text the group when I'm in.",
+      "b": "Piggyback ride. Confession on the way."
+    },
+    {
+      "q": "Someone grabs your wrist mid-argument.",
+      "a": "Let go, please. We can talk.",
+      "b": "Stare back. Slow zoom. Three seconds of silence."
+    },
+    {
+      "q": "Bad news arrives.",
+      "a": "Sigh. Make a plan.",
+      "b": "The glass drops. It shatters in slow motion."
+    },
+    {
+      "q": "Your family doesn't approve.",
+      "a": "Talk it out over dinner.",
+      "b": "Rain, a big gate, and I kneel outside it."
+    },
+    {
+      "q": "Episode 16. The ending.",
+      "a": "A quiet wedding. Nobody cries.",
+      "b": "An airport, a two-year time skip, one look across a crosswalk."
+    }
+  ],
+  "results": [
+    {
+      "id": "best-friend",
+      "min": 0,
+      "max": 1,
+      "title": "The Loyal Best Friend",
+      "meter": "Background hero",
+      "summary": "You stayed calm every time. You're the one at the tent bar at 2am, listening, and you always know where the umbrella is.",
+      "comment": "Half the plot gets solved at your kitchen table."
+    },
+    {
+      "id": "second-lead",
+      "score": 2,
+      "title": "Second Lead Syndrome",
+      "meter": "Holds the umbrella",
+      "summary": "Mostly calm, with a flash or two of drama. You show up with the umbrella, the soup and the right words, and the camera still cuts to someone else.",
+      "comment": "Half the viewers are on your side. The writer isn't."
+    },
+    {
+      "id": "heir",
+      "score": 3,
+      "title": "The Chaebol Heir",
+      "meter": "Cold on the outside",
+      "summary": "Half calm, half drama. Ice at the office, soft in the rain. Only your secretary knows the real you.",
+      "comment": "You have never once paid for a meal yourself."
+    },
+    {
+      "id": "rival",
+      "score": 4,
+      "title": "The Rival With a Backstory",
+      "meter": "Plot twist",
+      "summary": "Drama almost every time. You're trouble in episode two and the saddest flashback in episode eleven.",
+      "comment": "Viewers hated you right up until they cried for you."
+    },
+    {
+      "id": "envelope-mom",
+      "min": 5,
+      "max": 6,
+      "title": "The Mother With the Envelope",
+      "meter": "Full makjang",
+      "summary": "Drama on every single pick. You slide an envelope across a café table and tell someone to take it and leave your son.",
+      "comment": "Makjang means over the top. You are the top."
+    }
+  ]
+}

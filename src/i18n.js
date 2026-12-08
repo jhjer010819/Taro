@@ -80,6 +80,8 @@ export const copy = {
       people: "인간관계",
       food: "음식",
       work: "직장",
+      screen: "드라마·K팝",
+      travel: "여행",
     },
     client: {
       kakaoTry: "나도 해보기",
@@ -226,6 +228,8 @@ export const copy = {
       people: "People",
       food: "Food",
       work: "Work",
+      screen: "K-Pop · Drama",
+      travel: "Travel",
     },
     client: {
       kakaoTry: "Try it too",
@@ -371,6 +375,8 @@ export const copy = {
       people: "Gente",
       food: "Comida",
       work: "Curro",
+      screen: "K-pop y dramas",
+      travel: "Viajes",
     },
     client: {
       kakaoTry: "Hazlo tú también",
@@ -516,6 +522,8 @@ export const copy = {
       people: "Orang",
       food: "Makanan",
       work: "Kerja",
+      screen: "K-Pop · Drama",
+      travel: "Jalan-jalan",
     },
     client: {
       kakaoTry: "Coba juga",
@@ -660,6 +668,8 @@ export const copy = {
       people: "人間関係",
       food: "ごはん",
       work: "仕事",
+      screen: "K-POP・ドラマ",
+      travel: "旅行",
     },
     client: {
       kakaoTry: "きみもやって",
