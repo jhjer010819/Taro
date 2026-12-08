@@ -125,18 +125,29 @@ function resultPosterLayout(lines) {
   return { size: 76, firstY: 286 }
 }
 
+// The quiz poster shows two blurb lines. A third line used to be dropped silently,
+// which cut sentences mid-word on the shared image, so stop the build instead.
+function posterBlurb(quiz, locale) {
+  const lines = wrapByWidth(quiz.blurb, lineMax(quiz.blurb, 24))
+  if (lines.length > 2) {
+    throw new Error(`${locale.id}/${quiz.id}: blurb needs ${lines.length} lines on the poster, max 2. Shorten it.`)
+  }
+  return lines
+}
+
 function fitCorner(text) {
   const max = isMostlyLatin(text) ? 22 : 32
   const all = chars(text)
   if (all.length <= max) return text
-  if (!String(text).includes(" ")) return all.slice(0, max).join("")
+  // Cut titles end in an ellipsis so the corner never reads as a finished phrase.
+  if (!String(text).includes(" ")) return `${all.slice(0, max - 1).join("")}…`
   let current = ""
   for (const word of String(text).split(" ")) {
     const next = current ? `${current} ${word}` : word
-    if ([...next].length > max) break
+    if ([...next].length > max - 1) break
     current = next
   }
-  return current || all.slice(0, max).join("")
+  return `${current || all.slice(0, max - 1).join("")}…`
 }
 
 function cornerFontSize(text) {
@@ -621,7 +632,7 @@ for (const locale of locales) {
         lines: quizLines,
         size: quizLayout.size,
         firstY: quizLayout.firstY,
-        blurbLines: wrapByWidth(quiz.blurb, lineMax(quiz.blurb, 24)).slice(0, 2),
+        blurbLines: posterBlurb(quiz, locale),
         blurbY: quizLayout.blurbY,
       }),
       posterName(locale, `quiz-${quiz.id}-${hash(quiz.title + quiz.blurb)}`),

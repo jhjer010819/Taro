@@ -1,0 +1,90 @@
+{
+  "id": "kbeauty-routine",
+  "kind": "quiz",
+  "title": "How Many Steps Is Your Skincare",
+  "emoji": "🧴",
+  "blurb": "Cleanser and done, or a ten-step night. Your K-beauty level.",
+  "culture": "Korean skincare is famous for its layered routines. A full routine can start with an oil cleanser and a foam cleanser, then toner, essence, serum, sheet mask, eye cream, moisturizer and sunscreen in the morning. Sheet masks are cheap and everywhere, and beauty stores in Seoul are a top stop for visitors. Most people do far fewer steps, and that's fine too.",
+  "tags": [
+    "bored",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Morning routine.",
+      "a": "Water, done.",
+      "b": "Toner, serum, moisturizer, sunscreen."
+    },
+    {
+      "q": "Sunscreen.",
+      "a": "When it's sunny.",
+      "b": "Every day, even indoors."
+    },
+    {
+      "q": "Sheet masks.",
+      "a": "Once in a while.",
+      "b": "I own a drawer of them."
+    },
+    {
+      "q": "Cleansing.",
+      "a": "One wash.",
+      "b": "Oil cleanser first, then foam."
+    },
+    {
+      "q": "Shopping in Seoul.",
+      "a": "A face mask for a souvenir.",
+      "b": "An extra suitcase for skincare."
+    },
+    {
+      "q": "Your bathroom shelf.",
+      "a": "Three bottles.",
+      "b": "A labeled system with seasons."
+    }
+  ],
+  "results": [
+    {
+      "id": "one",
+      "min": 0,
+      "max": 1,
+      "title": "One-Step Hero",
+      "meter": "Water and vibes",
+      "summary": "Water, maybe soap, and an unbothered face. You might have great genes. You might not have checked.",
+      "comment": "Steal one sheet mask from a friend. Just try it."
+    },
+    {
+      "id": "three",
+      "score": 2,
+      "title": "Three-Step Basic",
+      "meter": "Clean, moisturize, go",
+      "summary": "Mostly simple, one good habit. Cleanser, moisturizer and sunscreen when you remember.",
+      "comment": "Honestly, dermatologists would be proud."
+    },
+    {
+      "id": "five",
+      "score": 3,
+      "title": "Five-Step Regular",
+      "meter": "Sunscreen believer",
+      "summary": "Half simple, half serious. You have a toner, a serum and opinions about sunscreen texture.",
+      "comment": "You've recommended a product to a stranger. It worked."
+    },
+    {
+      "id": "seven",
+      "score": 4,
+      "title": "Seven-Step Devotee",
+      "meter": "Sheet mask Sundays",
+      "summary": "Almost all in. Double cleansing, essence, serum and a sheet mask drawer you're proud of.",
+      "comment": "You wear sunscreen in your apartment. Smart."
+    },
+    {
+      "id": "ten",
+      "min": 5,
+      "max": 6,
+      "title": "Ten-Step Master",
+      "meter": "The full ritual",
+      "summary": "Every pick went all in. You double cleanse, layer seven products and planned your Seoul trip around beauty stores.",
+      "comment": "Your skin has a schedule. Your skin is busy."
+    }
+  ]
+}

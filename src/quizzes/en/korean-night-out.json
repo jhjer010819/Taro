@@ -1,0 +1,90 @@
+{
+  "id": "korean-night-out",
+  "kind": "quiz",
+  "title": "Your Korean Night Out",
+  "emoji": "🎶",
+  "blurb": "Dinner, second round, karaoke. Where does it end.",
+  "culture": "A night out in Korea often moves in rounds, called cha. The first round is dinner, often barbecue with soju. The second round is a bar or a tent bar called pojangmacha. The third might be noraebang, a private karaoke room rented by the hour, with tambourines and a song book. Some nights end at a convenience store with ramyeon at 3am.",
+  "tags": [
+    "food",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Dinner is done.",
+      "a": "I head home happy.",
+      "b": "Second round. Obviously."
+    },
+    {
+      "q": "Pick a spot.",
+      "a": "A quiet bar with good snacks.",
+      "b": "A tent bar with plastic stools."
+    },
+    {
+      "q": "Karaoke room.",
+      "a": "I'll listen and clap.",
+      "b": "I pick the first song and the tambourine."
+    },
+    {
+      "q": "Your karaoke song.",
+      "a": "A soft ballad.",
+      "b": "A full idol dance number, choreography included."
+    },
+    {
+      "q": "It's 2am.",
+      "a": "Taxi. Bed.",
+      "b": "Convenience store ramyeon, then decide."
+    },
+    {
+      "q": "Next morning.",
+      "a": "I feel fine.",
+      "b": "Hangover soup. Haejang-guk."
+    }
+  ],
+  "results": [
+    {
+      "id": "firstround",
+      "min": 0,
+      "max": 1,
+      "title": "First Round and Home",
+      "meter": "Healthy legend",
+      "summary": "You enjoy dinner and leave while you're ahead. Your tomorrow is grateful.",
+      "comment": "You'll get a lot of photos from the third round in your group chat."
+    },
+    {
+      "id": "bar",
+      "score": 2,
+      "title": "Second Round Regular",
+      "meter": "Snacks and stories",
+      "summary": "Mostly calm, a little social. A cozy second round with snacks and good conversation, then home.",
+      "comment": "You give the best advice after one glass."
+    },
+    {
+      "id": "pocha",
+      "score": 3,
+      "title": "Tent Bar Philosopher",
+      "meter": "Plastic stool deep talk",
+      "summary": "Half calm, half night owl. Plastic stools, a hot pot, and conversations about the meaning of life at 1am.",
+      "comment": "You've made a new friend at the next table. Again."
+    },
+    {
+      "id": "karaoke",
+      "score": 4,
+      "title": "Karaoke Room Star",
+      "meter": "Tambourine in hand",
+      "summary": "Almost all in. You book the karaoke room, choose the first song and hit a note you can't explain.",
+      "comment": "You add an extra hour every single time."
+    },
+    {
+      "id": "allnight",
+      "min": 5,
+      "max": 6,
+      "title": "The All-Nighter",
+      "meter": "Until the sun rises",
+      "summary": "Every pick went all night. Dinner, tent bar, karaoke, ramyeon at 3am and hangover soup at sunrise.",
+      "comment": "Your legend grows with every round."
+    }
+  ]
+}

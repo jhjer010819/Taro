@@ -1,0 +1,91 @@
+{
+  "id": "kpop-trainee",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "Would You Survive as a K-Pop Trainee",
+  "emoji": "🏋️",
+  "blurb": "Monthly evaluations, dorm rules, 6am practice. How far do you get.",
+  "culture": "Most K-pop idols train for years before debut. Trainees live in company dorms, take singing, dance and language lessons, and face monthly evaluations where they can be cut. Phones and dating are often restricted. Survival audition shows turned this system into television, with trainees ranked every week and the public voting on who debuts.",
+  "tags": [
+    "screen",
+    "work"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "6am practice call.",
+      "a": "I'm up, but slowly.",
+      "b": "I've been warming up since five."
+    },
+    {
+      "q": "The diet plan.",
+      "a": "I follow it most days.",
+      "b": "Tracked to the gram."
+    },
+    {
+      "q": "Monthly evaluation.",
+      "a": "I hope for the best.",
+      "b": "I've rehearsed it two hundred times."
+    },
+    {
+      "q": "Your phone gets taken away.",
+      "a": "That's going to be hard.",
+      "b": "Good. Fewer distractions."
+    },
+    {
+      "q": "A teammate is struggling.",
+      "a": "I comfort them.",
+      "b": "We practice together until 3am."
+    },
+    {
+      "q": "Debut is a maybe, years away.",
+      "a": "I'd consider other options.",
+      "b": "I'm not leaving until I debut."
+    }
+  ],
+  "results": [
+    {
+      "id": "visitor",
+      "min": 0,
+      "max": 1,
+      "title": "Day-One Dropout",
+      "meter": "Missed my bed",
+      "summary": "You'd last about a day, and honestly that's healthy. Sleep, snacks and your phone matter to you.",
+      "comment": "You'd make an excellent fan, though."
+    },
+    {
+      "id": "week",
+      "score": 2,
+      "title": "Survived the First Month",
+      "meter": "Sore but proud",
+      "summary": "Mostly human, a little driven. You'd survive the first evaluation, then wonder why you agreed to this.",
+      "comment": "Your legs remember that month."
+    },
+    {
+      "id": "steady",
+      "score": 3,
+      "title": "Long-Term Trainee",
+      "meter": "Years in the dorm",
+      "summary": "Half normal, half machine. You'd stay for years, improve every month and quietly become everyone's favorite roommate.",
+      "comment": "Patience is your hidden position."
+    },
+    {
+      "id": "finalist",
+      "score": 4,
+      "title": "Survival Show Finalist",
+      "meter": "Ranked every week",
+      "summary": "Almost all in. You'd make it to the final round of an audition show and cry on stage when your name is called.",
+      "comment": "The editing gave you a villain arc. You didn't deserve it."
+    },
+    {
+      "id": "debut",
+      "min": 5,
+      "max": 6,
+      "title": "Debuted Center",
+      "meter": "Born for this",
+      "summary": "Every pick went all in. Five am, tracked meals, no phone, no complaints. You debut in the center position.",
+      "comment": "Your trainee photo will go viral one day. Prepare."
+    }
+  ]
+}

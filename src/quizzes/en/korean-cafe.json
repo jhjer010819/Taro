@@ -1,0 +1,90 @@
+{
+  "id": "korean-cafe",
+  "kind": "quiz",
+  "title": "Your Korean Café Order",
+  "emoji": "☕",
+  "blurb": "Iced americano in January. What you order says it all.",
+  "culture": "Korea has more coffee shops per person than almost anywhere, and many of them are themed: animal cafés, rooftop cafés, cafés in old hanok houses. Koreans drink iced americano all year, even in winter, and there's a joke phrase for it that means freezing to death for an iced americano. Dessert matters too, from shaved ice called bingsu to croffles and huge cakes.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "It's January, minus ten.",
+      "a": "Hot latte, please.",
+      "b": "Iced americano. Large."
+    },
+    {
+      "q": "Pick a café.",
+      "a": "A quiet corner café near home.",
+      "b": "A themed café I saw online."
+    },
+    {
+      "q": "Dessert.",
+      "a": "Nothing, just coffee.",
+      "b": "Bingsu big enough for four, for me."
+    },
+    {
+      "q": "How long do you stay.",
+      "a": "Thirty minutes.",
+      "b": "Four hours, laptop, three refills."
+    },
+    {
+      "q": "Photos.",
+      "a": "No, I just drink it.",
+      "b": "Twenty angles before the first sip."
+    },
+    {
+      "q": "Your loyalty card.",
+      "a": "I forget it.",
+      "b": "Stamped to the last box, twice."
+    }
+  ],
+  "results": [
+    {
+      "id": "latte",
+      "min": 0,
+      "max": 1,
+      "title": "Hot Latte",
+      "meter": "Warm and simple",
+      "summary": "You order what makes sense and drink it while it's warm. Low drama, good taste.",
+      "comment": "The barista has your order memorized. You're the easy one."
+    },
+    {
+      "id": "tea",
+      "score": 2,
+      "title": "Citron Tea",
+      "meter": "Cozy hour",
+      "summary": "Mostly calm with a sweet streak. Hot yuja tea, a slice of cake and an hour to yourself.",
+      "comment": "You always bring a book. You always read three pages."
+    },
+    {
+      "id": "croffle",
+      "score": 3,
+      "title": "Croffle Hunter",
+      "meter": "Dessert first",
+      "summary": "Half calm, half sweet tooth. You find the café with the best croffles and order two to share, then don't.",
+      "comment": "Your camera roll is mostly desserts."
+    },
+    {
+      "id": "bingsu",
+      "score": 4,
+      "title": "Bingsu Mountain",
+      "meter": "Dessert is the meal",
+      "summary": "Almost all in. A tower of shaved ice, condensed milk and red bean, for one person, in winter.",
+      "comment": "You call it a light snack. It isn't."
+    },
+    {
+      "id": "iced",
+      "min": 5,
+      "max": 6,
+      "title": "Iced Americano Forever",
+      "meter": "Even at minus ten",
+      "summary": "Every pick went extreme. Iced americano in a snowstorm, a themed café, four hours and twenty photos.",
+      "comment": "Koreans have a phrase for you. It means freezing for iced coffee."
+    }
+  ]
+}

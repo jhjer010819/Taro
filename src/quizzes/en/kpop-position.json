@@ -1,0 +1,91 @@
+{
+  "id": "kpop-position",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "Your K-Pop Group Position",
+  "emoji": "🎤",
+  "blurb": "Main vocal, main dancer, rapper, visual. Where do you stand.",
+  "culture": "K-pop groups give every member official positions, and fans know them by heart. The leader speaks for the group. The main vocal takes the high notes, the main dancer anchors the choreography, and the rapper handles the verses. The visual is the face of the group, and the maknae is the youngest member, spoiled and teased by everyone else.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Practice room, 2am.",
+      "a": "I make sure everyone gets home.",
+      "b": "I'm still running the same eight counts."
+    },
+    {
+      "q": "The camera finds you.",
+      "a": "Polite nod. Back to work.",
+      "b": "Wink. Instantly viral."
+    },
+    {
+      "q": "A song has a crazy high note.",
+      "a": "Give it to whoever is best.",
+      "b": "Give it to me. Now."
+    },
+    {
+      "q": "Interview time.",
+      "a": "I answer for the group.",
+      "b": "I say something chaotic and the hosts lose it."
+    },
+    {
+      "q": "Backstage snack.",
+      "a": "I share mine.",
+      "b": "I steal from the oldest member."
+    },
+    {
+      "q": "Your solo moment.",
+      "a": "A heartfelt thank you.",
+      "b": "A dance break nobody saw coming."
+    }
+  ],
+  "results": [
+    {
+      "id": "leader",
+      "min": 0,
+      "max": 1,
+      "title": "The Leader",
+      "meter": "Speaks for the team",
+      "summary": "Calm and responsible every time. You hold the team together, give the speeches and remember everyone's birthday.",
+      "comment": "Nobody knows how tired you are. You'd never say."
+    },
+    {
+      "id": "vocal",
+      "score": 2,
+      "title": "The Main Vocal",
+      "meter": "Hits the high note",
+      "summary": "Mostly steady with one big moment. You take the note that gives the whole stadium goosebumps.",
+      "comment": "Your warm-up routine has a warm-up routine."
+    },
+    {
+      "id": "rapper",
+      "score": 3,
+      "title": "The Rapper",
+      "meter": "Writes the verses",
+      "summary": "Half calm, half fire. You write your own lines and switch from soft to savage in eight bars.",
+      "comment": "Your notebook is full of lyrics and grocery lists."
+    },
+    {
+      "id": "dancer",
+      "score": 4,
+      "title": "The Main Dancer",
+      "meter": "Center of the formation",
+      "summary": "Bold almost every time. You fix everyone's angles, stay late in the practice room and own every dance break.",
+      "comment": "Your fancam has more views than the music video."
+    },
+    {
+      "id": "maknae",
+      "min": 5,
+      "max": 6,
+      "title": "The Maknae",
+      "meter": "Youngest, loudest",
+      "summary": "Every pick went chaotic. You're the youngest, you steal snacks, tease the leader and somehow everyone forgives you.",
+      "comment": "The older members pretend to be annoyed. They adore you."
+    }
+  ]
+}

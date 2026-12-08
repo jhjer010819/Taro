@@ -1,0 +1,96 @@
+{
+  "id": "banchan-cup",
+  "kind": "worldcup",
+  "title": "Korean Side Dish World Cup",
+  "emoji": "🏆",
+  "blurb": "Eight free side dishes. Which plate do you refill first.",
+  "culture": "Korean meals come with banchan, small side dishes that arrive free with the main dish and are usually refilled for free too. Kimchi is always there, but a table might also have rolled egg omelet, glass noodles, seasoned bean sprouts, braised potatoes and stir-fried fish cake. Many restaurants let you refill banchan yourself from a self-serve corner.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "kimchi",
+      "emoji": "🥬",
+      "name": "Kimchi",
+      "tease": "The one that's always there",
+      "title": "Kimchi Loyalist",
+      "meter": "Never skipped",
+      "summary": "Spicy, sour, crunchy, and on the table every single meal. You don't need novelty, you need the real thing.",
+      "comment": "You judge restaurants by their kimchi. Correctly."
+    },
+    {
+      "id": "gyeranmari",
+      "emoji": "🥚",
+      "name": "Rolled Egg Omelet",
+      "tease": "Gyeran-mari, soft layers",
+      "title": "Egg Roll Fan",
+      "meter": "Comfort first",
+      "summary": "Soft, rolled layers of egg, sometimes with vegetables inside. You pick the side dish everyone secretly fights over.",
+      "comment": "You always ask for a refill. Politely, quickly."
+    },
+    {
+      "id": "japchae",
+      "emoji": "🍜",
+      "name": "Japchae",
+      "tease": "Glass noodles, sweet and savory",
+      "title": "Party Plate",
+      "meter": "Festive mood",
+      "summary": "Chewy sweet potato noodles with vegetables and sesame. It's the dish of birthdays and holidays, and you want every meal to feel like one.",
+      "comment": "You'd eat it as a main. You have."
+    },
+    {
+      "id": "kongnamul",
+      "emoji": "🌱",
+      "name": "Seasoned Bean Sprouts",
+      "tease": "Kongnamul, quiet crunch",
+      "title": "Quiet Crunch",
+      "meter": "Fresh and light",
+      "summary": "Bean sprouts with sesame oil and garlic. You like the simple dish that makes everything else taste better.",
+      "comment": "You're the friend who makes the group better without trying."
+    },
+    {
+      "id": "gamja",
+      "emoji": "🥔",
+      "name": "Braised Potatoes",
+      "tease": "Gamja jorim, sweet soy",
+      "title": "Sweet Soy Soul",
+      "meter": "Comfort food",
+      "summary": "Small potatoes braised in sweet soy until glossy. You go for warm, sweet and familiar.",
+      "comment": "You eat them one by one. Slowly. Respectfully."
+    },
+    {
+      "id": "eomuk",
+      "emoji": "🍢",
+      "name": "Stir-Fried Fish Cake",
+      "tease": "Eomuk bokkeum, school lunch memory",
+      "title": "Lunchbox Nostalgia",
+      "meter": "Childhood flavor",
+      "summary": "Thin fish cake stir-fried in sweet soy or chili. It tastes like every Korean kid's packed lunch.",
+      "comment": "You'd trade anything for one more piece."
+    },
+    {
+      "id": "myeolchi",
+      "emoji": "🐟",
+      "name": "Stir-Fried Anchovies",
+      "tease": "Myeolchi bokkeum, tiny and crunchy",
+      "title": "Tiny But Mighty",
+      "meter": "Crunch and protein",
+      "summary": "Tiny dried anchovies glazed with sweet soy and nuts. You pick the bold one that first-timers skip.",
+      "comment": "You eat them with your chopsticks one at a time. Precision."
+    },
+    {
+      "id": "spinach",
+      "emoji": "🥗",
+      "name": "Seasoned Spinach",
+      "tease": "Sigeumchi namul, sesame green",
+      "title": "Green Balance",
+      "meter": "Healthy streak",
+      "summary": "Blanched spinach with sesame oil and garlic. You balance every heavy meal with something green.",
+      "comment": "Your parents would be proud."
+    }
+  ]
+}

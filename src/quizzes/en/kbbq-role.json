@@ -1,0 +1,90 @@
+{
+  "id": "kbbq-role",
+  "kind": "quiz",
+  "title": "Your Role at Korean BBQ",
+  "emoji": "🥩",
+  "blurb": "Tongs, scissors, lettuce wraps. What's your job at the grill.",
+  "culture": "At Korean barbecue the meat is grilled at the table, and everyone has a job. Someone holds the tongs and the scissors, because the meat is cut with kitchen scissors right on the grill. Side dishes called banchan come free and get refilled. People wrap the meat in lettuce with garlic and ssamjang sauce, and someone is always pouring soju for the table.",
+  "tags": [
+    "food",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "The meat hits the grill.",
+      "a": "I wait for someone else to flip it.",
+      "b": "The tongs are already in my hand."
+    },
+    {
+      "q": "Who cuts the meat.",
+      "a": "Whoever wants to.",
+      "b": "Me. With scissors. Precise strips."
+    },
+    {
+      "q": "Lettuce wraps.",
+      "a": "Small, neat, one bite.",
+      "b": "Meat, garlic, kimchi, rice, sauce. Huge."
+    },
+    {
+      "q": "Side dishes run out.",
+      "a": "I wait for the server.",
+      "b": "I've already pressed the call button."
+    },
+    {
+      "q": "Drinks.",
+      "a": "Water's fine.",
+      "b": "I'm pouring for the table, both hands."
+    },
+    {
+      "q": "The meal is almost done.",
+      "a": "I'm full.",
+      "b": "Fried rice on the grill. And another round of pork."
+    }
+  ],
+  "results": [
+    {
+      "id": "eater",
+      "min": 0,
+      "max": 1,
+      "title": "The Happy Eater",
+      "meter": "Just here to eat",
+      "summary": "You let others handle the fire and focus on eating. Your plate fills up magically and you say thank you every time.",
+      "comment": "The grill master likes feeding you. Win-win."
+    },
+    {
+      "id": "wrapper",
+      "score": 2,
+      "title": "The Lettuce Wrap Artist",
+      "meter": "Perfect ssam",
+      "summary": "Mostly calm with one passion: the perfect lettuce wrap. You build one for the person next to you without asking.",
+      "comment": "Your wraps have structural engineering."
+    },
+    {
+      "id": "refiller",
+      "score": 3,
+      "title": "The Banchan Manager",
+      "meter": "Side dishes under control",
+      "summary": "Half calm, half in charge. You track every side dish and press the call button before the kimchi plate is empty.",
+      "comment": "The servers know your face. They like you."
+    },
+    {
+      "id": "pourer",
+      "score": 4,
+      "title": "The Drink Pourer",
+      "meter": "Glasses never empty",
+      "summary": "Almost all action. You pour for everyone, keep the table loud and remember who wanted water.",
+      "comment": "You know the rule: pour for others, never yourself."
+    },
+    {
+      "id": "master",
+      "min": 5,
+      "max": 6,
+      "title": "The Grill Master",
+      "meter": "Tongs and scissors",
+      "summary": "Every pick went full control. Tongs in one hand, scissors in the other. Nobody touches the meat but you.",
+      "comment": "You've never eaten a hot piece yourself. Hero."
+    }
+  ]
+}

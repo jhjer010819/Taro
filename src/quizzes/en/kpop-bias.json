@@ -1,0 +1,91 @@
+{
+  "id": "kpop-bias",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "Your K-Pop Bias Type",
+  "emoji": "💖",
+  "blurb": "The leader, the maknae, the funny one. Who gets you.",
+  "culture": "In K-pop, your bias is your favorite member, and your bias wrecker is the member who keeps tempting you to switch. Fans learn every member's personality through variety shows and live streams, not just the music. Some fall for the dependable leader, some for the chaotic youngest member, and some for the quiet one who turns out to be the funniest.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "What catches your eye first.",
+      "a": "A kind gesture to a fan.",
+      "b": "A stage performance that ends me."
+    },
+    {
+      "q": "Pick a personality.",
+      "a": "Responsible and warm.",
+      "b": "Unpredictable and loud."
+    },
+    {
+      "q": "Live stream energy.",
+      "a": "Calm talk, good advice.",
+      "b": "Chaos. Something falls over."
+    },
+    {
+      "q": "Their best feature.",
+      "a": "Their voice.",
+      "b": "Their stage presence."
+    },
+    {
+      "q": "A variety show moment.",
+      "a": "Helping a member quietly.",
+      "b": "Winning a game by cheating openly."
+    },
+    {
+      "q": "Do you have a bias wrecker.",
+      "a": "No, I'm loyal.",
+      "b": "I have four and they all know it."
+    }
+  ],
+  "results": [
+    {
+      "id": "leader",
+      "min": 0,
+      "max": 1,
+      "title": "The Dependable Leader",
+      "meter": "Safe hands",
+      "summary": "You fall for kindness. The member who checks everyone is fed, gives the speeches and remembers fan names.",
+      "comment": "Your bias would worry about you. In a nice way."
+    },
+    {
+      "id": "vocal",
+      "score": 2,
+      "title": "The Soft Vocalist",
+      "meter": "One note and done",
+      "summary": "Mostly calm, a little swept away. A voice that makes you stop scrolling, and a shy smile after the high note.",
+      "comment": "You have their live clips saved offline. For emergencies."
+    },
+    {
+      "id": "quiet",
+      "score": 3,
+      "title": "The Quiet Funny One",
+      "meter": "Secretly hilarious",
+      "summary": "Half calm, half chaos. They barely talk, then say one line that makes the whole group collapse.",
+      "comment": "You laugh at their jokes before they finish them."
+    },
+    {
+      "id": "performer",
+      "score": 4,
+      "title": "The Stage Monster",
+      "meter": "Different person on stage",
+      "summary": "Almost all intensity. Shy off stage, unstoppable on it. You fell during a dance break and never got up.",
+      "comment": "You have watched one fancam over a hundred times."
+    },
+    {
+      "id": "maknae",
+      "min": 5,
+      "max": 6,
+      "title": "The Chaotic Maknae",
+      "meter": "Bias wrecker champion",
+      "summary": "Every pick went chaotic. You love the youngest, loudest, most chaotic member, and your bias list changes weekly.",
+      "comment": "Loyalty is a concept. You are a fan of concepts."
+    }
+  ]
+}

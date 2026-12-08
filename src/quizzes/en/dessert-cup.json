@@ -1,0 +1,96 @@
+{
+  "id": "dessert-cup",
+  "kind": "worldcup",
+  "title": "Korean Dessert World Cup",
+  "emoji": "🏆",
+  "blurb": "Eight sweets, one winner. Pick the one you'd queue for.",
+  "culture": "Korean desserts range from old palace sweets to things that went viral last summer. Bingsu is a mountain of shaved milk ice with toppings. Yakgwa is a honey cookie that goes back centuries. Dalgona is a pressed sugar candy that kids used to cut shapes out of. Cafés keep inventing new ones, and lines form outside for whatever is trending that month.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "bingsu",
+      "emoji": "🍧",
+      "name": "Bingsu",
+      "tease": "Shaved ice mountain",
+      "title": "Bingsu Summit",
+      "meter": "Built to share",
+      "summary": "Fluffy milk ice piled high with red bean, fruit or injeolmi powder. You pick the dessert that needs four spoons and finish it with one.",
+      "comment": "You'll say we should share. You won't."
+    },
+    {
+      "id": "dalgona",
+      "emoji": "🍬",
+      "name": "Dalgona",
+      "tease": "Sugar candy with a shape",
+      "title": "Steady Hands",
+      "meter": "Don't crack it",
+      "summary": "A thin disc of melted sugar and baking soda, stamped with a shape. You like the dessert that's also a test of nerves.",
+      "comment": "You've broken the star shape. You tried again."
+    },
+    {
+      "id": "yakgwa",
+      "emoji": "🍪",
+      "name": "Yakgwa",
+      "tease": "Honey cookie, centuries old",
+      "title": "Old Soul",
+      "meter": "Classic taste",
+      "summary": "A flower-shaped cookie soaked in honey and ginger. You pick the traditional sweet that your grandmother would approve of.",
+      "comment": "Trends come and go. Yakgwa stays."
+    },
+    {
+      "id": "hotteok",
+      "emoji": "🥞",
+      "name": "Hotteok",
+      "tease": "Syrup that bites back",
+      "title": "Molten Center",
+      "meter": "Handle with care",
+      "summary": "A chewy pancake filled with brown sugar and seeds. You know it's lava inside and you go in anyway.",
+      "comment": "Hold it in the paper cup. Learn from others."
+    },
+    {
+      "id": "honeybread",
+      "emoji": "🍞",
+      "name": "Honey Bread",
+      "tease": "A toasted loaf, ice cream on top",
+      "title": "Café Royalty",
+      "meter": "Go big",
+      "summary": "A whole loaf of thick toast, buttered, honeyed and topped with ice cream and whipped cream. You order the dessert that arrives like a monument.",
+      "comment": "Cutlery for one. Calories for four."
+    },
+    {
+      "id": "croffle",
+      "emoji": "🥐",
+      "name": "Croffle",
+      "tease": "Croissant pressed in a waffle iron",
+      "title": "Trend Hunter",
+      "meter": "Crispy layers",
+      "summary": "Croissant dough crushed into a waffle iron until it's caramel crisp. You find the café everyone's posting about before they post it.",
+      "comment": "You knew about it first. You'll mention that."
+    },
+    {
+      "id": "injeolmi",
+      "emoji": "🍡",
+      "name": "Injeolmi",
+      "tease": "Rice cake in roasted soybean powder",
+      "title": "Chewy Purist",
+      "meter": "Nutty and soft",
+      "summary": "Soft rice cake rolled in roasted soybean powder. You like quiet, nutty sweetness and a little powder on your sleeve.",
+      "comment": "Don't sneeze. The powder goes everywhere."
+    },
+    {
+      "id": "fishicecream",
+      "emoji": "🐟",
+      "name": "Fish-Shaped Ice Cream",
+      "tease": "Wafer fish, ice cream inside",
+      "title": "Freezer Aisle Kid",
+      "meter": "Cold and crunchy",
+      "summary": "Ice cream and red bean inside a fish-shaped wafer from the convenience store freezer. You pick the cheap joy that never fails.",
+      "comment": "Head or tail first. You have a rule."
+    }
+  ]
+}

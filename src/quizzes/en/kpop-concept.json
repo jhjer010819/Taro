@@ -1,0 +1,91 @@
+{
+  "id": "kpop-concept",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "Your Idol Debut Concept",
+  "emoji": "✨",
+  "blurb": "Girl crush, dreamy, dark or retro. What would your debut be.",
+  "culture": "Every K-pop comeback has a concept: a look, a story and a sound that ties the music video, outfits and photos together. Some groups debut fresh and cute, then switch to dark or powerful later. Fans give concepts names like girl crush, dreamy, retro, and teen crush, and the album photos are planned as carefully as the songs.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Pick a color palette.",
+      "a": "Pastels.",
+      "b": "Black and red."
+    },
+    {
+      "q": "Music video setting.",
+      "a": "A school, a field of flowers.",
+      "b": "A burning building at night."
+    },
+    {
+      "q": "Your stage outfit.",
+      "a": "Matching sweaters.",
+      "b": "Leather, chains, boots."
+    },
+    {
+      "q": "The choreography.",
+      "a": "Cute point move everyone can copy.",
+      "b": "Hard-hitting, synced to the beat drops."
+    },
+    {
+      "q": "Your vibe on camera.",
+      "a": "Big smile.",
+      "b": "Unbroken eye contact."
+    },
+    {
+      "q": "The album title.",
+      "a": "Spring Diary.",
+      "b": "Villain Era."
+    }
+  ],
+  "results": [
+    {
+      "id": "fresh",
+      "min": 0,
+      "max": 1,
+      "title": "Fresh and Cute",
+      "meter": "Spring diary",
+      "summary": "Pastel, bright and impossible to dislike. Your debut has school uniforms, flower fields and a point move every kid copies.",
+      "comment": "Your fans are called something adorable."
+    },
+    {
+      "id": "dreamy",
+      "score": 2,
+      "title": "Dreamy",
+      "meter": "Soft focus",
+      "summary": "Mostly soft with a little mystery. Clouds, glitter and a song that sounds like falling asleep happy.",
+      "comment": "Your music videos have lore. Fans are still decoding it."
+    },
+    {
+      "id": "retro",
+      "score": 3,
+      "title": "Retro",
+      "meter": "Cassette tapes",
+      "summary": "Half sweet, half bold. Vintage cars, disco lights and a synth line that sounds like a decade you weren't born in.",
+      "comment": "Your merch includes an actual cassette."
+    },
+    {
+      "id": "crush",
+      "score": 4,
+      "title": "Girl Crush",
+      "meter": "Confident, untouchable",
+      "summary": "Almost all bold. Strong choreography, sharp outfits and lyrics about not needing anyone.",
+      "comment": "Your eye contact through the camera could cause legal issues."
+    },
+    {
+      "id": "dark",
+      "min": 5,
+      "max": 6,
+      "title": "Dark Concept",
+      "meter": "Villain era",
+      "summary": "Every pick went dark. Fire, chains, an album named after a villain and a stage with real flames.",
+      "comment": "The music video has a content warning. It's a compliment."
+    }
+  ]
+}

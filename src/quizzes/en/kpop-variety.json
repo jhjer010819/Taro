@@ -1,0 +1,91 @@
+{
+  "id": "kpop-variety",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "Your Role on a K-Pop Variety Show",
+  "emoji": "🎮",
+  "blurb": "The competitive one, the sleepy one, the one who cheats.",
+  "culture": "K-pop idols spend a lot of time on variety shows and their own web series: games, cooking challenges, travel episodes and penalty missions. Fans watch to see members' real personalities, and edited clips spread online with captions, sound effects and big on-screen text. Some idols became famous for their variety skills more than their music.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "The game starts.",
+      "a": "I read the rules first.",
+      "b": "I've already broken a rule."
+    },
+    {
+      "q": "Penalty mission.",
+      "a": "I accept it with dignity.",
+      "b": "I negotiate, bargain, then run."
+    },
+    {
+      "q": "Cooking challenge.",
+      "a": "I follow the recipe.",
+      "b": "Something is on fire. It's fine."
+    },
+    {
+      "q": "Your team loses.",
+      "a": "Good game, everyone.",
+      "b": "I demand a rematch on camera."
+    },
+    {
+      "q": "Camera on you, nothing to do.",
+      "a": "I fall asleep.",
+      "b": "I start an unscripted dance."
+    },
+    {
+      "q": "The editors give you a caption.",
+      "a": "The Gentle One.",
+      "b": "Chaos Agent."
+    }
+  ],
+  "results": [
+    {
+      "id": "sleepy",
+      "min": 0,
+      "max": 1,
+      "title": "The Sleepy One",
+      "meter": "Napping in the corner",
+      "summary": "You stay calm, cooperate and somehow fall asleep in every episode. The editors added a snoring sound effect.",
+      "comment": "Fans made a compilation. It's oddly relaxing."
+    },
+    {
+      "id": "mom",
+      "score": 2,
+      "title": "The Group Mom",
+      "meter": "Snacks for everyone",
+      "summary": "Mostly calm, always caring. You bring snacks, fix the rules and stop the youngest from eating the prop food.",
+      "comment": "The cameraman also gets a snack."
+    },
+    {
+      "id": "chef",
+      "score": 3,
+      "title": "The Disaster Chef",
+      "meter": "Kitchen on fire",
+      "summary": "Half calm, half disaster. You tried a cooking challenge and the fire alarm got its own caption.",
+      "comment": "You said it tastes fine. Nobody believed you."
+    },
+    {
+      "id": "competitor",
+      "score": 4,
+      "title": "The Sore Loser",
+      "meter": "Rematch, now",
+      "summary": "Almost all intensity. You take every game seriously, accuse others of cheating and demand a replay.",
+      "comment": "The clip of your reaction has more views than the song."
+    },
+    {
+      "id": "chaos",
+      "min": 5,
+      "max": 6,
+      "title": "The Chaos Agent",
+      "meter": "Breaks every rule",
+      "summary": "Every pick went chaotic. You break the game, bribe the crew and dance when nobody asked. The show became famous because of you.",
+      "comment": "The producers have a meeting about you every week."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "seoul-neighborhood",
+  "kind": "quiz",
+  "title": "Which Seoul Neighborhood Are You",
+  "emoji": "🏙️",
+  "blurb": "Hongdae, Gangnam, Seongsu, Bukchon. Where would you live.",
+  "culture": "Seoul has neighborhoods with very different personalities. Hongdae is the university area with street performers, clubs and indie shops. Gangnam is glossy, busy and full of offices and beauty clinics. Seongsu turned old factories into cafés and pop-up stores. Itaewon is international, Myeongdong is the shopping street every tourist walks, and Bukchon keeps old hanok houses on quiet hill streets.",
+  "tags": [
+    "travel",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Saturday afternoon.",
+      "a": "A quiet walk and a museum.",
+      "b": "Street performers and a crowd."
+    },
+    {
+      "q": "Pick a café.",
+      "a": "A tiny one in an old house.",
+      "b": "A converted factory with a line outside."
+    },
+    {
+      "q": "Your style.",
+      "a": "Classic and simple.",
+      "b": "Whatever's new this week."
+    },
+    {
+      "q": "Night plans.",
+      "a": "Home by eleven.",
+      "b": "A club, then food at 4am."
+    },
+    {
+      "q": "Shopping.",
+      "a": "One good thing that lasts.",
+      "b": "Pop-up stores, limited drops."
+    },
+    {
+      "q": "Your ideal apartment.",
+      "a": "Quiet street, old trees.",
+      "b": "Glass tower, city view, 30th floor."
+    }
+  ],
+  "results": [
+    {
+      "id": "bukchon",
+      "min": 0,
+      "max": 1,
+      "title": "Bukchon",
+      "meter": "Old hanok calm",
+      "summary": "You want quiet hills, tiled roofs and a tea house with no music. Seoul's history is your neighbor.",
+      "comment": "Tourists will photograph your front door. Smile."
+    },
+    {
+      "id": "myeongdong",
+      "score": 2,
+      "title": "Myeongdong",
+      "meter": "Classic Seoul",
+      "summary": "Mostly calm with a shopping streak. Street food carts, skincare stores and the Seoul everyone pictures first.",
+      "comment": "You know which street stall has the best egg bread."
+    },
+    {
+      "id": "seongsu",
+      "score": 3,
+      "title": "Seongsu",
+      "meter": "Factory cafés",
+      "summary": "Half calm, half trend. Old factories turned into cafés, pop-up stores and design shops you visit every weekend.",
+      "comment": "You've waited an hour for a pop-up. It was worth it."
+    },
+    {
+      "id": "hongdae",
+      "score": 4,
+      "title": "Hongdae",
+      "meter": "Street music and late nights",
+      "summary": "Almost all energy. Buskers, indie shops, clubs and street food until the morning trains start.",
+      "comment": "You've danced with strangers in the street. Twice."
+    },
+    {
+      "id": "gangnam",
+      "min": 5,
+      "max": 6,
+      "title": "Gangnam",
+      "meter": "Glass towers and nightlife",
+      "summary": "Every pick went big. Glass towers, rooftop bars, the newest everything and a city view from the 30th floor.",
+      "comment": "Yes, you know the song. Everyone asks."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "jjimjilbang",
+  "kind": "quiz",
+  "title": "Your Jjimjilbang Survival Type",
+  "emoji": "🧖",
+  "blurb": "Sauna rooms, towel hats, baked eggs. How you do the bathhouse.",
+  "culture": "A jjimjilbang is a Korean bathhouse and sauna that's open late or around the clock. You get a matching T-shirt and shorts, then move between hot rooms, cold rooms and a big shared hall where people nap on the floor. Snacks are part of the ritual: baked eggs and a sweet rice drink called sikhye. Towels get folded into little hats with two rolled ears, made famous by K-dramas.",
+  "tags": [
+    "travel",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Pick a room.",
+      "a": "The warm one. Moderate.",
+      "b": "The hottest room. Stay till I can't."
+    },
+    {
+      "q": "The towel.",
+      "a": "Around my neck.",
+      "b": "Folded into the lamb hat, ears included."
+    },
+    {
+      "q": "Snacks.",
+      "a": "Water, please.",
+      "b": "Baked eggs, cracked on my forehead, and sikhye."
+    },
+    {
+      "q": "Sleeping on the floor.",
+      "a": "Only if I must.",
+      "b": "I've claimed a spot and a wooden pillow."
+    },
+    {
+      "q": "How long.",
+      "a": "An hour.",
+      "b": "I came Friday night. It's Saturday afternoon."
+    },
+    {
+      "q": "Cold plunge pool.",
+      "a": "I'll skip.",
+      "b": "Straight in, from the hottest room."
+    }
+  ],
+  "results": [
+    {
+      "id": "visitor",
+      "min": 0,
+      "max": 1,
+      "title": "The Polite Visitor",
+      "meter": "Warm, not hot",
+      "summary": "You try it calmly, stay in the warm rooms and leave relaxed and dry. A respectable first visit.",
+      "comment": "Next time, try the egg. Trust the process."
+    },
+    {
+      "id": "napper",
+      "score": 2,
+      "title": "The Floor Napper",
+      "meter": "Found a corner",
+      "summary": "Mostly calm, one big talent. You found the perfect spot on the heated floor and slept like a baby.",
+      "comment": "You'll come back just for the nap."
+    },
+    {
+      "id": "snacker",
+      "score": 3,
+      "title": "The Egg and Sikhye Fan",
+      "meter": "Snacks are the point",
+      "summary": "Half calm, half here for food. Baked eggs, sweet rice drink, maybe ramyeon. The sauna is a side activity.",
+      "comment": "You know which jjimjilbang has the best eggs."
+    },
+    {
+      "id": "hatmaster",
+      "score": 4,
+      "title": "The Lamb Hat Master",
+      "meter": "Towel ears on",
+      "summary": "Almost all in. Towel folded into the lamb hat, hot room, cold pool, repeat. You look like a K-drama poster.",
+      "comment": "You've taught three tourists the hat fold."
+    },
+    {
+      "id": "legend",
+      "min": 5,
+      "max": 6,
+      "title": "The Overnight Legend",
+      "meter": "Lives here now",
+      "summary": "Every pick went extreme. Hottest room, cold plunge, egg on the forehead and a night on the floor. You checked out the next afternoon.",
+      "comment": "The staff greets you by name."
+    }
+  ]
+}
