@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-genre",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Which K-Drama Genre Is Your Life",
+  "emoji": "📺",
+  "blurb": "Rom-com, makjang, medical or revenge. Your life already picked.",
+  "culture": "Korean TV covers every genre, and fans often watch several at once. Rom-coms are the classic entry point. Makjang dramas pile on birth secrets, amnesia and slapping. Medical and legal dramas follow brilliant, exhausted professionals. Revenge thrillers and zombie series reached global audiences on streaming, and fantasy dramas mix ghosts, goblins and time travel into everyday Seoul.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "A normal Tuesday.",
+      "a": "Work, lunch, home. Nice.",
+      "b": "Someone from my past appears at the café."
+    },
+    {
+      "q": "Your group chat.",
+      "a": "Memes and dinner plans.",
+      "b": "Secrets, alliances and one traitor."
+    },
+    {
+      "q": "Your love life.",
+      "a": "Cute misunderstandings.",
+      "b": "Love triangle with a birth secret."
+    },
+    {
+      "q": "When something goes wrong.",
+      "a": "Laugh, eat, try again.",
+      "b": "Stare into the rain and swear revenge."
+    },
+    {
+      "q": "Your family dinner.",
+      "a": "Loud and warm.",
+      "b": "Someone reveals a will."
+    },
+    {
+      "q": "Plot twist.",
+      "a": "I find twenty dollars in my coat.",
+      "b": "My boss is my long-lost brother."
+    }
+  ],
+  "results": [
+    {
+      "id": "slice",
+      "min": 0,
+      "max": 1,
+      "title": "Slice-of-Life Healing Drama",
+      "meter": "Small and warm",
+      "summary": "Your life is a gentle drama about friends, food and a small neighborhood. Nobody screams, and every episode ends with dinner.",
+      "comment": "Viewers watch you to calm down."
+    },
+    {
+      "id": "romcom",
+      "score": 2,
+      "title": "Romantic Comedy",
+      "meter": "Cute misunderstandings",
+      "summary": "Mostly calm, a little chaotic. Accidental hugs, fake dating, a cute rival and a happy ending in sight.",
+      "comment": "Somebody in your life is the second lead. Be nice."
+    },
+    {
+      "id": "medical",
+      "score": 3,
+      "title": "Medical Drama",
+      "meter": "Emergency every Thursday",
+      "summary": "Half calm, half crisis. You work too hard, sleep in a supply closet and somehow still find romance by the vending machine.",
+      "comment": "Coffee is a food group. You know this."
+    },
+    {
+      "id": "revenge",
+      "score": 4,
+      "title": "Revenge Thriller",
+      "meter": "Ten-year plan",
+      "summary": "Drama almost every time. You smile in meetings and keep a folder of evidence at home.",
+      "comment": "Nobody suspects the quiet one."
+    },
+    {
+      "id": "makjang",
+      "min": 5,
+      "max": 6,
+      "title": "Full Makjang",
+      "meter": "Slaps and birth secrets",
+      "summary": "Every pick went over the top. Amnesia, hidden siblings, kimchi slaps and a will reading in the finale.",
+      "comment": "Makjang means outrageous drama. You are prime time."
+    }
+  ]
+}

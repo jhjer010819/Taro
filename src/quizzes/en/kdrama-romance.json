@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-romance",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Your K-Drama Romance Trope",
+  "emoji": "💞",
+  "blurb": "Contract, rivals, fate or a time slip. Pick your plot.",
+  "culture": "Korean romance dramas run on a handful of setups that fans love to name. Contract relationships, where two people fake it for a reason and then fall for real. Enemies to lovers, where the first episode is an argument. Destined lovers who met as kids and forgot. And fantasy plots with time slips, body swaps or a nine-hundred-year-old being who needs a bride.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "How do you two meet.",
+      "a": "Slowly, at work, over coffee.",
+      "b": "He crashes into me and spills everything."
+    },
+    {
+      "q": "First impression.",
+      "a": "Nice enough. Let's see.",
+      "b": "I can't stand him."
+    },
+    {
+      "q": "Who else knows.",
+      "a": "Everyone, it's not a secret.",
+      "b": "Nobody. We signed papers."
+    },
+    {
+      "q": "The obstacle.",
+      "a": "Bad timing and being busy.",
+      "b": "His family, a curse and possibly a different century."
+    },
+    {
+      "q": "The first kiss.",
+      "a": "Natural, at the end of a long walk.",
+      "b": "Unplanned, fake, and then suddenly not fake."
+    },
+    {
+      "q": "The ending.",
+      "a": "Slow, sweet, inevitable.",
+      "b": "A miracle that breaks the rules of physics."
+    }
+  ],
+  "results": [
+    {
+      "id": "slow-burn",
+      "min": 0,
+      "max": 1,
+      "title": "Slow Burn Office Romance",
+      "meter": "Coffee at nine",
+      "summary": "You picked the calm path every time. Two coworkers, a lot of shared lunches and a love that sneaks up on both of you.",
+      "comment": "The whole office knew before you did."
+    },
+    {
+      "id": "first-love",
+      "score": 2,
+      "title": "First Love Returns",
+      "meter": "Fate, the gentle kind",
+      "summary": "Mostly calm, one twist. You meet someone new who turns out to be the kid you promised to marry when you were seven.",
+      "comment": "Keep the bracelet. It will matter in episode twelve."
+    },
+    {
+      "id": "rivals",
+      "score": 3,
+      "title": "Enemies to Lovers",
+      "meter": "Arguing is flirting",
+      "summary": "Half calm, half chaos. You hated each other in episode one and you're inseparable by episode six.",
+      "comment": "Every fight is a love scene in disguise."
+    },
+    {
+      "id": "contract",
+      "score": 4,
+      "title": "The Contract Relationship",
+      "meter": "Fake, then real",
+      "summary": "Drama almost all the way. You signed papers to pretend, and somewhere between the fake dates the paper stopped mattering.",
+      "comment": "Read clause seven. It says no falling in love. Too late."
+    },
+    {
+      "id": "fantasy",
+      "min": 5,
+      "max": 6,
+      "title": "Time Slip Fantasy",
+      "meter": "Rules of physics optional",
+      "summary": "Every pick went big. Curses, other centuries, maybe a goblin. Your love story needs special effects.",
+      "comment": "Time zones are a suggestion. So is mortality."
+    }
+  ]
+}

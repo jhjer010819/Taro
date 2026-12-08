@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-school",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Your Role in a K-Drama High School",
+  "emoji": "🏫",
+  "blurb": "Class president, transfer student or the school legend.",
+  "culture": "School dramas are a whole genre in Korea, with uniforms, strict teachers and night study sessions that run until ten. Every cast has the class president, the quiet top student, the rich kid, the troublemaker and the mysterious transfer student who changes everything. Rooftops are for secrets, and the convenience store after school is where friendships are made.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "First day of the semester.",
+      "a": "Front row, notebook out.",
+      "b": "Arrive late, by motorcycle."
+    },
+    {
+      "q": "Lunch.",
+      "a": "With my usual group.",
+      "b": "On the rooftop, alone, mysterious."
+    },
+    {
+      "q": "Night study.",
+      "a": "I actually study.",
+      "b": "I climb over the wall and get tteokbokki."
+    },
+    {
+      "q": "A fight breaks out.",
+      "a": "I go get a teacher.",
+      "b": "I'm standing in the middle of it."
+    },
+    {
+      "q": "The school festival.",
+      "a": "I organize it.",
+      "b": "I perform and the whole school screams."
+    },
+    {
+      "q": "Your yearbook quote.",
+      "a": "Hard work pays off.",
+      "b": "Nobody knew who I really was."
+    }
+  ],
+  "results": [
+    {
+      "id": "president",
+      "min": 0,
+      "max": 1,
+      "title": "The Class President",
+      "meter": "Clipboard in hand",
+      "summary": "Calm and organized every time. Teachers trust you, everyone copies your notes and you secretly run the school.",
+      "comment": "You know everyone's secrets because you collect the forms."
+    },
+    {
+      "id": "topstudent",
+      "score": 2,
+      "title": "The Quiet Top Student",
+      "meter": "First in the rankings",
+      "summary": "Mostly calm with a hidden side. You're first in the exam rankings and nobody knows you sing.",
+      "comment": "Your rival is also your crush. Classic."
+    },
+    {
+      "id": "bestie",
+      "score": 3,
+      "title": "The Loyal Best Friend",
+      "meter": "Comic relief",
+      "summary": "Half calm, half chaos. You're the one who knows everything, eats everything and saves the day by accident.",
+      "comment": "Half the plot happens because you overheard something."
+    },
+    {
+      "id": "transfer",
+      "score": 4,
+      "title": "The Mysterious Transfer Student",
+      "meter": "Arrived mid-semester",
+      "summary": "Mostly bold. You showed up in March with no explanation, and by April the whole school is talking about you.",
+      "comment": "Your locker has a secret. So does your old school."
+    },
+    {
+      "id": "legend",
+      "min": 5,
+      "max": 6,
+      "title": "The School Legend",
+      "meter": "Rooftop royalty",
+      "summary": "Every pick went big. Motorcycle, rooftop, festival stage. Freshmen tell stories about you.",
+      "comment": "The teachers have given up. Quietly, they're fans."
+    }
+  ]
+}

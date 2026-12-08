@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-boyfriend",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Your K-Drama Boyfriend",
+  "emoji": "💘",
+  "blurb": "Cold CEO or puppy-eyed junior. Who shows up for you.",
+  "culture": "Korean dramas have a small cast of boyfriend types that fans recognize in one scene. There's the cold rich heir who melts by episode eight, the childhood friend who was there all along, and the younger man that Koreans call yeonha-nam, a junior who calls the heroine noona. Male leads cook ramyeon at midnight, give piggyback rides and show up with an umbrella at exactly the right moment.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "You had a terrible day.",
+      "a": "Someone sits with me and says nothing.",
+      "b": "Someone books a rooftop dinner and fixes it."
+    },
+    {
+      "q": "Pick a gift.",
+      "a": "Something small he noticed I needed.",
+      "b": "A whole store, closed for the evening."
+    },
+    {
+      "q": "He texts.",
+      "a": "Short and steady. Good morning, every day.",
+      "b": "Rare, but when it comes it's a speech."
+    },
+    {
+      "q": "A date idea.",
+      "a": "Convenience store ramyeon by the river.",
+      "b": "A private yacht. Fireworks are already booked."
+    },
+    {
+      "q": "Someone is rude to you.",
+      "a": "He calmly walks me away.",
+      "b": "He takes over the company they work for."
+    },
+    {
+      "q": "How does he say it.",
+      "a": "Quietly, after ten years of friendship.",
+      "b": "In the rain, in front of everyone, no warning."
+    }
+  ],
+  "results": [
+    {
+      "id": "puppy",
+      "min": 0,
+      "max": 1,
+      "title": "The Puppy-Eyed Junior",
+      "meter": "Calls you noona",
+      "summary": "You want warm and steady. He's younger, says good morning every single day and gets jealous in the cutest possible way.",
+      "comment": "He will carry your bag whether you ask or not."
+    },
+    {
+      "id": "friend",
+      "score": 2,
+      "title": "The Childhood Friend",
+      "meter": "Was always there",
+      "summary": "Mostly calm, with a little sparkle. He's known you since you were eight, and it took him sixteen episodes to say it.",
+      "comment": "Check the photo from your sixth birthday. He's in it."
+    },
+    {
+      "id": "doctor",
+      "score": 3,
+      "title": "The Workaholic Doctor",
+      "meter": "Saves lives, forgets dinner",
+      "summary": "Half quiet, half grand. Brilliant, tired and kind, he shows up at 3am in scrubs with coffee for two.",
+      "comment": "He remembers your allergies and nothing about his own schedule."
+    },
+    {
+      "id": "bad-boy",
+      "score": 4,
+      "title": "The Bad Boy With a Past",
+      "meter": "Motorcycle and a secret",
+      "summary": "You lean dramatic. Leather jacket, a scar with a story, and a soft spot that only shows when it rains.",
+      "comment": "His backstory gets its own episode. Bring tissues."
+    },
+    {
+      "id": "ceo",
+      "min": 5,
+      "max": 6,
+      "title": "The Cold CEO",
+      "meter": "Ice, then fireworks",
+      "summary": "Every pick went big. He owns the building, the yacht and the fireworks, and he melts completely by episode eight.",
+      "comment": "His secretary has seen everything. She will never talk."
+    }
+  ]
+}

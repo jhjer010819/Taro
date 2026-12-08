@@ -1,6 +1,7 @@
 {
   "id": "kdrama-role",
   "kind": "quiz",
+  "series": "kdrama",
   "title": "Your K-Drama Role",
   "emoji": "🎬",
   "blurb": "Rain, soju, a wrist grab. Which part were you cast in.",

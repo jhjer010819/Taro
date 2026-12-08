@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-ending",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "How Your K-Drama Ends",
+  "emoji": "🎞️",
+  "blurb": "Wedding, time skip or open ending. Episode 16 is yours.",
+  "culture": "Most Korean dramas are planned as one season of about sixteen episodes, so fans argue a lot about endings. Some wrap up with a wedding and a baby. Many jump ahead with a time skip of one to three years. Some leave it open, and a few break hearts on purpose. The second lead rarely gets the girl, and fans still write petitions about it.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "You prefer.",
+      "a": "Everything explained.",
+      "b": "A mystery I'll think about for weeks."
+    },
+    {
+      "q": "The villain.",
+      "a": "Goes to jail, case closed.",
+      "b": "Gets a redemption arc and a spin-off."
+    },
+    {
+      "q": "The couple.",
+      "a": "Married, with a dog.",
+      "b": "Separated by fate, then reunited at a crosswalk."
+    },
+    {
+      "q": "Timeline.",
+      "a": "Ends right where it started.",
+      "b": "Three years later, different haircut."
+    },
+    {
+      "q": "The second lead.",
+      "a": "Finds someone new. Everyone's happy.",
+      "b": "Walks away in the snow. Fans riot."
+    },
+    {
+      "q": "Last shot.",
+      "a": "A family dinner.",
+      "b": "An empty bench and a single falling leaf."
+    }
+  ],
+  "results": [
+    {
+      "id": "wedding",
+      "min": 0,
+      "max": 1,
+      "title": "Wedding and a Dog",
+      "meter": "Happily ever after",
+      "summary": "You want every loose end tied. Wedding, honeymoon montage, a puppy and the whole cast dancing over the credits.",
+      "comment": "Nobody's crying except happy tears."
+    },
+    {
+      "id": "epilogue",
+      "score": 2,
+      "title": "The Sweet Epilogue",
+      "meter": "One more scene",
+      "summary": "Mostly neat, one surprise. The ending is happy, then a post-credit scene teases a baby or a sequel.",
+      "comment": "Stay for the credits. Always."
+    },
+    {
+      "id": "timeskip",
+      "score": 3,
+      "title": "The Three-Year Time Skip",
+      "meter": "Different haircut",
+      "summary": "Half closure, half drama. Everyone goes abroad, grows up, and meets again exactly where it began.",
+      "comment": "The haircut tells you how sad the gap was."
+    },
+    {
+      "id": "open",
+      "score": 4,
+      "title": "The Open Ending",
+      "meter": "Fans still arguing",
+      "summary": "You picked mystery almost every time. A look, a smile, a cut to black. The internet will debate it for years.",
+      "comment": "Somewhere a forum thread about you has 900 pages."
+    },
+    {
+      "id": "sad",
+      "min": 5,
+      "max": 6,
+      "title": "The Tragic Finale",
+      "meter": "National heartbreak",
+      "summary": "Every pick went dramatic. Snow, a goodbye letter, and an ending that made a whole country call in sick.",
+      "comment": "Viewers need a healing drama after you."
+    }
+  ]
+}

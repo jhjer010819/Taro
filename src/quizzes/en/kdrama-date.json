@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-date",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Your K-Drama First Date",
+  "emoji": "🌃",
+  "blurb": "River ramyeon, tower locks or a theme park. Where it starts.",
+  "culture": "Some places show up in Korean dramas so often that fans visit them on trips. Couples eat instant ramyeon from a machine at a convenience store by the Han River. They hang love locks at N Seoul Tower on Namsan mountain. They ride rides at Lotte World, walk through hanok alleys in Bukchon, or end the night on a rooftop with the whole city lit up.",
+  "tags": [
+    "screen",
+    "travel"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Pick a time.",
+      "a": "Afternoon. Daylight, low pressure.",
+      "b": "Midnight. The city is ours."
+    },
+    {
+      "q": "Food.",
+      "a": "A quiet restaurant he booked.",
+      "b": "Ramyeon from a machine by the river."
+    },
+    {
+      "q": "Outfit.",
+      "a": "Comfortable, normal.",
+      "b": "Matching couple hoodies he surprised me with."
+    },
+    {
+      "q": "The walk.",
+      "a": "Through an old hanok neighborhood.",
+      "b": "Up a mountain to a tower full of love locks."
+    },
+    {
+      "q": "A surprise.",
+      "a": "He remembered my favorite song.",
+      "b": "Fireworks. Nobody knows who paid for them."
+    },
+    {
+      "q": "Goodnight.",
+      "a": "A wave from the bus stop.",
+      "b": "A back hug at the door, slow motion."
+    }
+  ],
+  "results": [
+    {
+      "id": "bukchon",
+      "min": 0,
+      "max": 1,
+      "title": "Hanok Alley Walk",
+      "meter": "Quiet and lovely",
+      "summary": "You like it calm. A stroll through old tiled-roof houses, tea in a tiny café, and a lot of comfortable silence.",
+      "comment": "Rent hanbok for the photos. He will insist."
+    },
+    {
+      "id": "cafe",
+      "score": 2,
+      "title": "Rooftop Café",
+      "meter": "Golden hour",
+      "summary": "Mostly calm with a little magic. A rooftop café at sunset, matching drinks, and the city lighting up behind you.",
+      "comment": "Order the strawberry latte. It's the drama rule."
+    },
+    {
+      "id": "themepark",
+      "score": 3,
+      "title": "Theme Park Day",
+      "meter": "Screams then hand-holding",
+      "summary": "Half calm, half thrill. Headbands with animal ears, a scary ride and a hand you didn't plan to hold.",
+      "comment": "The ghost house is where he confesses. Always."
+    },
+    {
+      "id": "namsan",
+      "score": 4,
+      "title": "Namsan Tower Locks",
+      "meter": "Love on a fence",
+      "summary": "Mostly big gestures. Cable car up, a lock with both names, and the key thrown somewhere you'll never find it.",
+      "comment": "Write the date on the lock. You'll want proof."
+    },
+    {
+      "id": "hangang",
+      "min": 5,
+      "max": 6,
+      "title": "Midnight Han River Ramyeon",
+      "meter": "Peak K-drama",
+      "summary": "Every pick went full drama. Midnight, the river, ramyeon from a machine and fireworks nobody planned for you.",
+      "comment": "If someone asks you up for ramyeon, it's not about ramyeon."
+    }
+  ]
+}

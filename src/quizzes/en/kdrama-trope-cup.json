@@ -1,0 +1,97 @@
+{
+  "id": "kdrama-trope-cup",
+  "kind": "worldcup",
+  "series": "kdrama",
+  "title": "K-Drama Trope World Cup",
+  "emoji": "🏆",
+  "blurb": "Eight classic moments, one winner. Pick the scene you'd rewatch.",
+  "culture": "Korean dramas reuse certain scenes so often that fans list them like rules. A wrist grab stops an argument. A drunk heroine gets a piggyback ride. A back hug appears without warning. A truck comes out of nowhere at the worst moment, and amnesia or a birth secret turns the plot around. Fans complain about these scenes and then rewatch them anyway.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "umbrella",
+      "emoji": "☂️",
+      "name": "The Umbrella",
+      "tease": "Rain stops, only for you",
+      "title": "Umbrella Romantic",
+      "meter": "Rain-proof love",
+      "summary": "You want the moment rain stops falling on you because someone is suddenly there. Quiet, cinematic, unforgettable.",
+      "comment": "Keep a spare umbrella. Just in case."
+    },
+    {
+      "id": "piggyback",
+      "emoji": "🎒",
+      "name": "The Piggyback Ride",
+      "tease": "Too much soju",
+      "title": "Piggyback Believer",
+      "meter": "Carried home",
+      "summary": "You love the drunk walk home where secrets come out. Someone strong, a quiet street and a confession you won't remember.",
+      "comment": "You will deny everything tomorrow."
+    },
+    {
+      "id": "wrist",
+      "emoji": "✋",
+      "name": "The Wrist Grab",
+      "tease": "Wait, don't go",
+      "title": "Wrist Grab Fan",
+      "meter": "Stopped mid-step",
+      "summary": "You live for the second someone grabs a wrist and the music drops. It's rude. It's iconic.",
+      "comment": "Doctors call it a sprain. Fans call it love."
+    },
+    {
+      "id": "backhug",
+      "emoji": "🫂",
+      "name": "The Back Hug",
+      "tease": "Out of nowhere",
+      "title": "Back Hug Enthusiast",
+      "meter": "Surprise warmth",
+      "summary": "You want the sudden hug from behind while someone is cooking or crying. No words, just violins.",
+      "comment": "Ramyeon gets cold every time."
+    },
+    {
+      "id": "truck",
+      "emoji": "🚚",
+      "name": "Truck of Doom",
+      "tease": "Came out of nowhere",
+      "title": "Plot Twist Lover",
+      "meter": "Brakes optional",
+      "summary": "You love the moment everything goes wrong at once. A truck, a scream and a time skip.",
+      "comment": "Look both ways. Twice."
+    },
+    {
+      "id": "amnesia",
+      "emoji": "🌀",
+      "name": "Amnesia",
+      "tease": "Who are you",
+      "title": "Memory Wipe Fan",
+      "meter": "Start from zero",
+      "summary": "You love the reset button. One accident and the couple has to fall in love all over again.",
+      "comment": "You'd watch the first date twice. Literally."
+    },
+    {
+      "id": "secret",
+      "emoji": "📜",
+      "name": "The Birth Secret",
+      "tease": "We're related? Wait.",
+      "title": "Makjang Royalty",
+      "meter": "Family tree chaos",
+      "summary": "You want the shocked face when a will is read and everyone learns who their real parents are.",
+      "comment": "Your family tree needs a whiteboard."
+    },
+    {
+      "id": "timeskip",
+      "emoji": "⏳",
+      "name": "The Time Skip",
+      "tease": "Three years later",
+      "title": "Time Skip Waiter",
+      "meter": "Different haircut",
+      "summary": "You love the jump forward: new jobs, new hair and the moment they see each other again.",
+      "comment": "The airport always looks the same."
+    }
+  ]
+}

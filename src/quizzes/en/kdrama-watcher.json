@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-watcher",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "What Kind of K-Drama Watcher Are You",
+  "emoji": "🍿",
+  "blurb": "One episode a night or all sixteen in a weekend.",
+  "culture": "International fans watch Korean dramas on streaming and fan subtitles, and the habits are their own culture. Some binge a whole series in a weekend. Some read the ending online first. Many keep a running list, cry at the OST, and learn Korean words like daebak, oppa and saranghae without trying.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "How many episodes tonight.",
+      "a": "One, then sleep.",
+      "b": "It's 4am and I'm on episode eleven."
+    },
+    {
+      "q": "Spoilers.",
+      "a": "Never. I want to feel it.",
+      "b": "I read the ending first so I can relax."
+    },
+    {
+      "q": "Subtitles.",
+      "a": "Yes, always.",
+      "b": "I'm pausing to learn the Korean words."
+    },
+    {
+      "q": "The soundtrack.",
+      "a": "Nice background music.",
+      "b": "On repeat. I cry at the first piano note."
+    },
+    {
+      "q": "After the finale.",
+      "a": "Start something new.",
+      "b": "Rewatch it immediately, with commentary."
+    },
+    {
+      "q": "Your watch list.",
+      "a": "A few titles in my head.",
+      "b": "A spreadsheet with ratings and color coding."
+    }
+  ],
+  "results": [
+    {
+      "id": "casual",
+      "min": 0,
+      "max": 1,
+      "title": "The Casual Viewer",
+      "meter": "One a night",
+      "summary": "You watch at a healthy pace and actually sleep. Impressive, honestly.",
+      "comment": "Your friends think you're lying."
+    },
+    {
+      "id": "crier",
+      "score": 2,
+      "title": "The Soft Crier",
+      "meter": "Tissues nearby",
+      "summary": "Mostly calm, but the soundtrack gets you every time. The first piano note and you're gone.",
+      "comment": "You've cried at a ramyeon scene. It was emotional."
+    },
+    {
+      "id": "spoiler",
+      "score": 3,
+      "title": "The Spoiler Checker",
+      "meter": "Ending first",
+      "summary": "Half chill, half intense. You read the ending online before episode two and enjoy the ride with zero stress.",
+      "comment": "You know who dies. You'll never tell."
+    },
+    {
+      "id": "learner",
+      "score": 4,
+      "title": "The Accidental Korean Learner",
+      "meter": "Daebak",
+      "summary": "Almost all in. You pause for words, say daebak out loud and can order ramyeon in Korean.",
+      "comment": "Your phone keyboard has Hangul now."
+    },
+    {
+      "id": "binger",
+      "min": 5,
+      "max": 6,
+      "title": "The Weekend Binger",
+      "meter": "Sixteen in two days",
+      "summary": "Every pick went all in. You finished a whole series between Friday night and Sunday, and you have a spreadsheet to prove it.",
+      "comment": "Sunlight is a rumor. Episode seventeen does not exist. You checked."
+    }
+  ]
+}

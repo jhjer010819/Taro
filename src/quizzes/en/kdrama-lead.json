@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-lead",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Your K-Drama Lead Energy",
+  "emoji": "👑",
+  "blurb": "Candy girl, ice queen or chaebol heiress. Which lead are you.",
+  "culture": "K-drama heroines come in types fans recognize instantly. The candy girl is poor, cheerful and never gives up, named after a classic cartoon. The career woman runs the office and has no time for love until she does. The chaebol heiress grew up in a glass house and is tired of it. Lately fans love leads who fight back, solve the case and save the hero instead.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Monday morning.",
+      "a": "Coffee, plan, done.",
+      "b": "Late, toast in mouth, running into someone."
+    },
+    {
+      "q": "Someone insults you.",
+      "a": "I let it go.",
+      "b": "I throw the water. Then the glass."
+    },
+    {
+      "q": "A rich family offers you money to leave.",
+      "a": "I calmly decline.",
+      "b": "I ask if they take card."
+    },
+    {
+      "q": "Your best skill.",
+      "a": "Patience and hard work.",
+      "b": "Chaos, timing and a strong right hook."
+    },
+    {
+      "q": "Your love interest is in danger.",
+      "a": "I call for help.",
+      "b": "I am the help."
+    },
+    {
+      "q": "Your final scene.",
+      "a": "A quiet smile in a small café I own.",
+      "b": "A speech at the shareholders meeting, then a kiss."
+    }
+  ],
+  "results": [
+    {
+      "id": "candy",
+      "min": 0,
+      "max": 1,
+      "title": "The Candy Girl",
+      "meter": "Never gives up",
+      "summary": "Kind, steady and harder to break than anyone thinks. You work three part-time jobs and still bring soup to sick neighbors.",
+      "comment": "The rich guy didn't stand a chance."
+    },
+    {
+      "id": "career",
+      "score": 2,
+      "title": "The Career Woman",
+      "meter": "Inbox zero",
+      "summary": "Mostly calm with a sharp edge. You run the department and you were not looking for romance. It found you in the elevator.",
+      "comment": "Your planner has a section labeled feelings. It's empty."
+    },
+    {
+      "id": "heiress",
+      "score": 3,
+      "title": "The Chaebol Heiress",
+      "meter": "Tired of the glass house",
+      "summary": "Half calm, half chaos. You grew up with everything and you'd trade it for one normal day at a street food stall.",
+      "comment": "You've never ridden a bus. You'll love it."
+    },
+    {
+      "id": "detective",
+      "score": 4,
+      "title": "The Detective Lead",
+      "meter": "Solves it first",
+      "summary": "Bold almost every time. You crack the case, chase the villain on foot and still make it to dinner.",
+      "comment": "The male lead keeps getting rescued. By you."
+    },
+    {
+      "id": "revenge",
+      "min": 5,
+      "max": 6,
+      "title": "The Revenge Queen",
+      "meter": "Cold plan, hot coffee",
+      "summary": "Every pick went big. You came back after ten years with a new name, a plan and a red lipstick for the final meeting.",
+      "comment": "They forgot your face. You remembered all of theirs."
+    }
+  ]
+}

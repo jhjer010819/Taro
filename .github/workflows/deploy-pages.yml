@@ -37,10 +37,11 @@ jobs:
       - name: Build static site
         run: npm run build
         env:
-          # KakaoTalk JavaScript key. It ends up in the page source, so a repository
-          # variable is enough; a secret of the same name also works.
-          # Without it the Kakao button is left out and link copy / share sheet stay.
-          KAKAO_JS_KEY: ${{ vars.KAKAO_JS_KEY || secrets.KAKAO_JS_KEY }}
+          # KakaoTalk JavaScript key (app K타로). It is public by design: it ships in the
+          # page source and Kakao only accepts it from the domains registered under
+          # 플랫폼 키 > JavaScript 키 > JavaScript SDK 도메인. A KAKAO_JS_KEY repository
+          # variable or secret overrides it.
+          KAKAO_JS_KEY: ${{ vars.KAKAO_JS_KEY || secrets.KAKAO_JS_KEY || '963f54083ec78569c50632cd54f4400e' }}
 
       - name: Check pages
         run: npm run check
