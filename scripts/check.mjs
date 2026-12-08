@@ -206,7 +206,8 @@ for (const locale of locales) {
         result.title,
         result.summary,
         result.comment,
-        strings.shareLink,
+        strings.shareNative,
+        strings.shareImage,
         strings.saveImage,
         strings.retry,
         strings.takeTest,
@@ -230,11 +231,14 @@ for (const locale of locales) {
       }
       const own = html.slice(html.indexOf("data-own-actions"), html.indexOf("data-next-tests"))
       const saveAt = own.indexOf("data-story-save")
-      const linkAt = own.indexOf('data-share="link"')
+      const linkAt = own.indexOf('data-share="native"')
       const retryAt = own.indexOf(strings.retry)
+      if (own.includes('data-share="link"')) throw new Error(`${file} copy link button is back`)
+      const imageAt = own.indexOf("data-story-share")
+      if (!(imageAt > saveAt && imageAt < linkAt)) throw new Error(`${file} share image order`)
       if (!(saveAt >= 0 && linkAt > saveAt && retryAt > linkAt)) throw new Error(`${file} action order`)
       if (own.includes('data-share="kakao"') && own.indexOf('data-share="kakao"') < linkAt) {
-        throw new Error(`${file} Kakao is ahead of copy`)
+        throw new Error(`${file} Kakao is ahead of share`)
       }
       const story = html.match(/data-story-save href="([^"]+)"/)?.[1]
       if (!story?.startsWith("/story/")) throw new Error(`${file} missing story image`)

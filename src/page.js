@@ -170,10 +170,6 @@ async function shareNative(button) {
   }
 }
 
-for (const button of document.querySelectorAll('[data-share="native"]')) {
-  if (navigator.share) button.hidden = false
-}
-
 for (const button of document.querySelectorAll("[data-share]")) {
   button.addEventListener("click", async () => {
     const method = button.dataset.share
@@ -189,11 +185,14 @@ for (const button of document.querySelectorAll("[data-share]")) {
       track("share_click", { method: "copy" })
       return
     }
-    if (method === "native") {
+    if (method === "native" && navigator.share) {
       const sent = await shareNative(button)
-      if (sent) track("share_click", { method: "native" })
-      return
+      if (sent) {
+        track("share_click", { method: "native" })
+        return
+      }
     }
+    // No share sheet (most desktops) or it failed: copy the link instead.
     const payload = sharePayload(button)
     const ok = await copyText(payload.url)
     showToast(ok ? text("toastLinkOk") : text("toastLinkFail"))
@@ -207,58 +206,38 @@ if (resultPage) {
   resultPage.dataset.mode = own ? "own" : "friend"
 }
 
-// Save image. On phones, hand the PNG itself to the share sheet: its Save Image
-// action puts it straight into Photos / Gallery, and Instagram, KakaoTalk, LINE or
-// WhatsApp are one tap away. A plain download link lands in Files or Downloads
-// behind a confirm. Desktop browsers and anything without file sharing keep the link.
-const coarse = window.matchMedia?.("(pointer: coarse)").matches
-const storyFiles = new Map()
-
-function storyFile(link) {
-  if (!storyFiles.has(link)) {
-    // Fetched ahead of the tap: Safari only lets share() run straight from the tap,
-    // so the file has to be ready before the click arrives.
-    storyFiles.set(
-      link,
-      fetch(link.href)
-        .then((response) => (response.ok ? response.blob() : null))
-        .then((blob) => (blob ? new File([blob], link.getAttribute("download") || "taro.png", { type: "image/png" }) : null))
-        .catch(() => null),
-    )
-  }
-  return storyFiles.get(link)
-}
+// Save image is a plain download. Share image hands the PNG itself to the share
+// sheet (Instagram, KakaoTalk, WhatsApp; iOS also offers Save Image there). It only
+// shows on touch devices whose browser can share files.
+const storyBase = () => ({ id: resultPage?.dataset.quiz || "", result: resultPage?.dataset.result || "" })
 
 for (const link of document.querySelectorAll("[data-story-save]")) {
-  const canShareFiles = coarse && typeof navigator.canShare === "function"
+  link.addEventListener("click", () => track("story_save", { ...storyBase(), method: "download" }))
+}
+
+const coarse = window.matchMedia?.("(pointer: coarse)").matches
+for (const button of document.querySelectorAll("[data-story-share]")) {
+  if (!coarse || typeof navigator.canShare !== "function") continue
   let file = null
-  if (canShareFiles) {
-    storyFile(link).then((ready) => {
-      if (ready && navigator.canShare({ files: [ready] })) file = ready
+  // Fetched ahead of the tap: Safari only lets share() run straight from the tap.
+  fetch(button.dataset.href)
+    .then((response) => (response.ok ? response.blob() : null))
+    .then((blob) => {
+      if (!blob) return
+      const ready = new File([blob], button.dataset.name || "taro.png", { type: "image/png" })
+      if (navigator.canShare({ files: [ready] })) {
+        file = ready
+        button.hidden = false
+      }
     })
-  }
-  link.addEventListener("click", async (event) => {
-    const base = { id: resultPage?.dataset.quiz || "", result: resultPage?.dataset.result || "" }
-    if (!file) {
-      track("story_save", { ...base, method: "download" })
-      return
-    }
-    event.preventDefault()
+    .catch(() => {})
+  button.addEventListener("click", async () => {
+    if (!file) return
     try {
-      // Files only: a title or text makes some apps drop the image, and iOS hides
-      // Save Image when the share carries anything but the file.
+      // Files only: a title or text makes some apps drop the image.
       await navigator.share({ files: [file] })
-      track("story_save", { ...base, method: "share" })
-    } catch (error) {
-      if (error?.name === "AbortError") return
-      track("story_save", { ...base, method: "download" })
-      const fallback = document.createElement("a")
-      fallback.href = link.href
-      fallback.download = link.getAttribute("download") || ""
-      document.body.append(fallback)
-      fallback.click()
-      fallback.remove()
-    }
+      track("story_save", { ...storyBase(), method: "share" })
+    } catch {}
   })
 }
 

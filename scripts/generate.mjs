@@ -744,8 +744,8 @@ for (const locale of locales) {
           : ""
       const actions = `<div class="actions" data-own-actions>
       <a class="b-class-button" data-story-save href="${story}" download="${quiz.id}-${result.id}.png">⬇ ${esc(t.saveImage)}</a>
-      <button type="button" class="b-class-button" data-share="native" hidden ${shareData}>📤 ${esc(t.shareNative)}</button>
-      <button type="button" class="b-class-button" data-share="link" ${shareData}>🔗 ${esc(t.shareLink)}</button>${kakaoButton}
+      <button type="button" class="b-class-button" data-story-share hidden data-href="${story}" data-name="${quiz.id}-${result.id}.png">🖼 ${esc(t.shareImage)}</button>
+      <button type="button" class="b-class-button" data-share="native" ${shareData}>🔗 ${esc(t.shareNative)}</button>${kakaoButton}
       <a class="b-class-button" href="${quizHref(quiz, locale.id)}">🔄 ${esc(t.retry)}</a>
     </div>`
       const related = relatedMap.get(quiz.id) ?? []
