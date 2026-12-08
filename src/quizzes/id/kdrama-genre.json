@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-genre",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Hidupmu Genre Drakor Apa",
+  "emoji": "📺",
+  "blurb": "Romcom, makjang, medis, atau balas dendam. Hidupmu sudah milih.",
+  "culture": "TV Korea punya semua genre, dan fans sering nonton beberapa sekaligus. Romcom itu pintu masuk klasik. Drama makjang numpuk rahasia kelahiran, amnesia, dan tamparan. Drama medis dan hukum ngikutin profesional jenius yang capek parah. Thriller balas dendam dan serial zombie sudah mendunia lewat streaming, dan drama fantasi nyampurin hantu, goblin, dan time travel ke kehidupan sehari-hari di Seoul.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Selasa biasa.",
+      "a": "Kerja, makan siang, pulang. Mantap.",
+      "b": "Ada orang dari masa laluku muncul di kafe."
+    },
+    {
+      "q": "Grup chat-mu.",
+      "a": "Meme dan rencana makan.",
+      "b": "Rahasia, aliansi, dan satu pengkhianat."
+    },
+    {
+      "q": "Kisah cintamu.",
+      "a": "Salah paham yang gemes.",
+      "b": "Cinta segitiga plus rahasia kelahiran."
+    },
+    {
+      "q": "Kalau ada yang salah.",
+      "a": "Ketawa, makan, coba lagi.",
+      "b": "Natap hujan dan sumpah balas dendam."
+    },
+    {
+      "q": "Makan malam keluarga.",
+      "a": "Rame dan hangat.",
+      "b": "Ada yang ngeluarin surat wasiat."
+    },
+    {
+      "q": "Plot twist.",
+      "a": "Nemu uang di saku jaket.",
+      "b": "Bosku ternyata kakakku yang hilang."
+    }
+  ],
+  "results": [
+    {
+      "id": "slice",
+      "min": 0,
+      "max": 1,
+      "title": "Drama Healing Slice of Life",
+      "meter": "Kecil dan hangat",
+      "summary": "Hidupmu drama lembut soal teman, makanan, dan lingkungan kecil. Nggak ada yang teriak, tiap episode ditutup makan malam.",
+      "comment": "Orang nonton kamu buat nenangin diri."
+    },
+    {
+      "id": "romcom",
+      "score": 2,
+      "title": "Romcom",
+      "meter": "Salah paham gemes",
+      "summary": "Kebanyakan kalem, agak kacau. Pelukan nggak sengaja, pacar pura-pura, rival lucu, happy ending sudah kelihatan.",
+      "comment": "Ada orang di hidupmu yang jadi second lead. Baik-baikin."
+    },
+    {
+      "id": "medical",
+      "score": 3,
+      "title": "Drama Medis",
+      "meter": "Darurat tiap Kamis",
+      "summary": "Setengah kalem, setengah krisis. Kerja kelewat keras, tidur di gudang, dan entah gimana tetap nemu cinta di depan vending machine.",
+      "comment": "Kopi itu makanan pokok. Kamu tahu itu."
+    },
+    {
+      "id": "revenge",
+      "score": 4,
+      "title": "Thriller Balas Dendam",
+      "meter": "Rencana sepuluh tahun",
+      "summary": "Hampir selalu drama. Kamu senyum di rapat dan nyimpan map bukti di rumah.",
+      "comment": "Nggak ada yang curiga sama yang pendiam."
+    },
+    {
+      "id": "makjang",
+      "min": 5,
+      "max": 6,
+      "title": "Full Makjang",
+      "meter": "Tamparan dan rahasia kelahiran",
+      "summary": "Semua pilihan lebay. Amnesia, saudara tersembunyi, tamparan kimchi, dan pembacaan wasiat di episode terakhir.",
+      "comment": "Makjang artinya drama gila-gilaan. Kamu prime time."
+    }
+  ]
+}

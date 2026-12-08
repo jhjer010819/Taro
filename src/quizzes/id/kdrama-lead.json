@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-lead",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Vibe Pemeran Utama Drakor-mu",
+  "emoji": "👑",
+  "blurb": "Candy girl, ratu es, atau putri chaebol. Kamu yang mana.",
+  "culture": "Pemeran utama cewek di drakor punya tipe yang langsung dikenali fans. Candy girl itu miskin, ceria, dan pantang nyerah, namanya dari kartun klasik. Wanita karier ngurus kantor dan nggak ada waktu buat cinta, sampai akhirnya ada. Putri chaebol besar di rumah kaca dan capek sama itu. Belakangan fans suka pemeran utama yang ngelawan, mecahin kasus, dan malah nyelamatin cowoknya.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Senin pagi.",
+      "a": "Kopi, rencana, beres.",
+      "b": "Telat, roti di mulut, nabrak orang."
+    },
+    {
+      "q": "Ada yang ngehina kamu.",
+      "a": "Biarin aja.",
+      "b": "Siram air. Terus gelasnya."
+    },
+    {
+      "q": "Keluarga kaya nawarin uang biar kamu pergi.",
+      "a": "Tolak dengan sopan.",
+      "b": "Tanya bisa bayar pakai kartu nggak."
+    },
+    {
+      "q": "Skill terbaikmu.",
+      "a": "Sabar dan kerja keras.",
+      "b": "Kacau, timing, dan tonjokan kanan yang mantap."
+    },
+    {
+      "q": "Gebetanmu dalam bahaya.",
+      "a": "Panggil bantuan.",
+      "b": "Bantuannya ya aku."
+    },
+    {
+      "q": "Adegan terakhirmu.",
+      "a": "Senyum tenang di kafe kecil milikku.",
+      "b": "Pidato di rapat pemegang saham, lalu ciuman."
+    }
+  ],
+  "results": [
+    {
+      "id": "candy",
+      "min": 0,
+      "max": 1,
+      "title": "Candy Girl",
+      "meter": "Pantang nyerah",
+      "summary": "Baik, stabil, dan lebih susah dipatahin dari yang orang kira. Kerja tiga part-time tapi tetap bawain sup buat tetangga yang sakit.",
+      "comment": "Si cowok kaya nggak punya peluang."
+    },
+    {
+      "id": "career",
+      "score": 2,
+      "title": "Wanita Karier",
+      "meter": "Inbox nol",
+      "summary": "Kebanyakan kalem tapi tajam. Kamu yang pegang divisi dan nggak lagi cari cinta. Cinta yang nemuin kamu di lift.",
+      "comment": "Agendamu ada kolom perasaan. Kosong."
+    },
+    {
+      "id": "heiress",
+      "score": 3,
+      "title": "Putri Chaebol",
+      "meter": "Capek di rumah kaca",
+      "summary": "Setengah kalem, setengah kacau. Kamu punya segalanya dan rela tukar semua buat satu hari biasa di kedai pinggir jalan.",
+      "comment": "Kamu belum pernah naik bus. Bakal suka."
+    },
+    {
+      "id": "detective",
+      "score": 4,
+      "title": "Detektif Utama",
+      "meter": "Mecahin duluan",
+      "summary": "Hampir selalu berani. Kamu mecahin kasus, ngejar penjahat lari-lari, dan tetap sempat makan malam.",
+      "comment": "Cowoknya diselamatin terus. Sama kamu."
+    },
+    {
+      "id": "revenge",
+      "min": 5,
+      "max": 6,
+      "title": "Ratu Balas Dendam",
+      "meter": "Rencana dingin, kopi panas",
+      "summary": "Semua pilihan serba wah. Kamu balik setelah sepuluh tahun dengan nama baru, rencana, dan lipstik merah buat rapat terakhir.",
+      "comment": "Mereka lupa mukamu. Kamu ingat semua muka mereka."
+    }
+  ]
+}

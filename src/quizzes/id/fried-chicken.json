@@ -1,0 +1,90 @@
+{
+  "id": "fried-chicken",
+  "kind": "quiz",
+  "title": "Pesanan Ayam Goreng Korea-mu",
+  "emoji": "🍗",
+  "blurb": "Original atau bersaus. Setengah jawabannya sudah ada di menu.",
+  "culture": "Ayam goreng Korea digoreng dua kali, jadi kulitnya tetap kriuk. Kamu pesan yang original, yangnyeom yang manis pedas lengket, kecap bawang putih, atau setengah-setengah kalau nggak bisa milih. Ini makanan delivery: pesan lewat HP, datang bareng wadah kecil acar lobak putih yang disebut chicken-mu. Ayam plus bir punya istilah sendiri, chimaek. Pas malam musim panas, orang pesan langsung diantar ke tikar piknik di pinggir Sungai Han di Seoul.",
+  "tags": [
+    "food",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Kamu di depan menu.",
+      "a": "Original. Yang biasa.",
+      "b": "Setengah yangnyeom, setengah kecap bawang. Galau beres."
+    },
+    {
+      "q": "Pakai tulang atau boneless.",
+      "a": "Pakai tulang. Ngegigit itu setengah serunya.",
+      "b": "Boneless. Tangan tetap bersih."
+    },
+    {
+      "q": "Acar lobaknya.",
+      "a": "Satu wadah cukup.",
+      "b": "Minta tambah. Kuahnya juga kuminum."
+    },
+    {
+      "q": "Isi gelasmu.",
+      "a": "Cola. Ayamnya bintang utama.",
+      "b": "Bir. Itu chimaek, dan itu rencana."
+    },
+    {
+      "q": "Ada dua paha bawah di kotak.",
+      "a": "Tanya dulu, terus bagi.",
+      "b": "Sudah di piringku."
+    },
+    {
+      "q": "Sisa ayam.",
+      "a": "Bungkus, masuk kulkas.",
+      "b": "Air fryer besok pagi. Itu sekuelnya."
+    }
+  ],
+  "results": [
+    {
+      "id": "classic",
+      "min": 0,
+      "max": 1,
+      "title": "Purist Original",
+      "meter": "Yang biasa",
+      "summary": "Hampir semua pilihanmu klasik. Pakai tulang, satu wadah lobak, paha bawah dibagi.",
+      "comment": "Pelanggan paling gampang buat kedai ayam."
+    },
+    {
+      "id": "half",
+      "score": 2,
+      "title": "Diplomat Setengah-Setengah",
+      "meter": "Sedikit serakah",
+      "summary": "Kebanyakan klasik, lalu satu dua pilihan serakah. Buat kamu setengah-setengah itu bukan menu, tapi perjanjian damai.",
+      "comment": "Kamu juga yang nentuin siapa dapat paha bawah."
+    },
+    {
+      "id": "mood",
+      "score": 3,
+      "title": "Pesan Sesuai Mood",
+      "meter": "Pas di tengah",
+      "summary": "Tiga klasik, tiga serakah. Pesanan malam ini tergantung harimu gimana.",
+      "comment": "Orang terakhir yang naruh menu."
+    },
+    {
+      "id": "chimaek",
+      "score": 4,
+      "title": "Kru Chimaek",
+      "meter": "Bir sudah dijadwal",
+      "summary": "Ayam itu bukan dimakan, tapi dilakukan. Bir, lobak tambahan, paha bawah diklaim duluan.",
+      "comment": "Di bagasimu ada tikar piknik."
+    },
+    {
+      "id": "morning",
+      "min": 5,
+      "max": 6,
+      "title": "Tim Air Fryer Besok Pagi",
+      "meter": "Sisa juga direncanakan",
+      "summary": "Hampir semua pilihan serakah. Boneless, lobak tambahan, klaim duluan, sisanya masuk air fryer besok.",
+      "comment": "Kamu bilang ayam dingin lebih enak, dan kamu serius."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "banchan-cup",
+  "kind": "worldcup",
+  "title": "Piala Dunia Lauk Korea",
+  "emoji": "🏆",
+  "blurb": "Delapan lauk gratis. Piring mana yang kamu refill duluan.",
+  "culture": "Makanan Korea datang bareng banchan, lauk kecil yang gratis bareng menu utama dan biasanya bisa diisi ulang gratis juga. Kimchi selalu ada, tapi di meja bisa juga ada telur gulung, japchae, tauge bumbu, kentang semur, dan odeng tumis. Banyak restoran punya pojok self-service buat ambil banchan sendiri.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "kimchi",
+      "emoji": "🥬",
+      "name": "Kimchi",
+      "tease": "Yang selalu ada",
+      "title": "Loyalis Kimchi",
+      "meter": "Nggak pernah di-skip",
+      "summary": "Pedas, asam, renyah, dan ada di meja tiap makan. Kamu nggak butuh yang baru, kamu butuh yang asli.",
+      "comment": "Kamu nilai restoran dari kimchinya. Dan kamu benar."
+    },
+    {
+      "id": "gyeranmari",
+      "emoji": "🥚",
+      "name": "Telur Gulung",
+      "tease": "Gyeran-mari, lapisan lembut",
+      "title": "Fans Telur Gulung",
+      "meter": "Nyaman duluan",
+      "summary": "Lapisan telur lembut yang digulung, kadang ada sayurnya. Kamu pilih lauk yang diam-diam direbutin semua orang.",
+      "comment": "Kamu selalu minta refill. Sopan, tapi cepat."
+    },
+    {
+      "id": "japchae",
+      "emoji": "🍜",
+      "name": "Japchae",
+      "tease": "Soun manis gurih",
+      "title": "Piring Pesta",
+      "meter": "Mood perayaan",
+      "summary": "Soun ubi kenyal dengan sayur dan wijen. Ini masakan ulang tahun dan hari raya, dan kamu mau tiap makan terasa begitu.",
+      "comment": "Kamu bisa makan ini jadi menu utama. Sudah pernah."
+    },
+    {
+      "id": "kongnamul",
+      "emoji": "🌱",
+      "name": "Tauge Bumbu",
+      "tease": "Kongnamul, renyah kalem",
+      "title": "Renyah Kalem",
+      "meter": "Segar dan ringan",
+      "summary": "Tauge dengan minyak wijen dan bawang putih. Kamu suka lauk simpel yang bikin semua jadi lebih enak.",
+      "comment": "Kamu teman yang bikin grup lebih baik tanpa usaha."
+    },
+    {
+      "id": "gamja",
+      "emoji": "🥔",
+      "name": "Semur Kentang",
+      "tease": "Gamja jorim, kecap manis",
+      "title": "Jiwa Kecap Manis",
+      "meter": "Comfort food",
+      "summary": "Kentang kecil dimasak kecap manis sampai mengilap. Kamu pilih yang hangat, manis, dan familiar.",
+      "comment": "Kamu makan satu-satu. Pelan. Penuh hormat."
+    },
+    {
+      "id": "eomuk",
+      "emoji": "🍢",
+      "name": "Odeng Tumis",
+      "tease": "Eomuk bokkeum, kenangan bekal",
+      "title": "Nostalgia Bekal",
+      "meter": "Rasa masa kecil",
+      "summary": "Odeng tipis ditumis kecap manis atau cabai. Rasanya kayak bekal sekolah semua anak Korea.",
+      "comment": "Kamu rela tukar apa aja demi satu potong lagi."
+    },
+    {
+      "id": "myeolchi",
+      "emoji": "🐟",
+      "name": "Teri Tumis",
+      "tease": "Myeolchi bokkeum, mungil dan renyah",
+      "title": "Kecil tapi Kuat",
+      "meter": "Renyah dan berprotein",
+      "summary": "Teri kering mungil dibalut kecap manis dan kacang. Kamu pilih yang berani, yang sering di-skip pemula.",
+      "comment": "Kamu makan pakai sumpit satu-satu. Presisi."
+    },
+    {
+      "id": "spinach",
+      "emoji": "🥗",
+      "name": "Bayam Bumbu",
+      "tease": "Sigeumchi namul, hijau wijen",
+      "title": "Penyeimbang Hijau",
+      "meter": "Sisi sehat",
+      "summary": "Bayam rebus dengan minyak wijen dan bawang putih. Tiap makan berat kamu seimbangin pakai yang hijau.",
+      "comment": "Orang tuamu pasti bangga."
+    }
+  ]
+}

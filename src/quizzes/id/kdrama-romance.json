@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-romance",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Trope Romansa Drakor-mu",
+  "emoji": "💞",
+  "blurb": "Kontrak, rival, takdir, atau time slip. Pilih plotmu.",
+  "culture": "Drama romansa Korea punya beberapa premis yang fans suka kasih nama. Hubungan kontrak, dua orang pura-pura pacaran karena alasan tertentu lalu jatuh cinta beneran. Enemies to lovers, episode satu isinya ribut. Jodoh takdir yang ketemu waktu kecil lalu lupa. Dan plot fantasi dengan time slip, tukar tubuh, atau makhluk umur sembilan ratus tahun yang butuh pengantin.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Gimana kalian ketemu.",
+      "a": "Pelan-pelan, di kantor, lewat kopi.",
+      "b": "Dia nabrak aku dan semua tumpah."
+    },
+    {
+      "q": "Kesan pertama.",
+      "a": "Lumayan oke. Kita lihat nanti.",
+      "b": "Nggak tahan sama dia. Serius."
+    },
+    {
+      "q": "Siapa yang tahu soal kalian.",
+      "a": "Semua orang, bukan rahasia.",
+      "b": "Nggak ada. Kami tanda tangan kontrak."
+    },
+    {
+      "q": "Halangannya.",
+      "a": "Timing jelek dan sibuk.",
+      "b": "Keluarganya, kutukan, dan kayaknya beda abad."
+    },
+    {
+      "q": "Ciuman pertama.",
+      "a": "Natural, di akhir jalan-jalan panjang.",
+      "b": "Nggak direncanain, pura-pura, terus tiba-tiba nggak pura-pura."
+    },
+    {
+      "q": "Ending-nya.",
+      "a": "Pelan, manis, sudah pasti.",
+      "b": "Keajaiban yang ngelanggar hukum fisika."
+    }
+  ],
+  "results": [
+    {
+      "id": "slow-burn",
+      "min": 0,
+      "max": 1,
+      "title": "Slow Burn di Kantor",
+      "meter": "Kopi jam sembilan",
+      "summary": "Kamu pilih jalur kalem terus. Dua rekan kerja, banyak makan siang bareng, cinta yang diam-diam datang.",
+      "comment": "Satu kantor tahu duluan sebelum kamu."
+    },
+    {
+      "id": "first-love",
+      "score": 2,
+      "title": "Cinta Pertama Kembali",
+      "meter": "Takdir versi lembut",
+      "summary": "Kebanyakan kalem, satu twist. Orang baru yang kamu temui ternyata anak yang janji nikahin kamu umur tujuh.",
+      "comment": "Simpan gelangnya. Penting di episode dua belas."
+    },
+    {
+      "id": "rivals",
+      "score": 3,
+      "title": "Enemies to Lovers",
+      "meter": "Ribut itu flirting",
+      "summary": "Setengah kalem, setengah kacau. Episode satu saling benci, episode enam nggak bisa dipisah.",
+      "comment": "Tiap berantem itu adegan romantis yang nyamar."
+    },
+    {
+      "id": "contract",
+      "score": 4,
+      "title": "Hubungan Kontrak",
+      "meter": "Pura-pura jadi beneran",
+      "summary": "Hampir semuanya drama. Kamu tanda tangan buat pura-pura, dan di antara kencan palsu, kertasnya nggak penting lagi.",
+      "comment": "Baca pasal tujuh. Dilarang jatuh cinta. Telat."
+    },
+    {
+      "id": "fantasy",
+      "min": 5,
+      "max": 6,
+      "title": "Fantasi Time Slip",
+      "meter": "Hukum fisika opsional",
+      "summary": "Semua pilihan serba wah. Kutukan, abad lain, mungkin goblin. Kisah cintamu butuh efek spesial.",
+      "comment": "Zona waktu cuma saran. Umur juga."
+    }
+  ]
+}

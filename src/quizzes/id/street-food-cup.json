@@ -1,0 +1,96 @@
+{
+  "id": "street-food-cup",
+  "kind": "worldcup",
+  "title": "Piala Dunia Jajanan Kaki Lima Korea",
+  "emoji": "🏆",
+  "blurb": "Delapan gerobak, satu juara. Mana yang bikin kamu berhenti.",
+  "culture": "Jajanan kaki lima Korea ada di gerobak dan tenda sepanjang jalan ramai dan pasar kayak Myeongdong dan Pasar Gwangjang di Seoul. Musim dingin itu puncaknya: hotteok dan bungeoppang berbentuk ikan langsung muncul begitu cuaca dingin. Kedai odeng punya panci kuah panas, dan kamu nyeruput kuahnya dari gelas kertas sambil makan. Di banyak kedai, kamu ngitung tusuk kosongmu sendiri pas bayar.",
+  "tags": [
+    "food",
+    "travel"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "tteokbokki",
+      "emoji": "🌶️",
+      "name": "Tteokbokki",
+      "tease": "Kue beras pedas merah",
+      "title": "Langganan Saus Merah",
+      "meter": "Manis pedas",
+      "summary": "Kamu mau yang klasik dan pedas. Kenyal, lengket, saus merah di mana-mana, dan potongan terakhir nggak dibagi.",
+      "comment": "Saus itu kamu cocolin ke apa aja. Apa aja."
+    },
+    {
+      "id": "hotteok",
+      "emoji": "🥞",
+      "name": "Hotteok",
+      "tease": "Sirupnya nggigit balik",
+      "title": "Inti Meleleh",
+      "meter": "Hati-hati",
+      "summary": "Renyah di luar, lava gula merah di dalam. Kamu tahu gigitan pertama bakal melepuh dan tetap kamu gigit.",
+      "comment": "Cuma gelas kertas yang misahin kamu sama sirupnya."
+    },
+    {
+      "id": "bungeoppang",
+      "emoji": "🐟",
+      "name": "Bungeoppang",
+      "tease": "Bentuk ikan, isi kacang merah",
+      "title": "Kepala atau Ekor",
+      "meter": "Ritual musim dingin",
+      "summary": "Kue bentuk ikan isi kacang merah manis, dijual hangat per kantong. Kamu punya pendapat keras soal mulai dari ujung mana.",
+      "comment": "Kepala duluan berarti berani. Ekor duluan berarti sabar. Pilih."
+    },
+    {
+      "id": "gyeranppang",
+      "emoji": "🥚",
+      "name": "Gyeranppang",
+      "tease": "Telur utuh di atas roti",
+      "title": "Sarapan dalam Roti",
+      "meter": "Diam-diam ngenyangin",
+      "summary": "Roti manis dengan satu telur utuh dipanggang di atasnya. Kamu pilih jajan yang diam-diam jadi makan dan pergi dengan puas.",
+      "comment": "Kamu makan sambil berdiri, di jalan ke suatu tempat."
+    },
+    {
+      "id": "odeng",
+      "emoji": "🍢",
+      "name": "Tusuk Odeng",
+      "tease": "Kuah gratis di gelas kertas",
+      "title": "Penyeruput Kuah",
+      "meter": "Tangan hangat",
+      "summary": "Odeng dilipat di tusuk, direndam kuah panas. Kamu berdiri di dekat panci, nyeruput dari gelas kertas, dan ngitung tusukmu dengan jujur.",
+      "comment": "Penjualnya percaya kamu ngitung tusuk sendiri. Dan kamu jujur."
+    },
+    {
+      "id": "tornado",
+      "emoji": "🥔",
+      "name": "Tornado Potato",
+      "tease": "Satu kentang, satu spiral panjang",
+      "title": "Pemburu Spiral",
+      "meter": "Foto dulu",
+      "summary": "Satu kentang utuh dipotong jadi spiral panjang di tusuk. Setengah jajan, setengah properti foto, dan kamu datang buat dua-duanya.",
+      "comment": "Bubuk bumbunya selalu nempel di lengan bajumu."
+    },
+    {
+      "id": "sundae",
+      "emoji": "🌭",
+      "name": "Sundae",
+      "tease": "Sosis darah Korea",
+      "title": "Pemakan Berani",
+      "meter": "Tanpa takut",
+      "summary": "Sosis darah isi soun, dicocol garam. Kamu skip opsi aman dan pesan yang warga lokal pesan.",
+      "comment": "Kamu minta hati juga di sampingnya."
+    },
+    {
+      "id": "dakkochi",
+      "emoji": "🍗",
+      "name": "Dakkochi",
+      "tease": "Sate ayam berbumbu",
+      "title": "Pengikut Asap Panggangan",
+      "meter": "Ngikutin bau",
+      "summary": "Ayam dan daun bawang di tusuk, dipanggang dan diolesi saus manis pedas. Kamu nemu kedainya dari baunya sebelum lihat.",
+      "comment": "Satu tusuk cuma pemanasan."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "kpop-trainee",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "Bisa Bertahan Jadi Trainee K-Pop?",
+  "emoji": "🏋️",
+  "blurb": "Evaluasi bulanan, aturan asrama, latihan jam 6.",
+  "culture": "Kebanyakan idol K-pop latihan bertahun-tahun sebelum debut. Trainee tinggal di asrama agensi, ikut kelas vokal, dance, dan bahasa, lalu ngadepin evaluasi bulanan yang bisa bikin mereka dicoret. HP dan pacaran sering dibatasi. Acara survival audisi bikin sistem ini jadi tontonan, dengan ranking tiap minggu dan penonton yang voting siapa yang debut.",
+  "tags": [
+    "screen",
+    "work"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Panggilan latihan jam 6 pagi.",
+      "a": "Bangun, tapi pelan-pelan.",
+      "b": "Aku sudah pemanasan dari jam lima."
+    },
+    {
+      "q": "Program diet.",
+      "a": "Diikutin hampir tiap hari.",
+      "b": "Dicatat sampai ke gram."
+    },
+    {
+      "q": "Evaluasi bulanan.",
+      "a": "Pasrah aja.",
+      "b": "Sudah latihan dua ratus kali."
+    },
+    {
+      "q": "HP-mu disita.",
+      "a": "Bakal berat sih.",
+      "b": "Bagus. Lebih fokus."
+    },
+    {
+      "q": "Teman setim lagi down.",
+      "a": "Aku hibur.",
+      "b": "Kami latihan bareng sampai jam 3 pagi."
+    },
+    {
+      "q": "Debut masih mungkin, bertahun-tahun lagi.",
+      "a": "Aku pertimbangin opsi lain.",
+      "b": "Nggak cabut sampai debut."
+    }
+  ],
+  "results": [
+    {
+      "id": "visitor",
+      "min": 0,
+      "max": 1,
+      "title": "Gugur Hari Pertama",
+      "meter": "Kangen kasur",
+      "summary": "Kamu kuat sekitar sehari, dan jujurly itu sehat. Tidur, snack, dan HP itu penting buat kamu.",
+      "comment": "Tapi kamu bakal jadi fans yang keren."
+    },
+    {
+      "id": "week",
+      "score": 2,
+      "title": "Lolos Bulan Pertama",
+      "meter": "Pegal tapi bangga",
+      "summary": "Kebanyakan manusia normal, sedikit ambis. Kamu lolos evaluasi pertama, terus mikir kenapa dulu daftar.",
+      "comment": "Kakimu masih ingat bulan itu."
+    },
+    {
+      "id": "steady",
+      "score": 3,
+      "title": "Trainee Jangka Panjang",
+      "meter": "Bertahun-tahun di asrama",
+      "summary": "Setengah normal, setengah mesin. Kamu bertahan bertahun-tahun, makin jago tiap bulan, dan diam-diam jadi roommate favorit.",
+      "comment": "Sabar itu posisi rahasiamu."
+    },
+    {
+      "id": "finalist",
+      "score": 4,
+      "title": "Finalis Survival Show",
+      "meter": "Ranking tiap minggu",
+      "summary": "Hampir all in. Kamu sampai babak final acara audisi dan nangis di panggung pas namamu dipanggil.",
+      "comment": "Editingnya bikin kamu kayak villain. Kamu nggak pantas digituin."
+    },
+    {
+      "id": "debut",
+      "min": 5,
+      "max": 6,
+      "title": "Debut Jadi Center",
+      "meter": "Lahir buat ini",
+      "summary": "Semua pilihan all in. Jam lima pagi, makan dicatat, tanpa HP, tanpa ngeluh. Kamu debut di posisi center.",
+      "comment": "Foto trainee-mu bakal viral suatu hari. Siap-siap."
+    }
+  ]
+}

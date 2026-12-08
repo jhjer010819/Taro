@@ -1,0 +1,91 @@
+{
+  "id": "kpop-concept",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "Konsep Debut Idol-mu",
+  "emoji": "✨",
+  "blurb": "Girl crush, dreamy, dark, atau retro. Debutmu gimana.",
+  "culture": "Tiap comeback K-pop punya konsep: tampilan, cerita, dan sound yang nyatuin MV, outfit, dan foto. Banyak grup debut dengan konsep fresh dan imut, lalu ganti ke dark atau powerful belakangan. Fans kasih nama konsep kayak girl crush, dreamy, retro, dan teen crush, dan foto albumnya digarap seserius lagunya.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Pilih palet warna.",
+      "a": "Pastel.",
+      "b": "Hitam dan merah."
+    },
+    {
+      "q": "Lokasi MV.",
+      "a": "Sekolah, ladang bunga.",
+      "b": "Gedung terbakar malam hari."
+    },
+    {
+      "q": "Outfit panggung.",
+      "a": "Sweater kembaran.",
+      "b": "Kulit, rantai, boots."
+    },
+    {
+      "q": "Koreografinya.",
+      "a": "Point move imut yang gampang ditiru.",
+      "b": "Tajam, pas di tiap beat drop."
+    },
+    {
+      "q": "Vibe di depan kamera.",
+      "a": "Senyum lebar.",
+      "b": "Kontak mata nggak putus."
+    },
+    {
+      "q": "Judul album.",
+      "a": "Spring Diary.",
+      "b": "Villain Era."
+    }
+  ],
+  "results": [
+    {
+      "id": "fresh",
+      "min": 0,
+      "max": 1,
+      "title": "Fresh dan Imut",
+      "meter": "Buku harian musim semi",
+      "summary": "Pastel, ceria, dan mustahil dibenci. Debutmu ada seragam sekolah, ladang bunga, dan point move yang ditiru semua anak.",
+      "comment": "Nama fandom-mu gemes banget."
+    },
+    {
+      "id": "dreamy",
+      "score": 2,
+      "title": "Dreamy",
+      "meter": "Soft focus",
+      "summary": "Kebanyakan lembut dengan sedikit misteri. Awan, glitter, dan lagu yang rasanya kayak ketiduran dengan bahagia.",
+      "comment": "MV-mu ada lore-nya. Fans masih mecahin."
+    },
+    {
+      "id": "retro",
+      "score": 3,
+      "title": "Retro",
+      "meter": "Kaset pita",
+      "summary": "Setengah manis, setengah berani. Mobil antik, lampu disko, dan synth yang bunyinya kayak dekade sebelum kamu lahir.",
+      "comment": "Merch-mu ada kaset beneran."
+    },
+    {
+      "id": "crush",
+      "score": 4,
+      "title": "Girl Crush",
+      "meter": "Pede, nggak tersentuh",
+      "summary": "Hampir semuanya berani. Koreo kuat, outfit tajam, dan lirik soal nggak butuh siapa-siapa.",
+      "comment": "Tatapanmu lewat kamera bisa bikin orang salting parah."
+    },
+    {
+      "id": "dark",
+      "min": 5,
+      "max": 6,
+      "title": "Konsep Dark",
+      "meter": "Era villain",
+      "summary": "Semua pilihan dark. Api, rantai, album pakai nama villain, dan panggung dengan api beneran.",
+      "comment": "MV-nya ada content warning. Itu pujian."
+    }
+  ]
+}

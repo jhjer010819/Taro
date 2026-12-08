@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-ending",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Ending Drakor-mu",
+  "emoji": "🎞️",
+  "blurb": "Nikah, lompat waktu, atau open ending. Episode 16 punyamu.",
+  "culture": "Kebanyakan drakor direncanakan satu musim sekitar enam belas episode, jadi fans sering debat soal ending. Ada yang ditutup nikah dan punya bayi. Banyak yang lompat satu sampai tiga tahun. Ada yang dibiarkan menggantung, dan beberapa sengaja bikin patah hati. Second lead jarang dapat ceweknya, dan fans masih bikin petisi soal itu.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Kamu lebih suka.",
+      "a": "Semua dijelasin.",
+      "b": "Misteri yang kupikirin berminggu-minggu."
+    },
+    {
+      "q": "Penjahatnya.",
+      "a": "Masuk penjara, kasus beres.",
+      "b": "Dapat arc tobat dan spin-off."
+    },
+    {
+      "q": "Pasangannya.",
+      "a": "Nikah, punya anjing.",
+      "b": "Dipisah takdir, ketemu lagi di penyeberangan."
+    },
+    {
+      "q": "Timeline.",
+      "a": "Selesai di tempat mulainya.",
+      "b": "Tiga tahun kemudian, gaya rambut beda."
+    },
+    {
+      "q": "Second lead.",
+      "a": "Ketemu orang baru. Semua happy.",
+      "b": "Pergi di tengah salju. Fans ngamuk."
+    },
+    {
+      "q": "Shot terakhir.",
+      "a": "Makan malam keluarga.",
+      "b": "Bangku kosong dan satu daun jatuh."
+    }
+  ],
+  "results": [
+    {
+      "id": "wedding",
+      "min": 0,
+      "max": 1,
+      "title": "Nikah dan Punya Anjing",
+      "meter": "Bahagia selamanya",
+      "summary": "Kamu mau semua ujung ceritanya diikat. Nikah, montase bulan madu, anak anjing, semua pemain joget pas credit.",
+      "comment": "Yang nangis cuma air mata bahagia."
+    },
+    {
+      "id": "epilogue",
+      "score": 2,
+      "title": "Epilog Manis",
+      "meter": "Satu adegan lagi",
+      "summary": "Kebanyakan rapi, satu kejutan. Ending-nya bahagia, lalu adegan setelah credit ngasih kode bayi atau sekuel.",
+      "comment": "Tonton credit sampai habis. Selalu."
+    },
+    {
+      "id": "timeskip",
+      "score": 3,
+      "title": "Lompat Tiga Tahun",
+      "meter": "Gaya rambut beda",
+      "summary": "Setengah tuntas, setengah drama. Semua ke luar negeri, dewasa, lalu ketemu lagi persis di tempat awal.",
+      "comment": "Gaya rambutnya nunjukin seberapa sedih jedanya."
+    },
+    {
+      "id": "open",
+      "score": 4,
+      "title": "Open Ending",
+      "meter": "Fans masih debat",
+      "summary": "Hampir selalu pilih misteri. Tatapan, senyum, layar gelap. Internet bakal debat bertahun-tahun.",
+      "comment": "Di suatu forum ada thread soal kamu, 900 halaman."
+    },
+    {
+      "id": "sad",
+      "min": 5,
+      "max": 6,
+      "title": "Final Tragis",
+      "meter": "Patah hati nasional",
+      "summary": "Semua pilihan drama. Salju, surat perpisahan, dan ending yang bikin satu negara izin nggak masuk kerja.",
+      "comment": "Penonton butuh drama healing setelah kamu."
+    }
+  ]
+}

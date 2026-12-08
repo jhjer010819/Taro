@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-watcher",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Kamu Penonton Drakor Tipe Apa",
+  "emoji": "🍿",
+  "blurb": "Satu episode semalam, atau enam belas dalam sekali weekend.",
+  "culture": "Fans internasional nonton drakor lewat streaming dan subtitle buatan fans, dan kebiasaannya jadi budaya sendiri. Ada yang maraton satu serial dalam sekali weekend. Ada yang baca ending duluan di internet. Banyak yang punya daftar tontonan, nangis pas OST, dan hafal kata Korea kayak daebak, oppa, dan saranghae tanpa sengaja belajar.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Malam ini berapa episode.",
+      "a": "Satu, terus tidur.",
+      "b": "Jam 4 pagi, aku di episode sebelas."
+    },
+    {
+      "q": "Spoiler.",
+      "a": "Ogah. Mau ngerasain sendiri.",
+      "b": "Baca ending duluan biar tenang."
+    },
+    {
+      "q": "Subtitle.",
+      "a": "Selalu.",
+      "b": "Aku pause buat belajar kata Koreanya."
+    },
+    {
+      "q": "OST-nya.",
+      "a": "Musik latar yang enak.",
+      "b": "Repeat terus. Nangis di nada piano pertama."
+    },
+    {
+      "q": "Habis episode terakhir.",
+      "a": "Mulai yang baru.",
+      "b": "Langsung nonton ulang, pakai komentar."
+    },
+    {
+      "q": "Watchlist-mu.",
+      "a": "Beberapa judul di kepala.",
+      "b": "Spreadsheet dengan rating dan kode warna."
+    }
+  ],
+  "results": [
+    {
+      "id": "casual",
+      "min": 0,
+      "max": 1,
+      "title": "Penonton Santai",
+      "meter": "Satu per malam",
+      "summary": "Kamu nonton dengan ritme sehat dan beneran tidur. Jujurly, keren.",
+      "comment": "Teman-temanmu kira kamu bohong."
+    },
+    {
+      "id": "crier",
+      "score": 2,
+      "title": "Si Gampang Nangis",
+      "meter": "Tisu di samping",
+      "summary": "Kebanyakan kalem, tapi OST-nya selalu kena. Nada piano pertama dan kamu sudah tumbang.",
+      "comment": "Kamu pernah nangis di adegan ramyeon. Itu emosional."
+    },
+    {
+      "id": "spoiler",
+      "score": 3,
+      "title": "Si Cek Spoiler",
+      "meter": "Ending duluan",
+      "summary": "Setengah santai, setengah serius. Kamu baca ending sebelum episode dua dan nikmatin perjalanannya tanpa stres.",
+      "comment": "Kamu tahu siapa yang mati. Nggak bakal spill."
+    },
+    {
+      "id": "learner",
+      "score": 4,
+      "title": "Belajar Korea Tanpa Sadar",
+      "meter": "Daebak",
+      "summary": "Hampir all in. Kamu pause buat kosakata, bilang daebak keras-keras, dan bisa pesan ramyeon pakai bahasa Korea.",
+      "comment": "Keyboard HP-mu sekarang ada Hangul."
+    },
+    {
+      "id": "binger",
+      "min": 5,
+      "max": 6,
+      "title": "Tukang Maraton Weekend",
+      "meter": "Enam belas dalam dua hari",
+      "summary": "Semua pilihan all in. Kamu namatin satu serial dari Jumat malam sampai Minggu, dan ada spreadsheet buat buktinya.",
+      "comment": "Sinar matahari cuma mitos. Episode tujuh belas nggak ada. Sudah kamu cek."
+    }
+  ]
+}

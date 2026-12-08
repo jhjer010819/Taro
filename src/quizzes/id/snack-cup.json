@@ -1,0 +1,96 @@
+{
+  "id": "snack-cup",
+  "kind": "worldcup",
+  "title": "Piala Dunia Jajan Minimarket Korea",
+  "emoji": "🏆",
+  "blurb": "Pilih yang lebih bikin ngiler. Jajan malammu menang.",
+  "culture": "Minimarket di Korea buka semalaman dan rasanya kayak food court mini. Ada keran air panas buat cup noodle, microwave, dan meja di dekat jendela buat makan. Kimbap tuna, fish cake bar, sekaleng bir, dan sebungkus keripik sudah jadi makan malam lengkap tengah malam, dan telur panggang nongkrong di dekat kasir. Honey Butter Chips sempat habis di seluruh negeri pas rilis tahun 2014. Mi Buldak jadi tantangan pedas yang orang rekam sambil kalah.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 162400,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "kimbap",
+      "emoji": "🍙",
+      "name": "Kimbap Tuna",
+      "tease": "Digulung, masalah beres",
+      "title": "Loyalis Kimbap Tuna",
+      "meter": "Yang biasa",
+      "summary": "Kamu percaya sama rasionya. Bahkan di sebelah produk baru, kamu ambil yang biasa.",
+      "comment": "Rekomendasi teman kamu dengerin. Di kasir tetap tuna."
+    },
+    {
+      "id": "ramyeon",
+      "emoji": "🍜",
+      "name": "Cup Ramyeon",
+      "tease": "Tiga menit, satu-satunya yang pasti hari ini",
+      "title": "Tutup Setengah Buka",
+      "meter": "3 menit itu janji",
+      "summary": "Kamu pilih makanan dengan waktu tunggu yang pasti. Tiga menit itu janji yang bisa ditepati. Di dalam uapnya, harimu diberesin seadanya.",
+      "comment": "Mi kembang berarti harimu agak molor."
+    },
+    {
+      "id": "hotbar",
+      "emoji": "🧀",
+      "name": "Fish Cake Bar Keju",
+      "tease": "Judi 30 detik",
+      "title": "Penjudi Microwave",
+      "meter": "Taruhan 30 detik",
+      "summary": "Kurang lama dingin, kelamaan jadi lava. Kamu sengaja beli batasnya. Spontan, tapi tetap lihat jam.",
+      "comment": "Tiga puluh detik lagi itu motto hidupmu. Kadang gosong."
+    },
+    {
+      "id": "cone",
+      "emoji": "🍦",
+      "name": "Es Krim Cone",
+      "tease": "Dessert gantiin makan malam",
+      "title": "Langsung ke Freezer",
+      "meter": "Freezer duluan",
+      "summary": "Makan dan dessert itu satu kategori. Pintu freezer kebuka, debat selesai. Yang dingin bikin kepala jernih.",
+      "comment": "Dapat hasil ini pas musim dingin? Kamu sudah tahu."
+    },
+    {
+      "id": "beer",
+      "emoji": "🍺",
+      "name": "Bir Kaleng",
+      "tease": "Satu, karena satu itu sepi",
+      "title": "Si Ragu Satu Kaleng",
+      "meter": "Satu aja",
+      "summary": "Setengah detik berhenti di depan kasir. Dua bikin khawatir besok, nol sayang malam ini. Biasanya satu. Kacang ikut.",
+      "comment": "Bukan minum sendirian, cuma nutup hari sendirian. Minta maaf ke diri besok, singkat aja."
+    },
+    {
+      "id": "chip",
+      "emoji": "🍯",
+      "name": "Honey Butter Chips",
+      "tease": "Manis asin, jari jadi emas",
+      "title": "Bungkus Paling Berisik",
+      "meter": "Suara bungkus",
+      "summary": "Manis asin itu jawabannya. Kamu nggak bisa buka bungkus diam-diam. Ujung jari masih keemasan, kamu cerita harimu.",
+      "comment": "Post hasil ini di grup chat dan pasti ada yang datang bawa sebungkus."
+    },
+    {
+      "id": "egg",
+      "emoji": "🥚",
+      "name": "Dua Telur Panggang",
+      "tease": "Nggak ngira lapar itu perasaan",
+      "title": "Suplemen Realita",
+      "meter": "Gizi beneran",
+      "summary": "Di antara jajan yang heboh, kamu ambil telur. Kamu bisa bedain lapar sama sedih. Garam itu selera, bukan pamer.",
+      "comment": "Pas teman beli cup noodle, kamu kasih telur. Itu sayang."
+    },
+    {
+      "id": "buldak",
+      "emoji": "🌶️",
+      "name": "Mi Buldak",
+      "tease": "Ngeluarin hari lewat pedas",
+      "title": "Penakluk Pedas",
+      "meter": "Bakar habis",
+      "summary": "Mau nangis atau nggak, garpunya jalan terus. Stres hari ini keluar lewat kapsaisin. Minum airnya ditunda karena gengsi.",
+      "comment": "Besok pagi agak nyesel. Tapi tetap bakal pilih lagi."
+    }
+  ]
+}

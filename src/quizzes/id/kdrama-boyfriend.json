@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-boyfriend",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Pacar Drakor-mu",
+  "emoji": "💘",
+  "blurb": "CEO dingin atau brondong mata anak anjing. Siapa yang datang.",
+  "culture": "Pacar di drakor ada beberapa tipe yang fans kenal dalam satu adegan. Ada pewaris kaya yang dingin dan mulai luluh di episode delapan, sahabat kecil yang dari dulu ada di situ, dan cowok lebih muda yang orang Korea sebut yeonha-nam, junior yang manggil si cewek noona. Pemeran utama cowok masak ramyeon tengah malam, gendong pas pulang, dan muncul bawa payung tepat di momen yang pas.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Harimu hancur banget.",
+      "a": "Ada yang duduk di sebelahku tanpa ngomong apa-apa.",
+      "b": "Ada yang booking dinner di rooftop dan beresin semuanya."
+    },
+    {
+      "q": "Pilih hadiah.",
+      "a": "Barang kecil yang dia sadar aku butuh.",
+      "b": "Satu toko, ditutup khusus buat malam ini."
+    },
+    {
+      "q": "Gaya chat-nya.",
+      "a": "Singkat tapi konsisten. Selamat pagi tiap hari.",
+      "b": "Jarang, tapi sekali datang, panjang kayak pidato."
+    },
+    {
+      "q": "Ide kencan.",
+      "a": "Ramyeon minimarket di pinggir sungai.",
+      "b": "Yacht pribadi. Kembang api sudah dipesan."
+    },
+    {
+      "q": "Ada yang kurang ajar sama kamu.",
+      "a": "Dia tenang narik aku pergi.",
+      "b": "Dia beli perusahaan tempat orang itu kerja."
+    },
+    {
+      "q": "Cara dia confess.",
+      "a": "Pelan-pelan, setelah sepuluh tahun sahabatan.",
+      "b": "Di tengah hujan, depan semua orang, tanpa aba-aba."
+    }
+  ],
+  "results": [
+    {
+      "id": "puppy",
+      "min": 0,
+      "max": 1,
+      "title": "Brondong Mata Anak Anjing",
+      "meter": "Manggil kamu noona",
+      "summary": "Kamu suka yang hangat dan stabil. Dia lebih muda, bilang selamat pagi tiap hari, cemburunya pun gemesin.",
+      "comment": "Dia bawain tasmu, diminta atau nggak."
+    },
+    {
+      "id": "friend",
+      "score": 2,
+      "title": "Sahabat dari Kecil",
+      "meter": "Dari dulu di situ",
+      "summary": "Kebanyakan kalem, sedikit berkilau. Dia kenal kamu dari umur delapan, dan butuh enam belas episode buat ngomong.",
+      "comment": "Cek foto ulang tahunmu yang keenam. Dia ada di situ."
+    },
+    {
+      "id": "doctor",
+      "score": 3,
+      "title": "Dokter Gila Kerja",
+      "meter": "Nyelamatin nyawa, lupa makan",
+      "summary": "Setengah kalem, setengah megah. Pinter, capek, baik. Jam 3 pagi muncul pakai baju operasi bawa dua kopi.",
+      "comment": "Dia hafal alergimu tapi lupa jadwalnya sendiri."
+    },
+    {
+      "id": "bad-boy",
+      "score": 4,
+      "title": "Bad Boy Penuh Masa Lalu",
+      "meter": "Motor dan rahasia",
+      "summary": "Kamu condong ke drama. Jaket kulit, bekas luka dengan cerita, dan sisi lembut yang cuma keluar pas hujan.",
+      "comment": "Masa lalunya dapat satu episode sendiri. Siapin tisu."
+    },
+    {
+      "id": "ceo",
+      "min": 5,
+      "max": 6,
+      "title": "CEO Dingin",
+      "meter": "Es, lalu kembang api",
+      "summary": "Semua pilihanmu serba wah. Dia punya gedungnya, yacht-nya, kembang apinya, dan luluh total di episode delapan.",
+      "comment": "Sekretarisnya sudah lihat semuanya. Dia nggak bakal spill."
+    }
+  ]
+}

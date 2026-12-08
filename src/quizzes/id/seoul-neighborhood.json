@@ -1,0 +1,90 @@
+{
+  "id": "seoul-neighborhood",
+  "kind": "quiz",
+  "title": "Kamu Cocok di Daerah Mana di Seoul",
+  "emoji": "🏙️",
+  "blurb": "Hongdae, Gangnam, Seongsu, Bukchon. Mau tinggal di mana.",
+  "culture": "Tiap daerah di Seoul punya kepribadian beda banget. Hongdae itu daerah kampus dengan musisi jalanan, klub, dan toko indie. Gangnam itu mengilap, sibuk, penuh kantor dan klinik kecantikan. Seongsu ngubah pabrik lama jadi kafe dan pop-up store. Itaewon itu internasional, Myeongdong jalan belanja yang pasti dilewati semua turis, dan Bukchon masih nyimpan rumah hanok tua di jalan bukit yang sepi.",
+  "tags": [
+    "travel",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Sabtu sore.",
+      "a": "Jalan santai dan museum.",
+      "b": "Musisi jalanan dan kerumunan."
+    },
+    {
+      "q": "Pilih kafe.",
+      "a": "Kafe mungil di rumah tua.",
+      "b": "Pabrik yang jadi kafe, antre di luar."
+    },
+    {
+      "q": "Gaya pakaianmu.",
+      "a": "Klasik dan simpel.",
+      "b": "Apa aja yang lagi baru minggu ini."
+    },
+    {
+      "q": "Rencana malam.",
+      "a": "Di rumah jam sebelas.",
+      "b": "Klub, terus makan jam 4 pagi."
+    },
+    {
+      "q": "Belanja.",
+      "a": "Satu barang bagus yang awet.",
+      "b": "Pop-up store, limited drop."
+    },
+    {
+      "q": "Apartemen impian.",
+      "a": "Jalan sepi, pohon tua.",
+      "b": "Menara kaca, lantai 30, view kota."
+    }
+  ],
+  "results": [
+    {
+      "id": "bukchon",
+      "min": 0,
+      "max": 1,
+      "title": "Bukchon",
+      "meter": "Tenangnya hanok tua",
+      "summary": "Kamu mau bukit sepi, atap genteng, dan rumah teh tanpa musik. Sejarah Seoul jadi tetanggamu.",
+      "comment": "Turis bakal foto pintu rumahmu. Senyum aja."
+    },
+    {
+      "id": "myeongdong",
+      "score": 2,
+      "title": "Myeongdong",
+      "meter": "Seoul klasik",
+      "summary": "Kebanyakan kalem dengan jiwa belanja. Gerobak jajanan, toko skincare, dan Seoul yang pertama kebayang semua orang.",
+      "comment": "Kamu tahu gerobak mana yang gyeranppang-nya paling enak."
+    },
+    {
+      "id": "seongsu",
+      "score": 3,
+      "title": "Seongsu",
+      "meter": "Kafe pabrik",
+      "summary": "Setengah kalem, setengah tren. Pabrik lama jadi kafe, pop-up store, dan toko desain yang kamu datangin tiap weekend.",
+      "comment": "Kamu pernah antre sejam buat pop-up. Worth it."
+    },
+    {
+      "id": "hongdae",
+      "score": 4,
+      "title": "Hongdae",
+      "meter": "Musik jalanan dan begadang",
+      "summary": "Hampir semuanya energi. Busker, toko indie, klub, dan jajanan sampai kereta pagi jalan.",
+      "comment": "Kamu pernah joget sama orang asing di jalan. Dua kali."
+    },
+    {
+      "id": "gangnam",
+      "min": 5,
+      "max": 6,
+      "title": "Gangnam",
+      "meter": "Menara kaca dan nightlife",
+      "summary": "Semua pilihan serba wah. Menara kaca, bar rooftop, semua yang paling baru, dan view kota dari lantai 30.",
+      "comment": "Iya, kamu tahu lagunya. Semua orang nanya."
+    }
+  ]
+}

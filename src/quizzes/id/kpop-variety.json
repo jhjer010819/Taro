@@ -1,0 +1,91 @@
+{
+  "id": "kpop-variety",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "Peranmu di Variety Show K-Pop",
+  "emoji": "🎮",
+  "blurb": "Si ambis, si ngantuk, si tukang curang.",
+  "culture": "Idol K-pop sering banget muncul di variety show dan web series mereka sendiri: game, tantangan masak, episode jalan-jalan, dan misi hukuman. Fans nonton buat lihat kepribadian asli member, dan klip editan dengan caption, efek suara, dan teks gede nyebar di internet. Ada idol yang lebih terkenal karena skill variety daripada musiknya.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Game dimulai.",
+      "a": "Baca aturan dulu.",
+      "b": "Sudah ngelanggar aturan."
+    },
+    {
+      "q": "Misi hukuman.",
+      "a": "Terima dengan anggun.",
+      "b": "Nego, tawar, terus kabur."
+    },
+    {
+      "q": "Tantangan masak.",
+      "a": "Ikutin resep.",
+      "b": "Ada yang kebakar. Aman kok."
+    },
+    {
+      "q": "Timmu kalah.",
+      "a": "GG semuanya.",
+      "b": "Minta rematch di depan kamera."
+    },
+    {
+      "q": "Kamera nyorot kamu, nggak ada kerjaan.",
+      "a": "Ketiduran.",
+      "b": "Mulai joget tanpa naskah."
+    },
+    {
+      "q": "Caption dari editor buat kamu.",
+      "a": "Si Lembut.",
+      "b": "Agen Chaos."
+    }
+  ],
+  "results": [
+    {
+      "id": "sleepy",
+      "min": 0,
+      "max": 1,
+      "title": "Si Ngantuk",
+      "meter": "Tidur di pojok",
+      "summary": "Kamu kalem, kooperatif, dan entah gimana ketiduran di tiap episode. Editor sampai nambahin efek ngorok.",
+      "comment": "Fans bikin kompilasi. Anehnya bikin tenang."
+    },
+    {
+      "id": "mom",
+      "score": 2,
+      "title": "Ibu Grup",
+      "meter": "Snack buat semua",
+      "summary": "Kebanyakan kalem, selalu peduli. Kamu bawa snack, benerin aturan, dan nyetop maknae makan properti makanan.",
+      "comment": "Kameramennya juga dapat snack."
+    },
+    {
+      "id": "chef",
+      "score": 3,
+      "title": "Koki Bencana",
+      "meter": "Dapur kebakaran",
+      "summary": "Setengah kalem, setengah bencana. Kamu coba tantangan masak dan alarm kebakarannya dapat caption sendiri.",
+      "comment": "Kamu bilang rasanya enak. Nggak ada yang percaya."
+    },
+    {
+      "id": "competitor",
+      "score": 4,
+      "title": "Nggak Terima Kalah",
+      "meter": "Rematch, sekarang",
+      "summary": "Hampir semuanya intens. Kamu anggap semua game serius, nuduh orang curang, dan minta ulang.",
+      "comment": "Klip reaksimu lebih banyak views dari lagunya."
+    },
+    {
+      "id": "chaos",
+      "min": 5,
+      "max": 6,
+      "title": "Agen Chaos",
+      "meter": "Ngelanggar semua aturan",
+      "summary": "Semua pilihan kacau. Kamu ngerusak game, nyogok kru, dan joget padahal nggak ada yang minta. Acaranya terkenal gara-gara kamu.",
+      "comment": "Produser rapat soal kamu tiap minggu."
+    }
+  ]
+}

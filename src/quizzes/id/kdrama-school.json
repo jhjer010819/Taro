@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-school",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Peranmu di Drakor Sekolah",
+  "emoji": "🏫",
+  "blurb": "Ketua kelas, murid pindahan, atau legenda sekolah.",
+  "culture": "Drama sekolah itu genre sendiri di Korea, lengkap dengan seragam, guru galak, dan belajar malam sampai jam sepuluh. Tiap pemerannya pasti ada ketua kelas, juara kelas yang pendiam, anak orang kaya, biang onar, dan murid pindahan misterius yang ngubah segalanya. Rooftop tempat rahasia, dan minimarket sepulang sekolah tempat persahabatan dimulai.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Hari pertama semester.",
+      "a": "Barisan depan, buku sudah keluar.",
+      "b": "Telat, datang naik motor."
+    },
+    {
+      "q": "Istirahat makan siang.",
+      "a": "Bareng geng biasa.",
+      "b": "Di rooftop, sendirian, misterius."
+    },
+    {
+      "q": "Belajar malam.",
+      "a": "Beneran belajar.",
+      "b": "Manjat tembok beli tteokbokki."
+    },
+    {
+      "q": "Ada yang berantem.",
+      "a": "Panggil guru.",
+      "b": "Aku yang di tengah-tengah."
+    },
+    {
+      "q": "Festival sekolah.",
+      "a": "Aku panitianya.",
+      "b": "Aku tampil dan satu sekolah teriak."
+    },
+    {
+      "q": "Quote buku tahunan.",
+      "a": "Kerja keras nggak bohong.",
+      "b": "Nggak ada yang tahu aku sebenarnya siapa."
+    }
+  ],
+  "results": [
+    {
+      "id": "president",
+      "min": 0,
+      "max": 1,
+      "title": "Ketua Kelas",
+      "meter": "Pegang clipboard",
+      "summary": "Kalem dan teratur terus. Guru percaya kamu, semua nyontek catatanmu, dan diam-diam kamu yang jalanin sekolah.",
+      "comment": "Kamu tahu rahasia semua orang karena kamu yang ngumpulin formulir."
+    },
+    {
+      "id": "topstudent",
+      "score": 2,
+      "title": "Juara Kelas Pendiam",
+      "meter": "Ranking satu",
+      "summary": "Kebanyakan kalem dengan sisi tersembunyi. Kamu ranking satu dan nggak ada yang tahu kamu bisa nyanyi.",
+      "comment": "Rival kamu juga crush kamu. Klasik."
+    },
+    {
+      "id": "bestie",
+      "score": 3,
+      "title": "Bestie Setia",
+      "meter": "Comic relief",
+      "summary": "Setengah kalem, setengah kacau. Kamu yang tahu segalanya, makan segalanya, dan nyelamatin hari secara nggak sengaja.",
+      "comment": "Separuh plot jalan karena kamu nguping."
+    },
+    {
+      "id": "transfer",
+      "score": 4,
+      "title": "Murid Pindahan Misterius",
+      "meter": "Datang tengah semester",
+      "summary": "Kebanyakan berani. Kamu datang bulan Maret tanpa penjelasan, dan bulan April satu sekolah ngomongin kamu.",
+      "comment": "Lokermu punya rahasia. Sekolah lamamu juga."
+    },
+    {
+      "id": "legend",
+      "min": 5,
+      "max": 6,
+      "title": "Legenda Sekolah",
+      "meter": "Raja rooftop",
+      "summary": "Semua pilihan serba wah. Motor, rooftop, panggung festival. Adik kelas cerita soal kamu.",
+      "comment": "Guru-guru sudah nyerah. Diam-diam mereka fans."
+    }
+  ]
+}

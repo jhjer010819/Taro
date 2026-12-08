@@ -1,0 +1,90 @@
+{
+  "id": "kbbq-role",
+  "kind": "quiz",
+  "title": "Peranmu di Korean BBQ",
+  "emoji": "🥩",
+  "blurb": "Capit, gunting, bungkus selada. Tugasmu di panggangan apa.",
+  "culture": "Di Korean BBQ dagingnya dipanggang di meja, dan semua orang punya tugas. Ada yang pegang capit dan gunting, karena dagingnya dipotong pakai gunting dapur langsung di atas panggangan. Lauk kecil yang disebut banchan datang gratis dan bisa diisi ulang. Daging dibungkus selada bareng bawang putih dan saus ssamjang, dan selalu ada yang nuangin soju buat satu meja.",
+  "tags": [
+    "food",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Daging masuk panggangan.",
+      "a": "Nunggu orang lain yang balik.",
+      "b": "Capitnya sudah di tanganku."
+    },
+    {
+      "q": "Siapa yang motong daging.",
+      "a": "Siapa aja yang mau.",
+      "b": "Aku. Pakai gunting. Rapi."
+    },
+    {
+      "q": "Bungkus selada.",
+      "a": "Kecil, rapi, sekali gigit.",
+      "b": "Daging, bawang putih, kimchi, nasi, saus. Jumbo."
+    },
+    {
+      "q": "Banchan habis.",
+      "a": "Nunggu pelayan.",
+      "b": "Sudah pencet bel panggil."
+    },
+    {
+      "q": "Minuman.",
+      "a": "Air putih aja.",
+      "b": "Aku yang nuangin buat semua, dua tangan."
+    },
+    {
+      "q": "Makan hampir selesai.",
+      "a": "Kenyang.",
+      "b": "Nasi goreng di panggangan. Plus satu porsi samgyeopsal lagi."
+    }
+  ],
+  "results": [
+    {
+      "id": "eater",
+      "min": 0,
+      "max": 1,
+      "title": "Si Tukang Makan Bahagia",
+      "meter": "Cuma mau makan",
+      "summary": "Urusan api kamu serahin ke orang lain dan fokus makan. Piringmu penuh sendiri dan kamu bilang makasih tiap kali.",
+      "comment": "Si tukang panggang suka nyuapin kamu. Win-win."
+    },
+    {
+      "id": "wrapper",
+      "score": 2,
+      "title": "Seniman Bungkus Selada",
+      "meter": "Ssam sempurna",
+      "summary": "Kebanyakan kalem dengan satu passion: bungkus selada sempurna. Kamu bikinin buat orang di sebelah tanpa ditanya.",
+      "comment": "Bungkusanmu pakai ilmu teknik sipil."
+    },
+    {
+      "id": "refiller",
+      "score": 3,
+      "title": "Manajer Banchan",
+      "meter": "Lauk terkendali",
+      "summary": "Setengah kalem, setengah ngatur. Kamu pantau semua lauk dan pencet bel sebelum piring kimchi kosong.",
+      "comment": "Pelayannya hafal mukamu. Mereka suka kamu."
+    },
+    {
+      "id": "pourer",
+      "score": 4,
+      "title": "Tukang Tuang",
+      "meter": "Gelas nggak pernah kosong",
+      "summary": "Hampir selalu gerak. Kamu nuangin buat semua, bikin meja rame, dan ingat siapa yang mau air putih.",
+      "comment": "Kamu tahu aturannya: tuang buat orang lain, jangan buat diri sendiri."
+    },
+    {
+      "id": "master",
+      "min": 5,
+      "max": 6,
+      "title": "Master Panggangan",
+      "meter": "Capit dan gunting",
+      "summary": "Semua pilihan full kontrol. Capit di satu tangan, gunting di tangan lain. Nggak ada yang boleh nyentuh daging selain kamu.",
+      "comment": "Kamu belum pernah makan potongan yang masih panas. Pahlawan."
+    }
+  ]
+}

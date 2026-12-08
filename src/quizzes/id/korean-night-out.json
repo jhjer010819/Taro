@@ -1,0 +1,90 @@
+{
+  "id": "korean-night-out",
+  "kind": "quiz",
+  "title": "Malam Seru ala Korea-mu",
+  "emoji": "🎶",
+  "blurb": "Makan, ronde kedua, karaoke. Malam ini berakhir di mana.",
+  "culture": "Nongkrong malam di Korea sering pindah per ronde, disebut cha. Ronde pertama makan malam, biasanya BBQ sama soju. Ronde kedua di bar atau tenda pinggir jalan yang disebut pojangmacha. Ronde ketiga bisa noraebang, ruang karaoke privat yang disewa per jam, lengkap dengan tamborin dan buku lagu. Ada malam yang berakhir di minimarket dengan ramyeon jam 3 pagi.",
+  "tags": [
+    "food",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Makan malam selesai.",
+      "a": "Pulang dengan bahagia.",
+      "b": "Ronde kedua. Jelas."
+    },
+    {
+      "q": "Pilih tempat.",
+      "a": "Bar tenang dengan camilan enak.",
+      "b": "Tenda pinggir jalan, kursi plastik."
+    },
+    {
+      "q": "Ruang karaoke.",
+      "a": "Dengerin dan tepuk tangan.",
+      "b": "Aku yang pilih lagu pertama dan pegang tamborin."
+    },
+    {
+      "q": "Lagu andalanmu.",
+      "a": "Balada pelan.",
+      "b": "Lagu idol full koreo."
+    },
+    {
+      "q": "Jam 2 pagi.",
+      "a": "Taksi. Kasur.",
+      "b": "Ramyeon minimarket, terus mikir."
+    },
+    {
+      "q": "Paginya.",
+      "a": "Seger.",
+      "b": "Sup pereda mabuk. Haejang-guk."
+    }
+  ],
+  "results": [
+    {
+      "id": "firstround",
+      "min": 0,
+      "max": 1,
+      "title": "Ronde Satu lalu Pulang",
+      "meter": "Legenda sehat",
+      "summary": "Kamu nikmatin makan malam dan pulang selagi masih enak. Dirimu besok berterima kasih.",
+      "comment": "Grup chat bakal kebanjiran foto ronde ketiga."
+    },
+    {
+      "id": "bar",
+      "score": 2,
+      "title": "Langganan Ronde Dua",
+      "meter": "Camilan dan cerita",
+      "summary": "Kebanyakan kalem, sedikit sosial. Ronde kedua yang cozy, camilan, obrolan seru, lalu pulang.",
+      "comment": "Nasihatmu paling ngena setelah satu gelas."
+    },
+    {
+      "id": "pocha",
+      "score": 3,
+      "title": "Filsuf Tenda Pinggir Jalan",
+      "meter": "Deep talk di kursi plastik",
+      "summary": "Setengah kalem, setengah begadang. Kursi plastik, panci panas, dan obrolan soal makna hidup jam 1 pagi.",
+      "comment": "Kamu dapat teman baru dari meja sebelah. Lagi."
+    },
+    {
+      "id": "karaoke",
+      "score": 4,
+      "title": "Bintang Ruang Karaoke",
+      "meter": "Tamborin di tangan",
+      "summary": "Hampir all in. Kamu yang booking ruang karaoke, pilih lagu pertama, dan nyampe nada yang nggak bisa dijelasin.",
+      "comment": "Kamu selalu nambah satu jam."
+    },
+    {
+      "id": "allnight",
+      "min": 5,
+      "max": 6,
+      "title": "Si Begadang Sampai Pagi",
+      "meter": "Sampai matahari terbit",
+      "summary": "Semua pilihan sampai pagi. Makan, tenda, karaoke, ramyeon jam 3, dan sup pereda mabuk pas sunrise.",
+      "comment": "Legenda kamu nambah tiap ronde."
+    }
+  ]
+}

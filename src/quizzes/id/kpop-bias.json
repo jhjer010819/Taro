@@ -1,0 +1,91 @@
+{
+  "id": "kpop-bias",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "Tipe Bias K-Pop-mu",
+  "emoji": "💖",
+  "blurb": "Leader, maknae, visual, si lucu. Siapa yang bikin kamu jatuh.",
+  "culture": "Di K-pop, bias itu member favoritmu, dan bias wrecker itu member yang terus-terusan bikin kamu goyah. Fans kenal kepribadian tiap member lewat variety show dan live streaming, bukan cuma musiknya. Ada yang jatuh ke leader yang bisa diandalkan, ada yang ke maknae yang kacau, dan ada yang ke member pendiam yang ternyata paling lucu.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Yang pertama bikin kamu notice.",
+      "a": "Gestur baik ke fans.",
+      "b": "Performa panggung yang bikin aku ambyar."
+    },
+    {
+      "q": "Pilih kepribadian.",
+      "a": "Tanggung jawab dan hangat.",
+      "b": "Nggak ketebak dan berisik."
+    },
+    {
+      "q": "Energi pas live.",
+      "a": "Ngobrol tenang, nasihat bagus.",
+      "b": "Kacau. Ada yang jatuh."
+    },
+    {
+      "q": "Pesona utamanya.",
+      "a": "Suaranya.",
+      "b": "Stage presence-nya."
+    },
+    {
+      "q": "Momen di variety show.",
+      "a": "Diam-diam bantu member.",
+      "b": "Menang game sambil curang terang-terangan."
+    },
+    {
+      "q": "Punya bias wrecker?",
+      "a": "Nggak, aku setia.",
+      "b": "Punya empat dan mereka semua tahu."
+    }
+  ],
+  "results": [
+    {
+      "id": "leader",
+      "min": 0,
+      "max": 1,
+      "title": "Leader yang Bisa Diandalkan",
+      "meter": "Tangan aman",
+      "summary": "Kamu jatuh karena kebaikan. Member yang ngecek semua sudah makan, kasih pidato, dan ingat nama fans.",
+      "comment": "Bias-mu bakal khawatir sama kamu. Dalam arti baik."
+    },
+    {
+      "id": "vocal",
+      "score": 2,
+      "title": "Vokalis Lembut",
+      "meter": "Satu nada langsung tumbang",
+      "summary": "Kebanyakan kalem, sedikit kebawa. Suara yang bikin kamu berhenti scroll, dan senyum malu habis nada tinggi.",
+      "comment": "Klip live-nya kamu simpan offline. Buat keadaan darurat."
+    },
+    {
+      "id": "quiet",
+      "score": 3,
+      "title": "Si Pendiam yang Lucu",
+      "meter": "Diam-diam kocak",
+      "summary": "Setengah kalem, setengah kacau. Mereka jarang ngomong, terus satu kalimat bikin satu grup ngakak.",
+      "comment": "Kamu sudah ketawa sebelum jokesnya selesai."
+    },
+    {
+      "id": "performer",
+      "score": 4,
+      "title": "Monster Panggung",
+      "meter": "Beda orang di panggung",
+      "summary": "Hampir semuanya intens. Pemalu di luar panggung, nggak terhentikan di atasnya. Kamu jatuh pas dance break dan nggak bangun lagi.",
+      "comment": "Satu fancam sudah kamu tonton lebih dari seratus kali."
+    },
+    {
+      "id": "maknae",
+      "min": 5,
+      "max": 6,
+      "title": "Maknae Kacau",
+      "meter": "Juara bias wrecker",
+      "summary": "Semua pilihan kacau. Kamu suka member paling muda, paling berisik, paling chaos, dan daftar bias-mu ganti tiap minggu.",
+      "comment": "Setia itu cuma konsep. Kamu fans konsep."
+    }
+  ]
+}

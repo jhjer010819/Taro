@@ -1,0 +1,90 @@
+{
+  "id": "korean-cafe",
+  "kind": "quiz",
+  "title": "Pesanan Kafe Korea-mu",
+  "emoji": "☕",
+  "blurb": "Es americano di bulan Januari. Pesananmu ngomong semuanya.",
+  "culture": "Korea punya kafe yang banyak banget dibanding jumlah penduduknya, dan banyak yang bertema: kafe hewan, kafe rooftop, kafe di rumah hanok tua. Orang Korea minum es americano sepanjang tahun, bahkan musim dingin, sampai ada istilah lucu yang artinya mati beku demi es americano. Dessert juga penting, dari serutan es bingsu sampai croffle dan kue raksasa.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Januari, minus sepuluh derajat.",
+      "a": "Latte panas, ya.",
+      "b": "Es americano. Large."
+    },
+    {
+      "q": "Pilih kafe.",
+      "a": "Kafe sepi dekat rumah.",
+      "b": "Kafe tematik yang kulihat di internet."
+    },
+    {
+      "q": "Dessert.",
+      "a": "Nggak usah, kopi aja.",
+      "b": "Bingsu porsi empat orang, buat aku."
+    },
+    {
+      "q": "Berapa lama nongkrong.",
+      "a": "Tiga puluh menit.",
+      "b": "Empat jam, laptop, tiga kali refill."
+    },
+    {
+      "q": "Foto.",
+      "a": "Nggak, langsung minum.",
+      "b": "Dua puluh angle sebelum seruputan pertama."
+    },
+    {
+      "q": "Kartu stamp-mu.",
+      "a": "Lupa terus.",
+      "b": "Penuh sampai kotak terakhir, dua kali."
+    }
+  ],
+  "results": [
+    {
+      "id": "latte",
+      "min": 0,
+      "max": 1,
+      "title": "Latte Panas",
+      "meter": "Hangat dan simpel",
+      "summary": "Kamu pesan yang masuk akal dan minum selagi hangat. Minim drama, selera oke.",
+      "comment": "Barista hafal pesananmu. Kamu pelanggan paling gampang."
+    },
+    {
+      "id": "tea",
+      "score": 2,
+      "title": "Teh Yuja",
+      "meter": "Jam cozy",
+      "summary": "Kebanyakan kalem dengan sisi manis. Teh yuja hangat, sepotong kue, dan satu jam buat diri sendiri.",
+      "comment": "Kamu selalu bawa buku. Selalu baca tiga halaman."
+    },
+    {
+      "id": "croffle",
+      "score": 3,
+      "title": "Pemburu Croffle",
+      "meter": "Dessert duluan",
+      "summary": "Setengah kalem, setengah pecinta manis. Kamu nemu kafe dengan croffle terenak dan pesan dua buat dibagi, terus nggak dibagi.",
+      "comment": "Galeri HP-mu isinya kebanyakan dessert."
+    },
+    {
+      "id": "bingsu",
+      "score": 4,
+      "title": "Gunung Bingsu",
+      "meter": "Dessert itu makanan utama",
+      "summary": "Hampir all in. Menara serutan es, susu kental manis, dan kacang merah, buat satu orang, di musim dingin.",
+      "comment": "Kamu bilang camilan ringan. Bohong."
+    },
+    {
+      "id": "iced",
+      "min": 5,
+      "max": 6,
+      "title": "Es Americano Selamanya",
+      "meter": "Bahkan minus sepuluh",
+      "summary": "Semua pilihan ekstrem. Es americano di tengah badai salju, kafe tematik, empat jam, dan dua puluh foto.",
+      "comment": "Orang Korea punya istilah buat kamu. Artinya rela beku demi kopi es."
+    }
+  ]
+}

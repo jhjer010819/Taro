@@ -1,0 +1,90 @@
+{
+  "id": "jjimjilbang",
+  "kind": "quiz",
+  "title": "Tipe Bertahan di Jjimjilbang",
+  "emoji": "🧖",
+  "blurb": "Ruang sauna, topi handuk, telur panggang. Gaya mandimu gimana.",
+  "culture": "Jjimjilbang itu pemandian dan sauna Korea yang buka sampai larut atau 24 jam. Kamu dapat kaos dan celana pendek seragam, lalu pindah-pindah antara ruang panas, ruang dingin, dan aula besar tempat orang tidur di lantai. Camilan bagian dari ritualnya: telur panggang dan minuman beras manis bernama sikhye. Handuk dilipat jadi topi kecil dengan dua telinga gulung, yang terkenal gara-gara drakor.",
+  "tags": [
+    "travel",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Pilih ruangan.",
+      "a": "Yang hangat. Sedang aja.",
+      "b": "Ruang paling panas. Tahan sampai nggak kuat."
+    },
+    {
+      "q": "Handuknya.",
+      "a": "Dikalungin di leher.",
+      "b": "Dilipat jadi topi domba, lengkap sama telinga."
+    },
+    {
+      "q": "Camilan.",
+      "a": "Air putih aja.",
+      "b": "Telur panggang, dipecahin di jidat, plus sikhye."
+    },
+    {
+      "q": "Tidur di lantai.",
+      "a": "Kalau terpaksa.",
+      "b": "Sudah klaim tempat dan bantal kayu."
+    },
+    {
+      "q": "Berapa lama.",
+      "a": "Sejam.",
+      "b": "Datang Jumat malam. Sekarang Sabtu sore."
+    },
+    {
+      "q": "Kolam air dingin.",
+      "a": "Skip.",
+      "b": "Langsung nyebur, dari ruang paling panas."
+    }
+  ],
+  "results": [
+    {
+      "id": "visitor",
+      "min": 0,
+      "max": 1,
+      "title": "Pengunjung Sopan",
+      "meter": "Hangat, bukan panas",
+      "summary": "Kamu nyoba dengan kalem, di ruang hangat aja, dan pulang dengan rileks. Kunjungan pertama yang terhormat.",
+      "comment": "Lain kali coba telurnya. Percaya prosesnya."
+    },
+    {
+      "id": "napper",
+      "score": 2,
+      "title": "Tukang Tidur di Lantai",
+      "meter": "Nemu pojokan",
+      "summary": "Kebanyakan kalem, satu bakat besar. Kamu nemu spot sempurna di lantai hangat dan tidur kayak bayi.",
+      "comment": "Kamu bakal balik cuma buat tidur siang."
+    },
+    {
+      "id": "snacker",
+      "score": 3,
+      "title": "Fans Telur dan Sikhye",
+      "meter": "Camilan itu intinya",
+      "summary": "Setengah kalem, setengah datang buat makan. Telur panggang, minuman beras manis, mungkin ramyeon. Saunanya cuma sampingan.",
+      "comment": "Kamu tahu jjimjilbang mana yang telurnya paling enak."
+    },
+    {
+      "id": "hatmaster",
+      "score": 4,
+      "title": "Master Topi Domba",
+      "meter": "Telinga handuk terpasang",
+      "summary": "Hampir all in. Handuk dilipat jadi topi domba, ruang panas, kolam dingin, ulang. Kamu kayak poster drakor.",
+      "comment": "Kamu sudah ngajarin tiga turis cara lipat topinya."
+    },
+    {
+      "id": "legend",
+      "min": 5,
+      "max": 6,
+      "title": "Legenda Nginep",
+      "meter": "Sekarang tinggal di sini",
+      "summary": "Semua pilihan ekstrem. Ruang paling panas, kolam dingin, telur di jidat, dan semalam di lantai. Kamu check out besok sorenya.",
+      "comment": "Staf nyapa kamu pakai nama."
+    }
+  ]
+}

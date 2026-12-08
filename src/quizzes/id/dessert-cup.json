@@ -1,0 +1,96 @@
+{
+  "id": "dessert-cup",
+  "kind": "worldcup",
+  "title": "Piala Dunia Dessert Korea",
+  "emoji": "🏆",
+  "blurb": "Delapan dessert, satu juara. Mana yang rela kamu antre.",
+  "culture": "Dessert Korea mulai dari kue istana zaman dulu sampai yang viral musim panas kemarin. Bingsu itu gunungan serutan es susu dengan topping. Yakgwa itu kue madu yang umurnya berabad-abad. Dalgona itu permen gula yang dulu dicetak bentuk dan dicungkil anak-anak. Kafe terus bikin menu baru, dan antrean panjang muncul di depan apa pun yang lagi tren bulan itu.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "bingsu",
+      "emoji": "🍧",
+      "name": "Bingsu",
+      "tease": "Gunung serutan es",
+      "title": "Puncak Bingsu",
+      "meter": "Dibikin buat dibagi",
+      "summary": "Es susu lembut menjulang dengan kacang merah, buah, atau bubuk injeolmi. Kamu pilih dessert yang butuh empat sendok dan habisin pakai satu.",
+      "comment": "Kamu bilang kita bagi ya. Nggak bakal."
+    },
+    {
+      "id": "dalgona",
+      "emoji": "🍬",
+      "name": "Dalgona",
+      "tease": "Permen gula bercetak",
+      "title": "Tangan Stabil",
+      "meter": "Jangan sampai retak",
+      "summary": "Lempengan tipis gula leleh dan soda kue, dicap bentuk. Kamu suka dessert yang sekaligus tes mental.",
+      "comment": "Kamu pernah matahin bentuk bintang. Kamu coba lagi."
+    },
+    {
+      "id": "yakgwa",
+      "emoji": "🍪",
+      "name": "Yakgwa",
+      "tease": "Kue madu berabad-abad",
+      "title": "Jiwa Tua",
+      "meter": "Rasa klasik",
+      "summary": "Kue bentuk bunga direndam madu dan jahe. Kamu pilih manisan tradisional yang bakal disetujui nenekmu.",
+      "comment": "Tren datang dan pergi. Yakgwa tetap."
+    },
+    {
+      "id": "hotteok",
+      "emoji": "🥞",
+      "name": "Hotteok",
+      "tease": "Sirupnya nggigit balik",
+      "title": "Inti Meleleh",
+      "meter": "Hati-hati",
+      "summary": "Panekuk kenyal isi gula merah dan biji-bijian. Kamu tahu dalamnya lava dan tetap kamu gigit.",
+      "comment": "Pegang pakai gelas kertas. Belajar dari pengalaman orang."
+    },
+    {
+      "id": "honeybread",
+      "emoji": "🍞",
+      "name": "Honey Bread",
+      "tease": "Roti panggang, es krim di atasnya",
+      "title": "Bangsawan Kafe",
+      "meter": "Langsung gede",
+      "summary": "Satu balok roti tebal, dioles mentega dan madu, ditumpuk es krim dan whipped cream. Kamu pesan dessert yang datang kayak monumen.",
+      "comment": "Alat makan buat satu. Kalori buat empat."
+    },
+    {
+      "id": "croffle",
+      "emoji": "🥐",
+      "name": "Croffle",
+      "tease": "Croissant dipanggang di cetakan wafel",
+      "title": "Pemburu Tren",
+      "meter": "Lapisan renyah",
+      "summary": "Adonan croissant dipenyet di cetakan wafel sampai renyah karamel. Kamu nemu kafe yang lagi diomongin semua orang sebelum mereka posting.",
+      "comment": "Kamu tahu duluan. Pasti kamu sebut."
+    },
+    {
+      "id": "injeolmi",
+      "emoji": "🍡",
+      "name": "Injeolmi",
+      "tease": "Kue beras berbalut bubuk kedelai",
+      "title": "Purist Kenyal",
+      "meter": "Gurih dan lembut",
+      "summary": "Kue beras lembut digulingkan di bubuk kedelai sangrai. Kamu suka manis yang kalem dan gurih, plus sedikit bubuk di lengan baju.",
+      "comment": "Jangan bersin. Bubuknya terbang ke mana-mana."
+    },
+    {
+      "id": "fishicecream",
+      "emoji": "🐟",
+      "name": "Es Krim Bentuk Ikan",
+      "tease": "Wafer ikan, isi es krim",
+      "title": "Anak Rak Freezer",
+      "meter": "Dingin dan renyah",
+      "summary": "Es krim dan kacang merah di dalam wafer bentuk ikan dari freezer minimarket. Kamu pilih bahagia murah yang nggak pernah gagal.",
+      "comment": "Kepala atau ekor duluan. Kamu punya aturan."
+    }
+  ]
+}

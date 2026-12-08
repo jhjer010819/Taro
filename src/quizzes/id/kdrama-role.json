@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-role",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Peranmu di Drakor",
+  "emoji": "🎬",
+  "blurb": "Hujan, soju, tarik pergelangan. Kamu di-cast jadi siapa.",
+  "culture": "Drakor biasanya cuma sekitar enam belas episode lalu tamat, jadi tiap adegan ada tugasnya. Fans hafal momen klasiknya: payung yang tiba-tiba muncul pas hujan, digendong pulang pas mabuk, pergelangan ditarik di tengah debat, slow zoom sebelum confess. Keluarga kaya punya konglomerat yang disebut chaebol, dan pasti ada satu ibu yang nyodorin amplop uang biar pacar anaknya pergi. Kalau ceritanya sudah lebay parah, orang Korea nyebutnya makjang.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Hujan turun. Nggak bawa payung.",
+      "a": "Neduh dulu. Bentar juga reda.",
+      "b": "Diam di tengah hujan. Pasti ada yang lari bawa payung."
+    },
+    {
+      "q": "Kebanyakan soju.",
+      "a": "Pesan taksi, kabarin grup kalau sudah sampai.",
+      "b": "Digendong pulang. Confess di jalan."
+    },
+    {
+      "q": "Pergelanganmu ditarik pas lagi debat.",
+      "a": "Lepasin dong. Kita omongin baik-baik.",
+      "b": "Tatap balik. Slow zoom. Hening tiga detik."
+    },
+    {
+      "q": "Kabar buruk datang.",
+      "a": "Hela napas. Bikin rencana.",
+      "b": "Gelas jatuh. Pecah slow motion."
+    },
+    {
+      "q": "Keluargamu nggak setuju.",
+      "a": "Ngobrol baik-baik pas makan malam.",
+      "b": "Hujan, gerbang gede, dan aku berlutut di depannya."
+    },
+    {
+      "q": "Episode 16. Ending.",
+      "a": "Nikah sederhana. Nggak ada yang nangis.",
+      "b": "Bandara, lompat dua tahun, tatapan di penyeberangan."
+    }
+  ],
+  "results": [
+    {
+      "id": "best-friend",
+      "min": 0,
+      "max": 1,
+      "title": "Bestie Paling Setia",
+      "meter": "Pahlawan di belakang layar",
+      "summary": "Kamu tenang terus. Kamu yang dengerin curhat jam 2 pagi di tenda pinggir jalan, dan selalu tahu payung ada di mana.",
+      "comment": "Separuh plot beres di meja dapurmu."
+    },
+    {
+      "id": "second-lead",
+      "score": 2,
+      "title": "Sindrom Second Lead",
+      "meter": "Si pembawa payung",
+      "summary": "Kebanyakan tenang, sesekali drama. Kamu datang bawa payung, sup, dan kata-kata yang pas, tapi kamera tetap nyorot orang lain.",
+      "comment": "Separuh penonton tim kamu. Penulisnya nggak."
+    },
+    {
+      "id": "heir",
+      "score": 3,
+      "title": "Pewaris Chaebol",
+      "meter": "Dingin di luar",
+      "summary": "Setengah tenang, setengah drama. Es di kantor, lembek pas hujan. Cuma sekretarismu yang tahu aslinya.",
+      "comment": "Kamu belum pernah bayar makan sendiri. Sekali pun."
+    },
+    {
+      "id": "rival",
+      "score": 4,
+      "title": "Rival Penuh Masa Lalu",
+      "meter": "Plot twist",
+      "summary": "Hampir selalu drama. Kamu biang masalah di episode dua dan flashback paling sedih di episode sebelas.",
+      "comment": "Penonton benci kamu, sampai akhirnya nangis buat kamu."
+    },
+    {
+      "id": "envelope-mom",
+      "min": 5,
+      "max": 6,
+      "title": "Ibu Pembawa Amplop",
+      "meter": "Full makjang",
+      "summary": "Drama di semua pilihan. Kamu nyodorin amplop di meja kafe dan nyuruh orang ambil terus tinggalin anakmu.",
+      "comment": "Makjang artinya lebay maksimal. Kamu puncaknya."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "kpop-fan",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "Kamu Fans K-Pop Tipe Apa",
+  "emoji": "💜",
+  "blurb": "Comeback, photocard, fanchant. Seberapa dalam kamu nyemplung.",
+  "culture": "Fandom K-pop punya ritual sendiri. Grup yang balik dengan lagu baru disebut comeback, dan fans ngitung mundur. Album isinya photocard acak, jadi orang beli beberapa dan tukeran yang dobel. Di konser, fans neriakin fanchant, nama member dan kalimat yang pas sama ketukan tiap lagu, sambil ngayunin lightstick resmi yang warnanya bisa disinkronin venue. Pas bias ulang tahun, fans nyewa kafe, ngedekor, dan bagi-bagi cup sleeve gratis.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Comeback diumumin.",
+      "a": "Oke. Nanti didengerin pas rilis.",
+      "b": "Countdown di lock screen. Teori sudah di-post."
+    },
+    {
+      "q": "Album isinya photocard acak.",
+      "a": "Satu album. Dapat siapa, ya sudah.",
+      "b": "Lima album. Daftar tukeran sudah siap."
+    },
+    {
+      "q": "Konser. Fanchant.",
+      "a": "Tepuk tangan dan nikmatin.",
+      "b": "Semua nama, semua lirik, pas di ketukan."
+    },
+    {
+      "q": "Lightstick-mu.",
+      "a": "Nggak punya. Senter HP cukup.",
+      "b": "Sudah dicas, sinkron, di case, baterai cadangan."
+    },
+    {
+      "q": "Bias ulang tahun.",
+      "a": "Post ucapan selamat.",
+      "b": "Keliling cafe event. Pulang bawa sekantong cup sleeve."
+    },
+    {
+      "q": "Ada yang bilang itu cuma musik.",
+      "a": "Iya juga. Biarin.",
+      "b": "Aku kirim presentasi empat puluh slide."
+    }
+  ],
+  "results": [
+    {
+      "id": "casual",
+      "min": 0,
+      "max": 1,
+      "title": "Pendengar Santai",
+      "meter": "Mode shuffle",
+      "summary": "Kamu suka lagunya, udah itu aja. Nggak ada lightstick, nggak stres, cuma playlist yang makin panjang.",
+      "comment": "Coba nonton satu konser. Dari situ semuanya dimulai."
+    },
+    {
+      "id": "fresh",
+      "score": 2,
+      "title": "Stan Baru",
+      "meter": "Jatuh cepat",
+      "summary": "Kebanyakan santai, tapi satu dua jawaban bikin ketahuan. Kamu sudah hafal nama semua member dan kebanyakan nonton klip variety.",
+      "comment": "Lubangnya dalam. Kamu sudah setengah jalan."
+    },
+    {
+      "id": "collector",
+      "score": 3,
+      "title": "Kolektor Photocard",
+      "meter": "Binder penuh",
+      "summary": "Setengah santai, setengah all in. Binder-mu ada sleeve, tukeranmu ada aturan, dompetmu punya pendapat.",
+      "comment": "Kamu tahu harga pasar persis selembar kertas kecil."
+    },
+    {
+      "id": "chant",
+      "score": 4,
+      "title": "Kapten Fanchant",
+      "meter": "Section paling berisik",
+      "summary": "Hampir all in. Kamu hafal semua fanchant, semua aba-aba, dan kapan lightstick diangkat.",
+      "comment": "Suaramu hilang tiap habis konser."
+    },
+    {
+      "id": "pillar",
+      "min": 5,
+      "max": 6,
+      "title": "Pilar Fandom",
+      "meter": "Devosi penuh",
+      "summary": "Semua pilihan all in. Cafe event, target streaming, presentasi empat puluh slide. Fandom jalan karena orang kayak kamu.",
+      "comment": "Kamu pernah pergi lebih jauh buat fan event daripada buat liburan."
+    }
+  ]
+}

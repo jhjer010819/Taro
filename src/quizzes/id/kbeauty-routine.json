@@ -1,0 +1,90 @@
+{
+  "id": "kbeauty-routine",
+  "kind": "quiz",
+  "title": "Skincare-mu Berapa Step",
+  "emoji": "🧴",
+  "blurb": "Cuci muka langsung beres, atau sepuluh step tiap malam.",
+  "culture": "Skincare Korea terkenal dengan rutinitas berlapis. Rutinitas lengkap bisa mulai dari oil cleanser dan foam cleanser, lalu toner, essence, serum, sheet mask, eye cream, moisturizer, dan sunscreen di pagi hari. Sheet mask murah dan ada di mana-mana, dan toko kecantikan di Seoul jadi tujuan utama turis. Kebanyakan orang pakai jauh lebih sedikit step, dan itu juga nggak apa-apa.",
+  "tags": [
+    "bored",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Rutinitas pagi.",
+      "a": "Air, beres.",
+      "b": "Toner, serum, moisturizer, sunscreen."
+    },
+    {
+      "q": "Sunscreen.",
+      "a": "Kalau lagi panas.",
+      "b": "Tiap hari, di dalam ruangan juga."
+    },
+    {
+      "q": "Sheet mask.",
+      "a": "Sesekali.",
+      "b": "Punya satu laci penuh."
+    },
+    {
+      "q": "Cuci muka.",
+      "a": "Sekali cuci.",
+      "b": "Oil cleanser dulu, lalu foam."
+    },
+    {
+      "q": "Belanja di Seoul.",
+      "a": "Satu masker buat oleh-oleh.",
+      "b": "Koper tambahan khusus skincare."
+    },
+    {
+      "q": "Rak kamar mandimu.",
+      "a": "Tiga botol.",
+      "b": "Sistem berlabel sesuai musim."
+    }
+  ],
+  "results": [
+    {
+      "id": "one",
+      "min": 0,
+      "max": 1,
+      "title": "Pahlawan Satu Step",
+      "meter": "Air dan vibes",
+      "summary": "Air, mungkin sabun, dan muka yang santai banget. Mungkin genmu bagus. Mungkin kamu belum ngecek.",
+      "comment": "Coba minta satu sheet mask dari temanmu. Coba aja."
+    },
+    {
+      "id": "three",
+      "score": 2,
+      "title": "Basic Tiga Step",
+      "meter": "Cuci, lembapin, cabut",
+      "summary": "Kebanyakan simpel, satu kebiasaan bagus. Cleanser, moisturizer, dan sunscreen kalau ingat.",
+      "comment": "Jujurly, dokter kulit bakal bangga."
+    },
+    {
+      "id": "five",
+      "score": 3,
+      "title": "Reguler Lima Step",
+      "meter": "Penganut sunscreen",
+      "summary": "Setengah simpel, setengah serius. Kamu punya toner, serum, dan opini soal tekstur sunscreen.",
+      "comment": "Kamu pernah rekomendasiin produk ke orang asing. Berhasil."
+    },
+    {
+      "id": "seven",
+      "score": 4,
+      "title": "Pejuang Tujuh Step",
+      "meter": "Minggu sheet mask",
+      "summary": "Hampir all in. Double cleansing, essence, serum, dan laci sheet mask yang kamu banggain.",
+      "comment": "Kamu pakai sunscreen di dalam apartemen. Pinter."
+    },
+    {
+      "id": "ten",
+      "min": 5,
+      "max": 6,
+      "title": "Master Sepuluh Step",
+      "meter": "Ritual lengkap",
+      "summary": "Semua pilihan all in. Kamu double cleanse, numpuk tujuh produk, dan rencanain trip ke Seoul berdasarkan toko kecantikan.",
+      "comment": "Kulitmu punya jadwal. Kulitmu sibuk."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "kdrama-trope-cup",
+  "kind": "worldcup",
+  "series": "kdrama",
+  "title": "Piala Dunia Trope Drakor",
+  "emoji": "🏆",
+  "blurb": "Delapan momen klasik, satu juara. Adegan mana yang mau kamu ulang.",
+  "culture": "Drakor sering banget ngulang adegan tertentu sampai fans bikin daftarnya kayak aturan. Tarik pergelangan buat nyetop debat. Pemeran cewek mabuk digendong pulang. Back hug tanpa aba-aba. Truk muncul entah dari mana di momen terburuk, dan amnesia atau rahasia kelahiran bikin plot jungkir balik. Fans ngeluh soal adegan ini, terus tetap nonton ulang.",
+  "tags": [
+    "screen",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "fighters": [
+    {
+      "id": "umbrella",
+      "emoji": "☂️",
+      "name": "Payung",
+      "tease": "Hujan berhenti, cuma buat kamu",
+      "title": "Romantis Payung",
+      "meter": "Cinta anti hujan",
+      "summary": "Kamu suka momen hujan berhenti jatuh ke kamu karena ada yang tiba-tiba datang. Tenang, sinematik, nggak terlupakan.",
+      "comment": "Siapin payung cadangan. Jaga-jaga."
+    },
+    {
+      "id": "piggyback",
+      "emoji": "🎒",
+      "name": "Digendong Pulang",
+      "tease": "Kebanyakan soju",
+      "title": "Penganut Gendongan",
+      "meter": "Dibawa pulang",
+      "summary": "Kamu suka jalan pulang pas mabuk di mana rahasia keluar. Orang yang kuat, jalan sepi, dan confess yang nggak bakal kamu ingat.",
+      "comment": "Besok kamu bakal nyangkal semuanya."
+    },
+    {
+      "id": "wrist",
+      "emoji": "✋",
+      "name": "Tarik Pergelangan",
+      "tease": "Tunggu, jangan pergi",
+      "title": "Fans Tarik Tangan",
+      "meter": "Distop di tengah langkah",
+      "summary": "Kamu hidup buat satu detik pergelangan ditarik dan musiknya berhenti. Nggak sopan. Tapi ikonik.",
+      "comment": "Dokter bilang keseleo. Fans bilang cinta."
+    },
+    {
+      "id": "backhug",
+      "emoji": "🫂",
+      "name": "Back Hug",
+      "tease": "Tanpa aba-aba",
+      "title": "Pecinta Back Hug",
+      "meter": "Hangat mendadak",
+      "summary": "Kamu mau pelukan tiba-tiba dari belakang pas lagi masak atau nangis. Tanpa kata, cuma biola.",
+      "comment": "Ramyeon-nya selalu jadi dingin."
+    },
+    {
+      "id": "truck",
+      "emoji": "🚚",
+      "name": "Truk Maut",
+      "tease": "Muncul entah dari mana",
+      "title": "Pecinta Plot Twist",
+      "meter": "Rem opsional",
+      "summary": "Kamu suka momen semuanya ambyar sekaligus. Truk, teriakan, lalu lompat waktu.",
+      "comment": "Lihat kiri kanan. Dua kali."
+    },
+    {
+      "id": "amnesia",
+      "emoji": "🌀",
+      "name": "Amnesia",
+      "tease": "Kamu siapa ya",
+      "title": "Fans Hapus Ingatan",
+      "meter": "Mulai dari nol",
+      "summary": "Kamu suka tombol reset. Satu kecelakaan dan pasangannya harus jatuh cinta lagi dari awal.",
+      "comment": "Kamu mau nonton kencan pertama dua kali. Literally."
+    },
+    {
+      "id": "secret",
+      "emoji": "📜",
+      "name": "Rahasia Kelahiran",
+      "tease": "Kita saudara? Bentar.",
+      "title": "Ratu Makjang",
+      "meter": "Silsilah kacau",
+      "summary": "Kamu mau lihat muka kaget pas wasiat dibaca dan semua tahu orang tua aslinya siapa.",
+      "comment": "Silsilah keluargamu butuh papan tulis."
+    },
+    {
+      "id": "timeskip",
+      "emoji": "⏳",
+      "name": "Lompat Waktu",
+      "tease": "Tiga tahun kemudian",
+      "title": "Penunggu Time Skip",
+      "meter": "Gaya rambut beda",
+      "summary": "Kamu suka lompatan ke depan: kerjaan baru, rambut baru, dan momen mereka ketemu lagi.",
+      "comment": "Bandaranya selalu kelihatan sama."
+    }
+  ]
+}

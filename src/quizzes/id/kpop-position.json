@@ -1,0 +1,91 @@
+{
+  "id": "kpop-position",
+  "kind": "quiz",
+  "series": "kpop",
+  "title": "Posisimu di Grup K-Pop",
+  "emoji": "🎤",
+  "blurb": "Main vocal, main dancer, rapper, visual. Kamu di mana.",
+  "culture": "Grup K-pop ngasih posisi resmi ke tiap member, dan fans hafal semuanya. Leader ngomong mewakili grup. Main vocal ambil nada tinggi, main dancer jadi poros koreografi, dan rapper pegang bagian rap. Visual itu wajah grup, dan maknae member paling muda yang dimanja sekaligus dijahilin semua orang.",
+  "tags": [
+    "screen",
+    "people"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Ruang latihan, jam 2 pagi.",
+      "a": "Mastiin semua pulang dengan aman.",
+      "b": "Masih ngulang delapan hitungan yang sama."
+    },
+    {
+      "q": "Kamera nyorot kamu.",
+      "a": "Angguk sopan. Balik latihan.",
+      "b": "Kedip. Langsung viral."
+    },
+    {
+      "q": "Lagunya ada nada tinggi gila.",
+      "a": "Kasih ke yang paling jago.",
+      "b": "Kasih ke aku. Sekarang."
+    },
+    {
+      "q": "Sesi wawancara.",
+      "a": "Aku jawab mewakili grup.",
+      "b": "Aku ngomong random dan host-nya ngakak."
+    },
+    {
+      "q": "Snack di backstage.",
+      "a": "Bagi punyaku.",
+      "b": "Nyolong punya member paling tua."
+    },
+    {
+      "q": "Momen solomu.",
+      "a": "Ucapan terima kasih yang tulus.",
+      "b": "Dance break yang nggak ada yang nyangka."
+    }
+  ],
+  "results": [
+    {
+      "id": "leader",
+      "min": 0,
+      "max": 1,
+      "title": "Leader",
+      "meter": "Suara tim",
+      "summary": "Kalem dan tanggung jawab terus. Kamu yang nyatuin tim, kasih pidato, dan ingat ulang tahun semua orang.",
+      "comment": "Nggak ada yang tahu kamu secapek apa. Kamu juga nggak bakal bilang."
+    },
+    {
+      "id": "vocal",
+      "score": 2,
+      "title": "Main Vocal",
+      "meter": "Nada tinggi",
+      "summary": "Kebanyakan stabil dengan satu momen besar. Kamu ambil nada yang bikin satu stadion merinding.",
+      "comment": "Pemanasanmu punya pemanasan sendiri."
+    },
+    {
+      "id": "rapper",
+      "score": 3,
+      "title": "Rapper",
+      "meter": "Nulis lirik",
+      "summary": "Setengah kalem, setengah api. Kamu nulis lirik sendiri dan bisa ganti dari lembut ke sadis dalam delapan bar.",
+      "comment": "Bukumu isinya lirik dan daftar belanja."
+    },
+    {
+      "id": "dancer",
+      "score": 4,
+      "title": "Main Dancer",
+      "meter": "Pusat formasi",
+      "summary": "Hampir selalu berani. Kamu benerin angle semua orang, latihan sampai larut, dan menguasai tiap dance break.",
+      "comment": "Fancam-mu lebih banyak views dari MV-nya."
+    },
+    {
+      "id": "maknae",
+      "min": 5,
+      "max": 6,
+      "title": "Maknae",
+      "meter": "Paling muda, paling berisik",
+      "summary": "Semua pilihan kacau. Kamu paling muda, nyolong snack, jahilin leader, dan entah kenapa selalu dimaafin.",
+      "comment": "Member yang lebih tua pura-pura kesal. Aslinya sayang banget."
+    }
+  ]
+}

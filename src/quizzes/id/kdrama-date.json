@@ -1,0 +1,91 @@
+{
+  "id": "kdrama-date",
+  "kind": "quiz",
+  "series": "kdrama",
+  "title": "Kencan Pertama ala Drakor",
+  "emoji": "🌃",
+  "blurb": "Ramyeon pinggir sungai, gembok menara, atau taman hiburan.",
+  "culture": "Ada tempat yang saking seringnya muncul di drakor, fans sampai datangin pas liburan. Pasangan makan ramyeon instan dari mesin di minimarket pinggir Sungai Han. Mereka pasang gembok cinta di N Seoul Tower di Gunung Namsan. Naik wahana di Lotte World, jalan di gang hanok Bukchon, atau nutup malam di rooftop dengan lampu kota di mana-mana.",
+  "tags": [
+    "screen",
+    "travel"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Pilih waktu.",
+      "a": "Sore. Terang, santai.",
+      "b": "Tengah malam. Kota ini milik kita."
+    },
+    {
+      "q": "Makan.",
+      "a": "Restoran tenang yang dia pesan.",
+      "b": "Ramyeon dari mesin di pinggir sungai."
+    },
+    {
+      "q": "Outfit.",
+      "a": "Nyaman, biasa aja.",
+      "b": "Hoodie couple kejutan dari dia."
+    },
+    {
+      "q": "Jalan-jalan.",
+      "a": "Lewat kampung hanok lama.",
+      "b": "Naik gunung ke menara penuh gembok cinta."
+    },
+    {
+      "q": "Kejutan.",
+      "a": "Dia ingat lagu favoritku.",
+      "b": "Kembang api. Nggak ada yang tahu siapa yang bayar."
+    },
+    {
+      "q": "Selamat malam.",
+      "a": "Lambaian dari halte bus.",
+      "b": "Back hug di depan pintu, slow motion."
+    }
+  ],
+  "results": [
+    {
+      "id": "bukchon",
+      "min": 0,
+      "max": 1,
+      "title": "Jalan di Gang Hanok",
+      "meter": "Tenang dan estetik",
+      "summary": "Kamu suka yang kalem. Jalan di antara rumah beratap genteng tua, minum teh di kafe mungil, banyak diam yang nyaman.",
+      "comment": "Sewa hanbok buat foto. Dia yang bakal maksa."
+    },
+    {
+      "id": "cafe",
+      "score": 2,
+      "title": "Kafe Rooftop",
+      "meter": "Golden hour",
+      "summary": "Kebanyakan kalem, sedikit magis. Kafe rooftop pas senja, minuman couple, dan lampu kota nyala di belakang kalian.",
+      "comment": "Pesan strawberry latte. Itu aturan drama."
+    },
+    {
+      "id": "themepark",
+      "score": 3,
+      "title": "Seharian di Taman Hiburan",
+      "meter": "Teriak lalu gandengan",
+      "summary": "Setengah kalem, setengah seru. Bando kuping hewan, wahana serem, dan tangan yang nggak sengaja kamu genggam.",
+      "comment": "Dia confess di rumah hantu. Selalu."
+    },
+    {
+      "id": "namsan",
+      "score": 4,
+      "title": "Gembok Menara Namsan",
+      "meter": "Cinta di pagar",
+      "summary": "Kebanyakan gestur besar. Naik kereta gantung, gembok dengan dua nama, kuncinya dibuang ke tempat yang nggak bakal ketemu.",
+      "comment": "Tulis tanggalnya di gembok. Nanti kamu butuh bukti."
+    },
+    {
+      "id": "hangang",
+      "min": 5,
+      "max": 6,
+      "title": "Ramyeon Tengah Malam di Sungai Han",
+      "meter": "Puncak drakor",
+      "summary": "Semua pilihan full drama. Tengah malam, sungai, ramyeon dari mesin, dan kembang api yang nggak ada yang rencanain.",
+      "comment": "Kalau diajak mampir makan ramyeon, itu bukan soal ramyeon."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "korea-trip",
+  "kind": "quiz",
+  "title": "Kamu Cocoknya ke Mana di Korea",
+  "emoji": "🧳",
+  "blurb": "Neon atau sunrise. Tujuan pertamamu kepilih sendiri.",
+  "culture": "Korea cukup kecil sampai kereta cepat KTX bisa bawa kamu dari Seoul ke Busan sekitar dua setengah jam. Kebanyakan trip pertama mulai dari Seoul, tapi tiap kota punya ciri sendiri. Busan punya pantai di dalam kota. Jeonju punya satu kawasan penuh rumah tradisional hanok. Gyeongju jadi ibu kota Kerajaan Silla sekitar seribu tahun. Gangneung terkenal dengan jalan kopi di tepi laut, dan Jeju itu pulau vulkanik yang cuma sebentar naik pesawat ke selatan.",
+  "tags": [
+    "travel",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-08",
+  "questions": [
+    {
+      "q": "Malam pertama. Rencananya?",
+      "a": "Neon, rame, jalanan yang nggak pernah tidur.",
+      "b": "Tidur cepat. Mau lihat sunrise."
+    },
+    {
+      "q": "Pilih pemandangan.",
+      "a": "Skyline dari rooftop.",
+      "b": "Laut atau gunung. Tanpa gedung."
+    },
+    {
+      "q": "Keliling naik apa.",
+      "a": "Subway. Semua jalur, semua transit.",
+      "b": "Sewa mobil, atau jalan kaki aja."
+    },
+    {
+      "q": "Target makan.",
+      "a": "Yang antreannya paling panjang.",
+      "b": "Satu tempat lama yang warga lokal datangin puluhan tahun."
+    },
+    {
+      "q": "Belanja.",
+      "a": "Iya. Skincare, baju, koper tambahan.",
+      "b": "Satu oleh-oleh. Beres."
+    },
+    {
+      "q": "Sore ideal.",
+      "a": "Kafe hopping di antara spot foto.",
+      "b": "Rebahan di pantai atau bukit."
+    }
+  ],
+  "results": [
+    {
+      "id": "seoul",
+      "min": 0,
+      "max": 1,
+      "title": "Seoul",
+      "meter": "Mode kota",
+      "summary": "Kamu mau kota dengan volume full. Pasar malam, transit subway, kafe di tiap sudut, dan kantong belanjaan di hari kedua.",
+      "comment": "Nginep dekat Hongdae atau Seongsu. Tidur opsional."
+    },
+    {
+      "id": "busan",
+      "score": 2,
+      "title": "Busan",
+      "meter": "Kota plus pantai",
+      "summary": "Kebanyakan kota, tapi butuh angin laut. Busan kasih dua-duanya: pantai di dalam kota, pasar ikan raksasa, dan kampung warna-warni di lereng bukit.",
+      "comment": "Makan di pasar ikan, terus jalan-jalan di Pantai Haeundae."
+    },
+    {
+      "id": "jeonju",
+      "score": 3,
+      "title": "Jeonju",
+      "meter": "Jalan tua, makan besar",
+      "summary": "Setengah kota, setengah santai. Jeonju punya satu kampung rumah hanok beratap genteng, dan serius banget soal bibimbap.",
+      "comment": "Sewa hanbok buat foto. Pesan banchan lebih dari yang kamu butuh."
+    },
+    {
+      "id": "gyeongju",
+      "score": 4,
+      "title": "Gyeongju",
+      "meter": "Jalan-jalan seribu tahun",
+      "summary": "Kamu condong santai. Gyeongju jadi ibu kota kerajaan sekitar seribu tahun, dan kamu bisa sepedaan di antara makam raja berumput dan kuil tua.",
+      "comment": "Sewa sepeda. Tunggu sampai kolam istananya nyala malam hari."
+    },
+    {
+      "id": "gangneung",
+      "score": 5,
+      "title": "Gangneung",
+      "meter": "Kopi di tepi laut",
+      "summary": "Hampir semuanya santai. Gangneung punya jalan kopi di sepanjang pantai dan salah satu sunrise terbaik di pesisir timur.",
+      "comment": "Pasang alarm buat sunrise. Kopinya habis itu."
+    },
+    {
+      "id": "jeju",
+      "score": 6,
+      "title": "Pulau Jeju",
+      "meter": "Waktu pulau",
+      "summary": "Semua pilihan santai. Jeju itu pulau vulkanik dengan tembok batu hitam, bukit kecil berumput yang disebut oreum, dan jeruk di mana-mana.",
+      "comment": "Sewa mobil, pilih pantai sepi, dan sengaja nggak ngapa-ngapain."
+    }
+  ]
+}
