@@ -211,8 +211,41 @@ if (resultPage) {
 // shows on touch devices whose browser can share files.
 const storyBase = () => ({ id: resultPage?.dataset.quiz || "", result: resultPage?.dataset.result || "" })
 
+// The image is downloaded from a blob made in the page, not from its web address.
+// Chrome on Android asks before saving a file from a URL, but saves a page-made
+// blob straight away and offers to open it (in Gallery). The timetable tool saves
+// the same way. If the fetch fails, the plain link download still runs.
+const storyBlobs = new Map()
+function storyBlob(link) {
+  if (!storyBlobs.has(link)) {
+    storyBlobs.set(
+      link,
+      fetch(link.href)
+        .then((response) => (response.ok ? response.blob() : null))
+        .catch(() => null),
+    )
+  }
+  return storyBlobs.get(link)
+}
+
 for (const link of document.querySelectorAll("[data-story-save]")) {
-  link.addEventListener("click", () => track("story_save", { ...storyBase(), method: "download" }))
+  let blob = null
+  storyBlob(link).then((ready) => {
+    blob = ready
+  })
+  link.addEventListener("click", (event) => {
+    track("story_save", { ...storyBase(), method: "download" })
+    if (!blob) return
+    event.preventDefault()
+    const url = URL.createObjectURL(blob)
+    const save = document.createElement("a")
+    save.href = url
+    save.download = link.getAttribute("download") || "taro.png"
+    document.body.append(save)
+    save.click()
+    save.remove()
+    window.setTimeout(() => URL.revokeObjectURL(url), 10000)
+  })
 }
 
 const coarse = window.matchMedia?.("(pointer: coarse)").matches
