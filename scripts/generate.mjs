@@ -49,10 +49,20 @@ function xml(value) {
   return String(value)
     .split(" ")
     .map((part, index) => {
-      const dx = index === 0 ? "" : ` dx="0.28em"`
+      const dx = index === 0 ? "" : ` dx="${GAP_EM}em"`
       return `<tspan${dx}>${esc(part)}</tspan>`
     })
     .join("")
+}
+
+// Word gaps are dx offsets (see xml), and resvg leaves dx out when it lines text up
+// on text-anchor. A centred line with gaps was drawn half its gaps to the right, and an
+// end-anchored one ran past its x by all of them. Move x back by the same amount.
+const GAP_EM = 0.28
+function anchorX(line, x, size, anchor = "middle") {
+  const gaps = String(line).split(" ").length - 1
+  const shift = gaps * GAP_EM * size * (anchor === "end" ? 1 : 0.5)
+  return Math.round((x - shift) * 10) / 10
 }
 
 function chars(value) {
@@ -72,6 +82,9 @@ function isMostlyLatin(text) {
 }
 
 function lineMax(text, cjkMax) {
+  // Without spaces every character can end a line, so lines can run longer: the CJK
+  // limits here were set for Korean, where a line can only break between words.
+  if (!isMostlyLatin(text) && !String(text).includes(" ")) return Math.round(cjkMax * 1.35)
   if (!isMostlyLatin(text)) return cjkMax
   return Math.max(cjkMax, 34)
 }
@@ -99,10 +112,41 @@ function wrapTitle(title, max = 10) {
   return lines.slice(0, 3)
 }
 
+// Characters a Japanese line must not start with (kinsoku): they stay on the line before.
+const NO_LINE_START = new Set([..."、。，．・：；！？）」』】〕〉》ー～…ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ!?),.:;"])
+
+// Break a word that has no spaces (a Japanese sentence) into pieces of at most max
+// characters, preferring to break just after 、 or 。 near the end of a piece.
+function breakSpaceless(word, max) {
+  const all = chars(word)
+  const pieces = []
+  let start = 0
+  while (all.length - start > max) {
+    let end = start + max
+    for (let at = end; at > start + max - 6; at -= 1) {
+      if ("、。！？".includes(all[at - 1])) {
+        end = at
+        break
+      }
+    }
+    while (end < all.length && NO_LINE_START.has(all[end])) end += 1
+    pieces.push(all.slice(start, end).join(""))
+    start = end
+  }
+  if (start < all.length) pieces.push(all.slice(start).join(""))
+  return pieces
+}
+
 function wrapByWidth(text, max) {
   const lines = []
   let current = ""
-  for (const word of String(text).split(" ")) {
+  // Text is wrapped at spaces. Japanese has none, so a long run without spaces is
+  // broken by character first; before, a whole Japanese sentence stayed one line and
+  // ran off both sides of the poster.
+  const words = String(text)
+    .split(" ")
+    .flatMap((word) => (chars(word).length > max ? breakSpaceless(word, max) : [word]))
+  for (const word of words) {
     const next = current ? `${current} ${word}` : word
     if (chars(next).length > max && current) {
       lines.push(current)
@@ -160,8 +204,13 @@ function cornerFontSize(text) {
   return 18
 }
 
+// Poster file names are hashed from their text, so a layout fix alone kept the old
+// names and browsers and share caches kept the broken images. Bump this when the
+// poster layout changes so every image gets a new address.
+const POSTER_LAYOUT = "2026-12-09"
+
 function hash(value) {
-  return createHash("sha1").update(value).digest("hex").slice(0, 8)
+  return createHash("sha1").update(POSTER_LAYOUT + value).digest("hex").slice(0, 8)
 }
 
 function emptyDir(dir) {
@@ -267,8 +316,42 @@ function renderPng(svg, file, width = 1200) {
   if (png.length < 5000) throw new Error(`poster too small: ${file}`)
 }
 
+// Rendered width of a line. Latin letters use their real advance widths from
+// Gmarket Sans Bold (Noto Sans Bold where Gmarket has no glyph), taken from the font
+// files into scripts/fonts/latin-advance.json. Hangul, kana, Han and full-width marks
+// are about one em wide in every font the posters use.
+const latinAdvance = JSON.parse(readFileSync(join(root, "scripts/fonts/latin-advance.json"), "utf8"))
+function lineWidth(line, size) {
+  let em = 0
+  for (const ch of String(line)) {
+    if (latinAdvance[ch] !== undefined) em += latinAdvance[ch]
+    else if (/[\u1100-\u11ff\u3000-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af\uff00-\uffef]/.test(ch)) em += 1
+    else em += 0.7
+  }
+  return em * size
+}
+
+// Every poster line is centred on x, so it fits while it is narrower than the poster's
+// frame. A line that does not fit would be cut off on both sides: stop the build.
+function assertFits(line, size, x) {
+  const room = 2 * x - 160
+  const width = lineWidth(line, size)
+  if (width > room) {
+    throw new Error(`Poster line is ${Math.round(width)}px wide, room is ${room}px: ${line}`)
+  }
+}
+
+// Largest size, from size down to min in steps of 4, at which every line fits.
+function fitSize(lines, size, x, min = 40) {
+  const room = 2 * x - 160
+  let fitted = size
+  while (fitted > min && lines.some((line) => lineWidth(line, fitted) > room)) fitted -= 4
+  return fitted
+}
+
 function textLine(line, y, size, x = 600) {
-  return `<text x="${x}" y="${y}" text-anchor="middle" font-family="Gmarket Sans" font-size="${size}" font-weight="700" fill="#141414">${xml(line)}</text>`
+  assertFits(line, size, x)
+  return `<text x="${anchorX(line, x, size)}" y="${y}" text-anchor="middle" font-family="Gmarket Sans" font-size="${size}" font-weight="700" fill="#141414">${xml(line)}</text>`
 }
 
 // The stamp box is sized for about seven Latin letters (RESULTADO is nine).
@@ -276,13 +359,15 @@ function kickerSize(kicker) {
   return chars(kicker).length > 7 ? 21 : 28
 }
 
-function poster({ kicker, corner, lines, size, firstY, meter, blurbLines, blurbY }) {
+function poster({ kicker, corner, lines, size: layoutSize, firstY, meter, blurbLines, blurbY }) {
+  const size = fitSize(lines, layoutSize, 600)
   const headlines = lines
     .map((line, index) => textLine(line, firstY + index * (size + 8), size))
     .join("")
   const blurbs = (blurbLines ?? [])
     .map((line, index) => {
-      return `<text x="600" y="${blurbY + index * 40}" text-anchor="middle" font-family="Gmarket Sans" font-size="30" font-weight="700" fill="#141414">${xml(line)}</text>`
+      assertFits(line, 30, 600)
+      return `<text x="${anchorX(line, 600, 30)}" y="${blurbY + index * 40}" text-anchor="middle" font-family="Gmarket Sans" font-size="30" font-weight="700" fill="#141414">${xml(line)}</text>`
     })
     .join("")
   const meterMarkup = meter
@@ -291,7 +376,7 @@ function poster({ kicker, corner, lines, size, firstY, meter, blurbLines, blurbY
         const x = (1200 - width) / 2
         const y = firstY + (lines.length - 1) * (size + 8) + 34
         return `<rect x="${x}" y="${y}" width="${width}" height="74" fill="#ffe600" stroke="#141414" stroke-width="8"/>
-        <text x="600" y="${y + 49}" text-anchor="middle" font-family="Gmarket Sans" font-size="34" font-weight="700" fill="#141414">${xml(meter)}</text>`
+        <text x="${anchorX(meter, 600, 34)}" y="${y + 49}" text-anchor="middle" font-family="Gmarket Sans" font-size="34" font-weight="700" fill="#141414">${xml(meter)}</text>`
       })()
     : ""
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -299,8 +384,8 @@ function poster({ kicker, corner, lines, size, firstY, meter, blurbLines, blurbY
   <rect width="1200" height="630" fill="#ffe600"/>
   <rect x="28" y="28" width="1144" height="574" fill="#fffdf8" stroke="#141414" stroke-width="14"/>
   <rect x="70" y="72" width="196" height="58" fill="#ff007f" stroke="#141414" stroke-width="6" transform="rotate(-3 168 101)"/>
-  <text x="168" y="110" text-anchor="middle" font-family="Gmarket Sans" font-size="${kickerSize(kicker)}" font-weight="700" fill="#141414">${xml(kicker)}</text>
-  <text x="1090" y="112" text-anchor="end" font-family="Gmarket Sans" font-size="${cornerFontSize(corner)}" font-weight="700" fill="#141414">${xml(corner)}</text>
+  <text x="${anchorX(kicker, 168, kickerSize(kicker))}" y="110" text-anchor="middle" font-family="Gmarket Sans" font-size="${kickerSize(kicker)}" font-weight="700" fill="#141414">${xml(kicker)}</text>
+  <text x="${anchorX(corner, 1090, cornerFontSize(corner), "end")}" y="112" text-anchor="end" font-family="Gmarket Sans" font-size="${cornerFontSize(corner)}" font-weight="700" fill="#141414">${xml(corner)}</text>
   ${headlines}
   ${meterMarkup}
   ${blurbs}
@@ -318,14 +403,11 @@ function clipLines(lines, max) {
   return sliced
 }
 
+// The title shrinks until its longest line fits the story frame. Guessing from the
+// letter count let wide Latin lines such as The Three-Year Time run off both sides.
 function storyTitleSize(lines) {
   const base = lines.length >= 3 ? 68 : lines.length > 1 ? 84 : 100
-  if (!isMostlyLatin(lines.join(""))) return base
-  const longest = Math.max(0, ...lines.map((line) => chars(line).length))
-  // One Latin line at 100px runs into the story frame once it gets long.
-  if (lines.length === 1 && longest >= 18) return 68
-  if (lines.length === 1 && longest >= 13) return 76
-  return base
+  return fitSize(lines, base, 540, 48)
 }
 
 function storyPoster({ kicker, quizLines, resultLines, summaryLines }) {
@@ -344,7 +426,7 @@ function storyPoster({ kicker, quizLines, resultLines, summaryLines }) {
   <rect width="1080" height="1920" fill="#ffe600"/>
   <rect x="36" y="36" width="1008" height="1848" fill="#fffdf8" stroke="#141414" stroke-width="16"/>
   <rect x="78" y="96" width="250" height="68" fill="#ff007f" stroke="#141414" stroke-width="6" transform="rotate(-3 203 130)"/>
-  <text x="203" y="140" text-anchor="middle" font-family="Gmarket Sans" font-size="${kickerSize(kicker)}" font-weight="700" fill="#141414">${xml(kicker)}</text>
+  <text x="${anchorX(kicker, 203, kickerSize(kicker))}" y="140" text-anchor="middle" font-family="Gmarket Sans" font-size="${kickerSize(kicker)}" font-weight="700" fill="#141414">${xml(kicker)}</text>
   ${quizMarkup}
   ${titles}
   ${summaries}
@@ -734,7 +816,9 @@ for (const locale of locales) {
           kicker: t.kickerResult,
           quizLines: wrapTitle(quiz.title, 14).slice(0, 2),
           resultLines: wrapTitle(result.title, 8).slice(0, 3),
-          summaryLines: clipLines(wrapByWidth(result.summary, lineMax(result.summary, 16)), 3),
+          // Five lines fit under even a three-line title. With three, most English,
+          // Spanish and Indonesian summaries were cut off with an ellipsis.
+          summaryLines: clipLines(wrapByWidth(result.summary, lineMax(result.summary, 16)), 5),
         }),
         posterName(locale, `${quiz.id}-${result.id}-${hash(result.title + result.summary + site.domain)}`),
       )

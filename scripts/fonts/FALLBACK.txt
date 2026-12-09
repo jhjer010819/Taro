@@ -24,3 +24,9 @@ Regenerating the Han subset
       --layout-features='' --no-hinting --desubroutinize
 
   Poster file names hash the text, not the font, so existing PNGs keep their names.
+
+latin-advance.json holds the advance width (in em) of each Latin character, from
+GmarketSansBold.otf, or NotoSans-Bold-latin.ttf where Gmarket has no glyph. Neither
+font maps the space: generate.mjs draws word gaps as 0.28 em offsets, so the table uses 0.28. generate.mjs uses the
+table to stop the build when a poster line is wider than its frame. Rebuild it with
+fontTools (hmtx advance / unitsPerEm for U+0021..U+024F) if the fonts change.
