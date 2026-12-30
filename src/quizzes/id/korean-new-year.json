@@ -1,0 +1,90 @@
+{
+  "id": "korean-new-year",
+  "kind": "quiz",
+  "title": "Tahun Baru Korea-mu",
+  "emoji": "🎍",
+  "blurb": "Lonceng tengah malam, sunrise, tteokguk.",
+  "culture": "Korea ngerayain tahun baru dua kali: 1 Januari, terus lagi pas Seollal, Tahun Baru Imlek yang jadi libur keluarga lebih besar. Malam Tahun Baru, orang kumpul di paviliun Bosingak di pusat Seoul buat denger loncengnya dibunyiin 33 kali pas tengah malam. Banyak yang nyetir ke pantai timur, ke tempat kayak Jeongdongjin, buat lihat sunrise pertama tahun itu. Makanan klasik Tahun Baru itu tteokguk, sup irisan kue beras, dan orang Korea bercanda kalau makan semangkuk kamu nambah umur setahun.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-31",
+  "questions": [
+    {
+      "q": "Jam 23.50, 31 Desember.",
+      "a": "Udah di kasur. Happy new year, kali ya.",
+      "b": "Kejepit di keramaian Jongno, nunggu lonceng."
+    },
+    {
+      "q": "Semangkuk tteokguk mendarat di depanmu.",
+      "a": "Satu mangkuk. Nambah umur setahun. Adil.",
+      "b": "Mangkuk kedua. Kita lihat aja."
+    },
+    {
+      "q": "Ada yang ngajak ke pantai timur buat sunrise pertama.",
+      "a": "Oke. Kirimin foto.",
+      "b": "Berangkat jam 2 pagi. Aku bawa selimut."
+    },
+    {
+      "q": "Aplikasi ramalan bilang tahun ini biasa aja.",
+      "a": "Itu cuma aplikasi. Lanjut.",
+      "b": "Coba tiga aplikasi lagi sampai ada yang spill hasil bagus."
+    },
+    {
+      "q": "Planner baru, hari pertama.",
+      "a": "Sama kayak tahun lalu. Kebanyakan kosong.",
+      "b": "Stiker, washi tape, rencana tiap hari sampai Maret."
+    },
+    {
+      "q": "Grup chat, 00.00.01.",
+      "a": "Bales besok, satu emoji.",
+      "b": "Paling pertama. Saehae bok mani badeuseyo, plus emoji nunduk."
+    }
+  ],
+  "results": [
+    {
+      "id": "cozy",
+      "min": 0,
+      "max": 1,
+      "title": "Tahun Baru Selimut",
+      "meter": "Tidur sebelum tengah malam",
+      "summary": "Kamu biarin tahun ganti tanpa kamu. Kamar hangat, nggak ada kerumunan, nggak ada alarm. Jujurly, power move.",
+      "comment": "Sunrise pertama tetap kamu lihat. Di story orang, jam dua belas siang."
+    },
+    {
+      "id": "tteokguk",
+      "score": 2,
+      "title": "Tteokguk Dulu",
+      "meter": "Sup itu acaranya",
+      "summary": "Tahun Barumu itu semangkuk sup kue beras dan tidur siang panjang. Resminya nambah umur setahun, nggak resminya kenyang banget.",
+      "comment": "Kamu nanya apa mangkuk kedua bikin nambah umur dua tahun. Dua kali."
+    },
+    {
+      "id": "bell",
+      "score": 3,
+      "title": "Langganan Kerumunan Lonceng",
+      "meter": "Hitung mundur keras-keras",
+      "summary": "Setengah kalem, setengah kacau. Kamu mau ada di tempat yang rame pas tengah malam, terus pulang keburu sup.",
+      "comment": "Kamu denger loncengnya. Kebanyakan yang kedengeran orang di belakangmu."
+    },
+    {
+      "id": "sunrise",
+      "score": 4,
+      "title": "Pemburu Sunrise",
+      "meter": "Pantai timur pas subuh",
+      "summary": "Kamu rela nyetir semalaman demi lima menit langit oranye di atas laut, dan bilang worth it.",
+      "comment": "Tiap tahun mendung. Tiap tahun kamu balik lagi."
+    },
+    {
+      "id": "allin",
+      "min": 5,
+      "max": 6,
+      "title": "Bos Terakhir Tahun Baru",
+      "meter": "Lonceng, sunrise, sup, ulang",
+      "summary": "Semua pilihan gede. Lonceng tengah malam, pantai timur pas subuh, dua mangkuk tteokguk, planner penuh sampai Maret.",
+      "comment": "Tanggal 3 Januari kamu butuh liburan dari Tahun Barumu."
+    }
+  ]
+}

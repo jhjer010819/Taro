@@ -1,0 +1,90 @@
+{
+  "id": "korean-new-year",
+  "kind": "quiz",
+  "title": "Your Korean New Year",
+  "emoji": "🎍",
+  "blurb": "Midnight bell, first sunrise, rice cake soup.",
+  "culture": "Korea celebrates the new year twice: on January 1 and again at Seollal, the Lunar New Year, which is the bigger family holiday. On New Year's Eve, crowds gather at Bosingak pavilion in central Seoul to hear its bell rung 33 times at midnight. Many people drive to the east coast, to spots like Jeongdongjin, to watch the first sunrise of the year. The classic New Year's dish is tteokguk, a soup of sliced rice cakes, and Koreans joke that eating a bowl makes you one year older.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-31",
+  "questions": [
+    {
+      "q": "It's 11:50 PM on December 31.",
+      "a": "Already in bed. Happy new year, I guess.",
+      "b": "Squeezed into a crowd in Jongno, waiting for the bell."
+    },
+    {
+      "q": "A bowl of tteokguk lands in front of you.",
+      "a": "One bowl. One year older. Fair.",
+      "b": "Second bowl. Let's see what happens."
+    },
+    {
+      "q": "Someone suggests the east coast for the first sunrise.",
+      "a": "Cool. Send me a photo.",
+      "b": "Leaving at 2 AM. I'm bringing a blanket."
+    },
+    {
+      "q": "Your fortune app says this year is just okay.",
+      "a": "It's an app. Moving on.",
+      "b": "Trying three more apps until one says great."
+    },
+    {
+      "q": "New planner, day one.",
+      "a": "Same as last year. Mostly empty.",
+      "b": "Stickers, washi tape, a plan for every day until March."
+    },
+    {
+      "q": "Group chat, 12:00:01 AM.",
+      "a": "Reply tomorrow with one emoji.",
+      "b": "First one in. Saehae bok mani badeuseyo, plus the bowing emoji."
+    }
+  ],
+  "results": [
+    {
+      "id": "cozy",
+      "min": 0,
+      "max": 1,
+      "title": "Blanket New Year",
+      "meter": "Asleep by midnight",
+      "summary": "You let the year change without you. Warm room, no crowd, no alarm. Honestly a power move.",
+      "comment": "You'll catch the first sunrise. On someone's story, at noon."
+    },
+    {
+      "id": "tteokguk",
+      "score": 2,
+      "title": "Tteokguk First",
+      "meter": "Soup is the event",
+      "summary": "Your New Year is a bowl of rice cake soup and a long nap. Officially a year older, unofficially very full.",
+      "comment": "You asked if a second bowl makes you two years older. Twice."
+    },
+    {
+      "id": "bell",
+      "score": 3,
+      "title": "Bell Crowd Regular",
+      "meter": "Counting down out loud",
+      "summary": "Half chill, half chaos. You want to be where the noise is at midnight, then home in time for soup.",
+      "comment": "You heard the bell. Mostly you heard the person behind you."
+    },
+    {
+      "id": "sunrise",
+      "score": 4,
+      "title": "Sunrise Chaser",
+      "meter": "East coast by dawn",
+      "summary": "You'll drive through the night for five minutes of orange sky over the sea, and call it worth it.",
+      "comment": "Every year it's cloudy. Every year you go back."
+    },
+    {
+      "id": "allin",
+      "min": 5,
+      "max": 6,
+      "title": "New Year Final Boss",
+      "meter": "Bell, sunrise, soup, repeat",
+      "summary": "Every pick went big. Midnight bell, east coast at dawn, two bowls of tteokguk and a planner full until March.",
+      "comment": "By January 3 you need a vacation from your new year."
+    }
+  ]
+}

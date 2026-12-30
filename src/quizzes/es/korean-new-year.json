@@ -1,0 +1,90 @@
+{
+  "id": "korean-new-year",
+  "kind": "quiz",
+  "title": "Tu Año Nuevo coreano",
+  "emoji": "🎍",
+  "blurb": "Campana, primer amanecer, tteokguk.",
+  "culture": "Corea celebra el año nuevo dos veces: el 1 de enero y otra vez en Seollal, el Año Nuevo Lunar, que es la fiesta familiar más grande. En Nochevieja, la gente se junta en el pabellón Bosingak, en el centro de Seúl, para oír su campana sonar 33 veces a medianoche. Muchos manejan hasta la costa este, a lugares como Jeongdongjin, para ver el primer amanecer del año. El plato clásico de Año Nuevo es el tteokguk, una sopa de pastelitos de arroz en rebanadas, y los coreanos bromean con que comerte un tazón te hace un año más viejo.",
+  "tags": [
+    "food",
+    "bored"
+  ],
+  "hot": 95000,
+  "published": "2026-12-31",
+  "questions": [
+    {
+      "q": "Son las 11:50 de la noche del 31 de diciembre.",
+      "a": "Ya en la cama. Feliz año, supongo.",
+      "b": "Apretado en la multitud de Jongno, esperando la campana."
+    },
+    {
+      "q": "Un tazón de tteokguk aterriza frente a ti.",
+      "a": "Un tazón. Un año más. Justo.",
+      "b": "Segundo tazón. A ver qué pasa."
+    },
+    {
+      "q": "Alguien propone la costa este para el primer amanecer.",
+      "a": "Qué bien. Mándame una foto.",
+      "b": "Salgo a las 2 de la mañana. Llevo cobija."
+    },
+    {
+      "q": "Tu app de horóscopo dice que este año está más o menos.",
+      "a": "Es una app. Sigo.",
+      "b": "Pruebo tres apps más hasta que una diga genial."
+    },
+    {
+      "q": "Agenda nueva, día uno.",
+      "a": "Igual que el año pasado. Casi vacía.",
+      "b": "Stickers, washi tape, un plan para cada día hasta marzo."
+    },
+    {
+      "q": "Chat del grupo, 12:00:01 AM.",
+      "a": "Contesto mañana con un emoji.",
+      "b": "El primero en entrar. Saehae bok mani badeuseyo, más el emoji de reverencia."
+    }
+  ],
+  "results": [
+    {
+      "id": "cozy",
+      "min": 0,
+      "max": 1,
+      "title": "Año Nuevo Abrigado",
+      "meter": "Dormido a medianoche",
+      "summary": "Dejaste que el año cambiara sin ti. Cuarto calientito, cero multitud, cero alarma. Literal, un power move.",
+      "comment": "Vas a ver el primer amanecer. En la story de alguien, al mediodía."
+    },
+    {
+      "id": "tteokguk",
+      "score": 2,
+      "title": "Primero el Tteokguk",
+      "meter": "La sopa es el evento",
+      "summary": "Tu Año Nuevo es un tazón de sopa de arroz y una siesta larga. Oficialmente un año más viejo, extraoficialmente muy lleno.",
+      "comment": "Preguntaste si un segundo tazón te hace dos años más viejo. Dos veces."
+    },
+    {
+      "id": "bell",
+      "score": 3,
+      "title": "Fijo en la Campana",
+      "meter": "Cuenta regresiva en voz alta",
+      "summary": "Mitad calma, mitad caos. Quieres estar donde está el ruido a medianoche, y luego en casa a tiempo para la sopa.",
+      "comment": "Oíste la campana. Sobre todo oíste a la persona detrás de ti."
+    },
+    {
+      "id": "sunrise",
+      "score": 4,
+      "title": "Cazador de Amaneceres",
+      "meter": "Costa este al amanecer",
+      "summary": "Manejas toda la noche por cinco minutos de cielo naranja sobre el mar, y dices que valió la pena.",
+      "comment": "Cada año está nublado. Cada año vuelves."
+    },
+    {
+      "id": "allin",
+      "min": 5,
+      "max": 6,
+      "title": "Jefe Final del Año Nuevo",
+      "meter": "Año Nuevo nivel dios",
+      "summary": "Todo a lo grande. Campana a medianoche, costa este al amanecer, dos tazones de tteokguk y una agenda llena hasta marzo.",
+      "comment": "Para el 3 de enero necesitas vacaciones de tu año nuevo, bestie."
+    }
+  ]
+}
